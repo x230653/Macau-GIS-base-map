@@ -1,0 +1,277 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5553971,
+                    22.1968486
+                ]
+            },
+            "properties": {
+                "osm_id": "3100104705",
+                "code": 2305,
+                "fclass": "bar",
+                "name": "富豪吧 Kingpin Bar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5557102,
+                    22.197251
+                ]
+            },
+            "properties": {
+                "osm_id": "3100110601",
+                "code": 2305,
+                "fclass": "bar",
+                "name": "運財閣 Good Luck Corner"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5536747,
+                    22.196911900000003
+                ]
+            },
+            "properties": {
+                "osm_id": "3100110603",
+                "code": 2305,
+                "fclass": "bar",
+                "name": "騎士吧"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.558135,
+                    22.1899299
+                ]
+            },
+            "properties": {
+                "osm_id": "3210223503",
+                "code": 2305,
+                "fclass": "bar",
+                "name": "天一酒廊 Sky Lounge"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5559146,
+                    22.1910563
+                ]
+            },
+            "properties": {
+                "osm_id": "3343889299",
+                "code": 2305,
+                "fclass": "bar",
+                "name": "珀克酒吧 Bar Praha"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55534410000001,
+                    22.1556242
+                ]
+            },
+            "properties": {
+                "osm_id": "4192653899",
+                "code": 2305,
+                "fclass": "bar",
+                "name": "Bar 171"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5450003,
+                    22.1949734
+                ]
+            },
+            "properties": {
+                "osm_id": "4326520592",
+                "code": 2305,
+                "fclass": "bar",
+                "name": "Macau soul"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5608549,
+                    22.1579502
+                ]
+            },
+            "properties": {
+                "osm_id": "4835191845",
+                "code": 2305,
+                "fclass": "bar",
+                "name": "Po"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5502685,
+                    22.1580203
+                ]
+            },
+            "properties": {
+                "osm_id": "5455569624",
+                "code": 2305,
+                "fclass": "bar",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55565030000001,
+                    22.1529256
+                ]
+            },
+            "properties": {
+                "osm_id": "5762113857",
+                "code": 2305,
+                "fclass": "bar",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5404462,
+                    22.1941293
+                ]
+            },
+            "properties": {
+                "osm_id": "6159078144",
+                "code": 2305,
+                "fclass": "bar",
+                "name": "6º"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5577505,
+                    22.1565522
+                ]
+            },
+            "properties": {
+                "osm_id": "6700393486",
+                "code": 2305,
+                "fclass": "bar",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5485682,
+                    22.1958041
+                ]
+            },
+            "properties": {
+                "osm_id": "7299435085",
+                "code": 2305,
+                "fclass": "bar",
+                "name": "花心公子"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5575792,
+                    22.2061485
+                ]
+            },
+            "properties": {
+                "osm_id": "7657892180",
+                "code": 2305,
+                "fclass": "bar",
+                "name": "After 3 Bar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5657183,
+                    22.1469543
+                ]
+            },
+            "properties": {
+                "osm_id": "13521375801",
+                "code": 2305,
+                "fclass": "bar",
+                "name": "The St. Regis Bar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5715485,
+                    22.1469496
+                ]
+            },
+            "properties": {
+                "osm_id": "13521428401",
+                "code": 2305,
+                "fclass": "bar",
+                "name": "Wing Lei Bar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.576823,
+                    22.1251927
+                ]
+            },
+            "properties": {
+                "osm_id": "13523359001",
+                "code": 2305,
+                "fclass": "bar",
+                "name": "Panorama Lounge Bar"
+            }
+        }
+    ]
+}

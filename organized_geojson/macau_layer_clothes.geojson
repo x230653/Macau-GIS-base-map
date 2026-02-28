@@ -1,0 +1,2021 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5461642,
+                    22.2003767
+                ]
+            },
+            "properties": {
+                "osm_id": "4213454902",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "G Fashion"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5481701,
+                    22.2020792
+                ]
+            },
+            "properties": {
+                "osm_id": "4213474522",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Loja de Roupas Wanko"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5454148,
+                    22.201722
+                ]
+            },
+            "properties": {
+                "osm_id": "4213656192",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Fairyland Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.547149,
+                    22.2042521
+                ]
+            },
+            "properties": {
+                "osm_id": "4816663647",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "J.K Boutique"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5466488,
+                    22.2036285
+                ]
+            },
+            "properties": {
+                "osm_id": "4816663672",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.546237,
+                    22.203108
+                ]
+            },
+            "properties": {
+                "osm_id": "4816701683",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Celas"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5461671,
+                    22.2029843
+                ]
+            },
+            "properties": {
+                "osm_id": "4816701686",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Mansi"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5461835,
+                    22.2029358
+                ]
+            },
+            "properties": {
+                "osm_id": "4816701689",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5457467,
+                    22.2023778
+                ]
+            },
+            "properties": {
+                "osm_id": "4816701704",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5469394,
+                    22.1992123
+                ]
+            },
+            "properties": {
+                "osm_id": "4816798000",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "FM"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54696,
+                    22.1992
+                ]
+            },
+            "properties": {
+                "osm_id": "4816798001",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5483933,
+                    22.2032616
+                ]
+            },
+            "properties": {
+                "osm_id": "4818508450",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54834580000002,
+                    22.2032902
+                ]
+            },
+            "properties": {
+                "osm_id": "4818508451",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Cyber"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5493023,
+                    22.2090373
+                ]
+            },
+            "properties": {
+                "osm_id": "4818526734",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5436065,
+                    22.1947838
+                ]
+            },
+            "properties": {
+                "osm_id": "4818810077",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "ad-lib"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5435624,
+                    22.1947689
+                ]
+            },
+            "properties": {
+                "osm_id": "4818810083",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Nike"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.549758,
+                    22.202001
+                ]
+            },
+            "properties": {
+                "osm_id": "4818810089",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5485253,
+                    22.2034485
+                ]
+            },
+            "properties": {
+                "osm_id": "4818810100",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Puzzle"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5484577,
+                    22.2034958
+                ]
+            },
+            "properties": {
+                "osm_id": "4818810101",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "BL"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.548378,
+                    22.2035612
+                ]
+            },
+            "properties": {
+                "osm_id": "4818810103",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "The Jewel"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5483465,
+                    22.203596
+                ]
+            },
+            "properties": {
+                "osm_id": "4818810104",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Maize"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5470118,
+                    22.2042827
+                ]
+            },
+            "properties": {
+                "osm_id": "4818913435",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Fad"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54817260000002,
+                    22.198889
+                ]
+            },
+            "properties": {
+                "osm_id": "4818967802",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Xin Yin"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5473322,
+                    22.2027849
+                ]
+            },
+            "properties": {
+                "osm_id": "4820543665",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "July"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5473777,
+                    22.2027445
+                ]
+            },
+            "properties": {
+                "osm_id": "4820543666",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "ad-lib"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5477328,
+                    22.2023891
+                ]
+            },
+            "properties": {
+                "osm_id": "4820543675",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54812440000002,
+                    22.2020937
+                ]
+            },
+            "properties": {
+                "osm_id": "4820543686",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Ole"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54825860000001,
+                    22.2018985
+                ]
+            },
+            "properties": {
+                "osm_id": "4820543691",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Kaw Chac Boutique"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54880870000001,
+                    22.2014309
+                ]
+            },
+            "properties": {
+                "osm_id": "4820543699",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5467433,
+                    22.2032749
+                ]
+            },
+            "properties": {
+                "osm_id": "4820606336",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Tough"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5452905,
+                    22.2045822
+                ]
+            },
+            "properties": {
+                "osm_id": "4820676136",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5453493,
+                    22.2044997
+                ]
+            },
+            "properties": {
+                "osm_id": "4820676137",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5432248,
+                    22.2006036
+                ]
+            },
+            "properties": {
+                "osm_id": "4820878861",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Hello Dotz"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5463915,
+                    22.2004525
+                ]
+            },
+            "properties": {
+                "osm_id": "4821505716",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Seventeen-3"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5458593,
+                    22.2000231
+                ]
+            },
+            "properties": {
+                "osm_id": "4821507122",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5463083,
+                    22.2005115
+                ]
+            },
+            "properties": {
+                "osm_id": "4823123083",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Empless"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5435445,
+                    22.200334200000004
+                ]
+            },
+            "properties": {
+                "osm_id": "4823280704",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5441011,
+                    22.2006203
+                ]
+            },
+            "properties": {
+                "osm_id": "4823280712",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "The One"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5457597,
+                    22.2013527
+                ]
+            },
+            "properties": {
+                "osm_id": "4823281222",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "You"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5458144,
+                    22.2014304
+                ]
+            },
+            "properties": {
+                "osm_id": "4823281224",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Free Style"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5464972,
+                    22.2011702
+                ]
+            },
+            "properties": {
+                "osm_id": "4823281234",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Non-no"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5464735,
+                    22.2010992
+                ]
+            },
+            "properties": {
+                "osm_id": "4823281235",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Kida"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5465031,
+                    22.2010748
+                ]
+            },
+            "properties": {
+                "osm_id": "4823281236",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Balia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5465198,
+                    22.201047800000005
+                ]
+            },
+            "properties": {
+                "osm_id": "4823281241",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Dress Gallery"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5465389,
+                    22.2010235
+                ]
+            },
+            "properties": {
+                "osm_id": "4823281242",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Valerie"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5465506,
+                    22.2010095
+                ]
+            },
+            "properties": {
+                "osm_id": "4823281243",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Opera"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5465634,
+                    22.2009968
+                ]
+            },
+            "properties": {
+                "osm_id": "4823281244",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Dress Up"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5466772,
+                    22.2008534
+                ]
+            },
+            "properties": {
+                "osm_id": "4823281249",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Sexy Baby"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5466522,
+                    22.200866
+                ]
+            },
+            "properties": {
+                "osm_id": "4823281250",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Favour"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.545298,
+                    22.2006693
+                ]
+            },
+            "properties": {
+                "osm_id": "4823349667",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "NY.."
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5455776,
+                    22.2009872
+                ]
+            },
+            "properties": {
+                "osm_id": "4823349677",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Rabbit n Rat"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5457933,
+                    22.2012676
+                ]
+            },
+            "properties": {
+                "osm_id": "4823349682",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Jio"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5461379,
+                    22.201277
+                ]
+            },
+            "properties": {
+                "osm_id": "4823349688",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Fields"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.546366,
+                    22.2010216
+                ]
+            },
+            "properties": {
+                "osm_id": "4823441713",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5378623,
+                    22.1892459
+                ]
+            },
+            "properties": {
+                "osm_id": "4828764810",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Outet"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53939850000002,
+                    22.1936226
+                ]
+            },
+            "properties": {
+                "osm_id": "4828853110",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "bossini"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5388296,
+                    22.1941947
+                ]
+            },
+            "properties": {
+                "osm_id": "4828853118",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5385503,
+                    22.1944622
+                ]
+            },
+            "properties": {
+                "osm_id": "4828861326",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Polo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5382852,
+                    22.1948225
+                ]
+            },
+            "properties": {
+                "osm_id": "4829052073",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Wanko"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5455626,
+                    22.1940058
+                ]
+            },
+            "properties": {
+                "osm_id": "4829436926",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Cupid Wedding"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5455291,
+                    22.1941528
+                ]
+            },
+            "properties": {
+                "osm_id": "4829465608",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5462799,
+                    22.1915728
+                ]
+            },
+            "properties": {
+                "osm_id": "4829676788",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Armani Jeans"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5458252,
+                    22.1912331
+                ]
+            },
+            "properties": {
+                "osm_id": "4829676789",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Famous"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5442887,
+                    22.1951295
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053394",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Nessa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54436260000001,
+                    22.1951877
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053399",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Nike"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.544603,
+                    22.1955207
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053415",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Bauhaus"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5450061,
+                    22.1959998
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053729",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "JD"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5450638,
+                    22.1960806
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053733",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Puma"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5453202,
+                    22.1964807
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053734",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Biem"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5455289,
+                    22.1967253
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053736",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "St. Martin"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54572410000002,
+                    22.1969644
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053739",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Fifie"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5462577,
+                    22.1975976
+                ]
+            },
+            "properties": {
+                "osm_id": "4831188190",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Quota"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5462807,
+                    22.1976287
+                ]
+            },
+            "properties": {
+                "osm_id": "4831188191",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "The North Face"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5437027,
+                    22.192244
+                ]
+            },
+            "properties": {
+                "osm_id": "4831267562",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Liul"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5447512,
+                    22.1954991
+                ]
+            },
+            "properties": {
+                "osm_id": "4831451077",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Young Girl"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5487901,
+                    22.2006297
+                ]
+            },
+            "properties": {
+                "osm_id": "4831451109",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Invin"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5466544,
+                    22.1971001
+                ]
+            },
+            "properties": {
+                "osm_id": "4831451113",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Forever Wedding"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5458542,
+                    22.1961
+                ]
+            },
+            "properties": {
+                "osm_id": "4831453230",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "V-Wedding"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5493418,
+                    22.188272
+                ]
+            },
+            "properties": {
+                "osm_id": "4831638605",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Marbob"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5468157,
+                    22.1889338
+                ]
+            },
+            "properties": {
+                "osm_id": "4831638608",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Gucci"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.546196,
+                    22.1887678
+                ]
+            },
+            "properties": {
+                "osm_id": "4831638609",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Louis Vuitton"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5466661,
+                    22.1888813
+                ]
+            },
+            "properties": {
+                "osm_id": "4831638610",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Prada"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5458314,
+                    22.1879331
+                ]
+            },
+            "properties": {
+                "osm_id": "4831638611",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Chanel"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5463267,
+                    22.1914367
+                ]
+            },
+            "properties": {
+                "osm_id": "4831674473",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Rehoboth"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5484368,
+                    22.1928436
+                ]
+            },
+            "properties": {
+                "osm_id": "4831674480",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "S&U"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5490424,
+                    22.188143
+                ]
+            },
+            "properties": {
+                "osm_id": "4832834734",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Mabo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54925480000001,
+                    22.1876239
+                ]
+            },
+            "properties": {
+                "osm_id": "4832834736",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Darsilog"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5480892,
+                    22.1911347
+                ]
+            },
+            "properties": {
+                "osm_id": "4833006783",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Famous"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5481582,
+                    22.190952
+                ]
+            },
+            "properties": {
+                "osm_id": "4833006784",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Mabo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5491022,
+                    22.1915959
+                ]
+            },
+            "properties": {
+                "osm_id": "4833544348",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Marbob"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5502368,
+                    22.1868705
+                ]
+            },
+            "properties": {
+                "osm_id": "4833568011",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Lubiam"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5501685,
+                    22.1868428
+                ]
+            },
+            "properties": {
+                "osm_id": "4833568012",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Armand Basi"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5585077,
+                    22.1585321
+                ]
+            },
+            "properties": {
+                "osm_id": "4834829951",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Ieslvi"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5438817,
+                    22.1974426
+                ]
+            },
+            "properties": {
+                "osm_id": "5655212720",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Cool Thingzz"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5466551,
+                    22.186908
+                ]
+            },
+            "properties": {
+                "osm_id": "5691508622",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Nike"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56150410000001,
+                    22.1493616
+                ]
+            },
+            "properties": {
+                "osm_id": "6707543986",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Zara"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5617793,
+                    22.148977
+                ]
+            },
+            "properties": {
+                "osm_id": "6853047005",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Uniqlo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5465029,
+                    22.1855085
+                ]
+            },
+            "properties": {
+                "osm_id": "7684225966",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Dior"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5467122,
+                    22.1851086
+                ]
+            },
+            "properties": {
+                "osm_id": "7684225967",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Chanel"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5468114,
+                    22.1848901
+                ]
+            },
+            "properties": {
+                "osm_id": "7684225968",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Gucci"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5466344,
+                    22.1852924
+                ]
+            },
+            "properties": {
+                "osm_id": "7684225969",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Louis Vuitton"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5409927,
+                    22.1967639
+                ]
+            },
+            "properties": {
+                "osm_id": "9216775596",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Uniqlo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5712776,
+                    22.147893
+                ]
+            },
+            "properties": {
+                "osm_id": "11264917324",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Gucci"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5471594,
+                    22.1892177
+                ]
+            },
+            "properties": {
+                "osm_id": "11264930428",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Burberry"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5463655,
+                    22.1887856
+                ]
+            },
+            "properties": {
+                "osm_id": "11264930432",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Dior"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5469877,
+                    22.1890017
+                ]
+            },
+            "properties": {
+                "osm_id": "11264930434",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Saint Laurent"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5467141,
+                    22.1890762
+                ]
+            },
+            "properties": {
+                "osm_id": "11264930435",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Versace"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.547028,
+                    22.1891929
+                ]
+            },
+            "properties": {
+                "osm_id": "11264930436",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Loro Piana"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5474571,
+                    22.1891432
+                ]
+            },
+            "properties": {
+                "osm_id": "11264930437",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Giorgio Armani"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56121320000001,
+                    22.1484227
+                ]
+            },
+            "properties": {
+                "osm_id": "11401270738",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Tommy Hilfiger"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5614759,
+                    22.1482453
+                ]
+            },
+            "properties": {
+                "osm_id": "11401270739",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Polo Ralph Lauren"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5498958,
+                    22.2141961
+                ]
+            },
+            "properties": {
+                "osm_id": "11617795033",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Puma"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55007740000002,
+                    22.2141019
+                ]
+            },
+            "properties": {
+                "osm_id": "11617795034",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Nike"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5650904,
+                    22.1458946
+                ]
+            },
+            "properties": {
+                "osm_id": "11617858005",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Gucci"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5552279,
+                    22.1482771
+                ]
+            },
+            "properties": {
+                "osm_id": "11617858007",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Canada Goose"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5405509,
+                    22.1943401
+                ]
+            },
+            "properties": {
+                "osm_id": "11641368252",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "佐丹奴 Giordano"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5407641,
+                    22.1961468
+                ]
+            },
+            "properties": {
+                "osm_id": "11641368254",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Nike"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5408941,
+                    22.1921298
+                ]
+            },
+            "properties": {
+                "osm_id": "11663172446",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Nike"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5409317,
+                    22.1921099
+                ]
+            },
+            "properties": {
+                "osm_id": "11663172447",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Adidas Originals"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5447785,
+                    22.1957079
+                ]
+            },
+            "properties": {
+                "osm_id": "11741694635",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Columbia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5448308,
+                    22.1957787
+                ]
+            },
+            "properties": {
+                "osm_id": "11741694636",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Timberland"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5473782,
+                    22.2038536
+                ]
+            },
+            "properties": {
+                "osm_id": "11768256171",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Rêve Collection"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5731679,
+                    22.1437145
+                ]
+            },
+            "properties": {
+                "osm_id": "11974368202",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "MO&Co. (澳門上葡京店)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.573103,
+                    22.1437615
+                ]
+            },
+            "properties": {
+                "osm_id": "11974392501",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "BLING"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5732457,
+                    22.1436648
+                ]
+            },
+            "properties": {
+                "osm_id": "11974395975",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "PEAK HOUR"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5410852,
+                    22.1945441
+                ]
+            },
+            "properties": {
+                "osm_id": "12766408401",
+                "code": 2512,
+                "fclass": "clothes",
+                "name": "Nike"
+            }
+        }
+    ]
+}

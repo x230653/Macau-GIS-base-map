@@ -1,0 +1,53 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5504177,
+                    22.1864428
+                ]
+            },
+            "properties": {
+                "osm_id": "4831638591",
+                "code": 2202,
+                "fclass": "nightclub",
+                "name": "Moonwalkers"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55525410000001,
+                    22.1623846
+                ]
+            },
+            "properties": {
+                "osm_id": "4835420766",
+                "code": 2202,
+                "fclass": "nightclub",
+                "name": "Venus Disco Night Club"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5661869,
+                    22.1494725
+                ]
+            },
+            "properties": {
+                "osm_id": "9817738054",
+                "code": 2202,
+                "fclass": "nightclub",
+                "name": "瀛方 Para Club"
+            }
+        }
+    ]
+}

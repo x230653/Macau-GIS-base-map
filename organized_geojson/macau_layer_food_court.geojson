@@ -1,0 +1,353 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5398263,
+                    22.1944166
+                ]
+            },
+            "properties": {
+                "osm_id": "4298698189",
+                "code": 2306,
+                "fclass": "food_court",
+                "name": "營地街市熟食中心 Centro de Comidas do Mercado de S. Domingos"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5515732,
+                    22.1465608
+                ]
+            },
+            "properties": {
+                "osm_id": "5161254723",
+                "code": 2306,
+                "fclass": "food_court",
+                "name": "百老匯美食街 Broadway Food Street"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5518138,
+                    22.2111634
+                ]
+            },
+            "properties": {
+                "osm_id": "6040814460",
+                "code": 2306,
+                "fclass": "food_court",
+                "name": "祐漢熟食中心 Centro de Comidas do Complexo Iao Hon"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53461040000002,
+                    22.1908787
+                ]
+            },
+            "properties": {
+                "osm_id": "6040835455",
+                "code": 2306,
+                "fclass": "food_court",
+                "name": "下環街市熟食中心 Centro de Comidas do Mercado Municipal de S. Lourenço"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5731399,
+                    22.1421061
+                ]
+            },
+            "properties": {
+                "osm_id": "8993484802",
+                "code": 2306,
+                "fclass": "food_court",
+                "name": "葡京人夜市 Night Market @ Lisboeta"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5445801,
+                    22.1242646
+                ]
+            },
+            "properties": {
+                "osm_id": "11372891127",
+                "code": 2306,
+                "fclass": "food_court",
+                "name": "口福美食廣場 Kou Fu Food Court"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5371708,
+                    22.2024537
+                ]
+            },
+            "properties": {
+                "osm_id": "12054430718",
+                "code": 2306,
+                "fclass": "food_court",
+                "name": "沙梨頭美食廣場 Centro de Comidas do Patane"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5547049,
+                    22.1495327
+                ]
+            },
+            "properties": {
+                "osm_id": "13176213522",
+                "code": 2306,
+                "fclass": "food_court",
+                "name": "亞洲美食坊 Bons Bocados da Asia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56103760000002,
+                    22.1482332
+                ]
+            },
+            "properties": {
+                "osm_id": "13176213523",
+                "code": 2306,
+                "fclass": "food_court",
+                "name": "威尼斯人美食廣場 The Venetian Food Court"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5727872,
+                    22.147218
+                ]
+            },
+            "properties": {
+                "osm_id": "13176213524",
+                "code": 2306,
+                "fclass": "food_court",
+                "name": "馥樂庭 Gourmet Pavilion"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5607243,
+                    22.1420565
+                ]
+            },
+            "properties": {
+                "osm_id": "13176213525",
+                "code": 2306,
+                "fclass": "food_court",
+                "name": "八方美食廣場 The Food Republic"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54130250000001,
+                    22.1914218
+                ]
+            },
+            "properties": {
+                "osm_id": "13176227690",
+                "code": 2306,
+                "fclass": "food_court",
+                "name": "津津 JinJin"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5404574,
+                    22.1910232
+                ]
+            },
+            "properties": {
+                "osm_id": "13176227691",
+                "code": 2306,
+                "fclass": "food_court",
+                "name": "新八佰伴美食廣場 New Yaohan Food Court"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5606756,
+                    22.1438739
+                ]
+            },
+            "properties": {
+                "osm_id": "13176235481",
+                "code": 2306,
+                "fclass": "food_court",
+                "name": "巴黎人美食廣場 The Parisian Food Court"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5666967,
+                    22.1485647
+                ]
+            },
+            "properties": {
+                "osm_id": "13176235482",
+                "code": 2306,
+                "fclass": "food_court",
+                "name": "蘇濠 SOHO"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5738975,
+                    22.143927700000003
+                ]
+            },
+            "properties": {
+                "osm_id": "13176273241",
+                "code": 2306,
+                "fclass": "food_court",
+                "name": "上葡美食坊 GLP Food Hall"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.53095270000001,
+                    22.1856559,
+                    113.5312205,
+                    22.1859632
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.53095270000001,
+                            22.1859034
+                        ],
+                        [
+                            113.5310942,
+                            22.1859632
+                        ],
+                        [
+                            113.5312205,
+                            22.1857182
+                        ],
+                        [
+                            113.5310683,
+                            22.1856559
+                        ],
+                        [
+                            113.53101660000002,
+                            22.1857666
+                        ],
+                        [
+                            113.53095270000001,
+                            22.1859034
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "874134684",
+                "code": 2306,
+                "fclass": "food_court",
+                "name": "大鐵棚食堂 Barra Kitchen"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5410338,
+                    22.1911084,
+                    113.54139450000001,
+                    22.1914415
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5410338,
+                            22.1912821
+                        ],
+                        [
+                            113.5412279,
+                            22.1914415
+                        ],
+                        [
+                            113.54139450000001,
+                            22.1912805
+                        ],
+                        [
+                            113.5413678,
+                            22.1912563
+                        ],
+                        [
+                            113.5412061,
+                            22.1911084
+                        ],
+                        [
+                            113.5410338,
+                            22.1912821
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1236003447",
+                "code": 2306,
+                "fclass": "food_court",
+                "name": "Taste 13 Food Court"
+            }
+        }
+    ]
+}

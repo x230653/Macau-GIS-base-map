@@ -1,0 +1,3407 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5769664,
+                    22.1316923
+                ]
+            },
+            "properties": {
+                "osm_id": "5948540285",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-10-06"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5758783,
+                    22.132203
+                ]
+            },
+            "properties": {
+                "osm_id": "5948540286",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-10-05"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5747792,
+                    22.132163
+                ]
+            },
+            "properties": {
+                "osm_id": "5948540287",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-10-04"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5752827,
+                    22.1333739
+                ]
+            },
+            "properties": {
+                "osm_id": "5948540288",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-10-03"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5745774,
+                    22.1348575
+                ]
+            },
+            "properties": {
+                "osm_id": "5948540289",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-10-02"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5763299,
+                    22.1351616
+                ]
+            },
+            "properties": {
+                "osm_id": "5948540290",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-10-01"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5705003,
+                    22.1315377
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611080",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-02-01"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5703428,
+                    22.1329419
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611081",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-02-02"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56882270000001,
+                    22.1327318
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611082",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-02-03"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5677273,
+                    22.1329816
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611083",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-02-04"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5679541,
+                    22.1346452
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611084",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-02-05"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.569238,
+                    22.1351035
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611585",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-02-06"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5706897,
+                    22.135248
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611586",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-02-07"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5716484,
+                    22.1364152
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611587",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-02-08"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5723518,
+                    22.1362827
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611588",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-02-09"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5742416,
+                    22.1357426
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611589",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-02-A1"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.57562370000001,
+                    22.136324300000002
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611590",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-02-A2"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5712609,
+                    22.1352558
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611591",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-02-10"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.571075,
+                    22.133667
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611592",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-02-11"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5714709,
+                    22.1324921
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611593",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-02-12"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5720193,
+                    22.1310935
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611594",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-02-13"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5719887,
+                    22.1342256
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611595",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-02-B1"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5736664,
+                    22.1339801
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611596",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-02-B2"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5726576,
+                    22.1332977
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611597",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-02-B3"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5712727,
+                    22.133875600000003
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611598",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-02-B4"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5713108,
+                    22.1253705
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611599",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-05-01(1-06-01)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5722448,
+                    22.1264109
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611600",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-06-02"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5717859,
+                    22.1262929
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611601",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-06-03"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5703266,
+                    22.1266502
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611602",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-06-04"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5701865,
+                    22.1254124
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611603",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-06-05"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5695728,
+                    22.1249202
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611604",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-06-06"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5726571,
+                    22.1262162
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611605",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-05-02"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.57427470000002,
+                    22.1271039
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611606",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-05-03"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5736601,
+                    22.128069900000003
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611607",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-05-04(1-09-08)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5720537,
+                    22.1281662
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611608",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-05-05(1-09-07)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5702172,
+                    22.1276024
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611609",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-05-06(1-09-06)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5692231,
+                    22.1270024
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611610",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-05-07"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56851370000001,
+                    22.1262121
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611611",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-26(1-05-08)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5670053,
+                    22.1254448
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611612",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-25(1-05-09)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5659376,
+                    22.1246775
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611613",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-24(1-05-10)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5672465,
+                    22.1240988
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611614",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-23(1-05-11)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5688043,
+                    22.1243237
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611615",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-05-12"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5700378,
+                    22.1242523
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611616",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-05-13"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5692082,
+                    22.1123774
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611617",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-07-01"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5706583,
+                    22.1129083
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611618",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-07-02"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.572062,
+                    22.1134229
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611619",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-07-03"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5730377,
+                    22.1145826
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611620",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-07-04"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5719968,
+                    22.1148588
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611621",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-07-05"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.57094210000001,
+                    22.114314500000003
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611622",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-07-06"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5695725,
+                    22.1147568
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611623",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-07-08"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5706034,
+                    22.1149126
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611624",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-07-07"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5687292,
+                    22.115135
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611625",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-07-09"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.568139,
+                    22.1139571
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611626",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-07-10"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5738183,
+                    22.114142700000002
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611627",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-08-01"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.572741,
+                    22.1129558
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611628",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-08-02"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.571271,
+                    22.1123343
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611629",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-08-03"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5695069,
+                    22.1120785
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611630",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-08-04"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5681388,
+                    22.1124403
+                ]
+            },
+            "properties": {
+                "osm_id": "5948611631",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-08-05"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5647464,
+                    22.1176139
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720262",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-04-01"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5639019,
+                    22.1188073
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720263",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-04-02"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5620815,
+                    22.1189707
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720264",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-04-03"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56032070000002,
+                    22.1185896
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720265",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-04-04"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5585414,
+                    22.1185205
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720266",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-04-05"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5571492,
+                    22.1185028
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720267",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-04-06"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5739048,
+                    22.1283909
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720268",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-09-01"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5724594,
+                    22.1290146
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720269",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-09-02"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5709169,
+                    22.1287375
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720270",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-09-03"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5700622,
+                    22.1293767
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720271",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-09-04"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5687646,
+                    22.1281783
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720272",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-09-05"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55649060000002,
+                    22.1231161
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720273",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-03-01"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5557222,
+                    22.1224068
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720274",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-03-02"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5554511,
+                    22.1211547
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720275",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-03-03"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5563661,
+                    22.1217589
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720276",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-03-04"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5563224,
+                    22.1229362
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720277",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-03-05"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5576083,
+                    22.1226186
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720278",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-01"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55651870000001,
+                    22.1218944
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720279",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-02"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5560041,
+                    22.1212317
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720280",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-03"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5573391,
+                    22.1209704
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720281",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-04"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.558383,
+                    22.119946
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720282",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-05"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5598511,
+                    22.1196432
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720283",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-06"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5609419,
+                    22.1192934
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720284",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-07"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5607931,
+                    22.1184776
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720285",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-08"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5596153,
+                    22.117303900000003
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720286",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-09"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5583779,
+                    22.1169327
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720287",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-10"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5594115,
+                    22.1154474
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720288",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-11"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5610687,
+                    22.1158887
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720289",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-12"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5625636,
+                    22.1168081
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720290",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-13"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56355160000001,
+                    22.1163084
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720291",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-14"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5640647,
+                    22.1157021
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720292",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-15"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.563928,
+                    22.1168298
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720293",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-16"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5632881,
+                    22.1181796
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720294",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-17"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5623598,
+                    22.1192778
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720295",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-18"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5638511,
+                    22.1203717
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720296",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-19"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5650847,
+                    22.1214938
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720297",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.565387,
+                    22.122675900000004
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720298",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-21"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5660702,
+                    22.1233035
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720299",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-22"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5681735,
+                    22.12675
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720300",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-27"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5665785,
+                    22.1265159
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720301",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-28"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5655388,
+                    22.1257821
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720302",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-29"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5639855,
+                    22.1259116
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720303",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-30"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56280940000002,
+                    22.1250251
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720304",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-31"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5615262,
+                    22.1249701
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720305",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-32"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5613781,
+                    22.1253729
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720306",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-33"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5609961,
+                    22.1241192
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720307",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-34"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5598906,
+                    22.1243217
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720308",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-35"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5596407,
+                    22.1234248
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720309",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-36"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5602768,
+                    22.1223651
+                ]
+            },
+            "properties": {
+                "osm_id": "5948720310",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-01-37"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55067,
+                    22.1628678
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760737",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-02-01"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5501317,
+                    22.16168
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760738",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-02-02"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54871990000001,
+                    22.160604800000005
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760739",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-02-03"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5471301,
+                    22.1601856
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760740",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-02-04"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5456855,
+                    22.1592226
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760741",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-02-05"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5440366,
+                    22.158699
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760744",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-02-06"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5451928,
+                    22.1594428
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760745",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-02-07"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5458331,
+                    22.1607075
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760746",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-02-08"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5457849,
+                    22.161906600000002
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760747",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-02-09"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5473418,
+                    22.1619694
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760748",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-02-10"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5485625,
+                    22.1629953
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760749",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-02-11"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5690205,
+                    22.1596255
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760750",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-01-01"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5673272,
+                    22.1595472
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760751",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-01-02"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.566609,
+                    22.1607796
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760752",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-01-03"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5648541,
+                    22.1612811
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760753",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-01-04"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5636888,
+                    22.1606036
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760754",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-01-05"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5637519,
+                    22.1589826
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760755",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-01-06"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56319,
+                    22.1575011
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760756",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-01-07"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5626533,
+                    22.1561247
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760757",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-01-08"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5630471,
+                    22.1552791
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760758",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-01-09"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5643335,
+                    22.1539647
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760759",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-01-10"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5648631,
+                    22.1554336
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760760",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-01-11"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5663102,
+                    22.1560737
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760761",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-01-12"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56725,
+                    22.1574618
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760762",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-01-13"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5690446,
+                    22.158047
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760763",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-01-14"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5658261,
+                    22.1607817
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760764",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-01-15"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5651528,
+                    22.159547
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760765",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-01-16"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5660184,
+                    22.1581884
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760766",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-01-17"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5648049,
+                    22.1570163
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760767",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-01-18"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5633737,
+                    22.1557905
+                ]
+            },
+            "properties": {
+                "osm_id": "5948760768",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "2-01-19"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5580642,
+                    22.1253538
+                ]
+            },
+            "properties": {
+                "osm_id": "6532132790",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-11-03"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5590179,
+                    22.125836
+                ]
+            },
+            "properties": {
+                "osm_id": "6532132791",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-11-04"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5605499,
+                    22.1264998
+                ]
+            },
+            "properties": {
+                "osm_id": "6532132792",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-11-05"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5569059,
+                    22.1228309
+                ]
+            },
+            "properties": {
+                "osm_id": "6700039151",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-03-06"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5707362,
+                    22.1243527
+                ]
+            },
+            "properties": {
+                "osm_id": "6700039156",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-06-07"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5567916,
+                    22.1136773
+                ]
+            },
+            "properties": {
+                "osm_id": "7467504405",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-12-01"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5547492,
+                    22.1126272
+                ]
+            },
+            "properties": {
+                "osm_id": "7467511653",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-12-03"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5558851,
+                    22.1125836
+                ]
+            },
+            "properties": {
+                "osm_id": "7467523725",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-12-02"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5571395,
+                    22.1230251
+                ]
+            },
+            "properties": {
+                "osm_id": "8863181563",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C6"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5722214,
+                    22.1307161
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532735",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C46"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5717147,
+                    22.130732
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532736",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C38"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5671227,
+                    22.1317203
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532737",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C39"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5679586,
+                    22.1323973
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532738",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C40"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5723663,
+                    22.1355767
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532739",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C41"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5748912,
+                    22.1359641
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532740",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C42"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5709342,
+                    22.1341882
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532741",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C43"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.57388730000001,
+                    22.1337374
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532742",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C44"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5587265,
+                    22.1220587
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532743",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C1"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5576808,
+                    22.1226088
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532744",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C2"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5561088,
+                    22.1222075
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532745",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C3"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5559883,
+                    22.1212387
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532746",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C4"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5615814,
+                    22.1189995
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532747",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C8"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5635683,
+                    22.1169342
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532748",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C8a"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5631334,
+                    22.1156463
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532749",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C9"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.564412,
+                    22.1157257
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532750",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C11"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5620355,
+                    22.1189574
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532751",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C12"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5650787,
+                    22.121279
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532752",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C13"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56513370000002,
+                    22.1221738
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532753",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C15"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5672425,
+                    22.1241143
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532754",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C17"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5656283,
+                    22.1248585
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532755",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C27"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5689096,
+                    22.1264533
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532756",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C26"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5655212,
+                    22.125796400000002
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532757",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C28"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5639919,
+                    22.1259197
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532758",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C29"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5614746,
+                    22.125379
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532759",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C30"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.560667,
+                    22.1265297
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532760",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C49"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5709436,
+                    22.1591849
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532761",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "T1"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5666096,
+                    22.160796
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532762",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "T3"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5623793,
+                    22.1555489
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532763",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "T4"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56216240000002,
+                    22.1585937
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532764",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "T4a"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5613461,
+                    22.1546986
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532765",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "T5"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5662974,
+                    22.1585402
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532766",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "T6"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5707928,
+                    22.1588003
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532767",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "T1a"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5516221,
+                    22.1626447
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532768",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "T7"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5431821,
+                    22.1588768
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532769",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "T9"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5557528,
+                    22.1239065
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532770",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C5"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5557467,
+                    22.1175373
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532771",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C7"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5666259,
+                    22.1172752
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532772",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C36"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5724671,
+                    22.1262107
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532773",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C21"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5737031,
+                    22.1279954
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532774",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C23"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5731136,
+                    22.1284396
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532775",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C24a"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56955,
+                    22.1277614
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532776",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C25"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5703581,
+                    22.1242822
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532777",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5677905,
+                    22.1131104
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532778",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C31"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5706505,
+                    22.112914
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532779",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C31a"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5725366,
+                    22.115025
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532780",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C32"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5687012,
+                    22.1151385
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532781",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C35"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5689816,
+                    22.1156905
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532782",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C34"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5753235,
+                    22.128979200000003
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532783",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C37"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5737211,
+                    22.1283461
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532784",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C22"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5730423,
+                    22.1286301
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532785",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C24"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5782403,
+                    22.1340721
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532786",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C47"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5574009,
+                    22.1148859
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532787",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C51"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5557831,
+                    22.1130225
+                ]
+            },
+            "properties": {
+                "osm_id": "9869532788",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C52"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5753563,
+                    22.1335463
+                ]
+            },
+            "properties": {
+                "osm_id": "10151912143",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C45"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5774802,
+                    22.133053200000003
+                ]
+            },
+            "properties": {
+                "osm_id": "10151912145",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "1-10-07"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.57596450000001,
+                    22.2014563
+                ]
+            },
+            "properties": {
+                "osm_id": "11853319186",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "旅客詢問處 Informações Turísticas"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5493919,
+                    22.2160725
+                ]
+            },
+            "properties": {
+                "osm_id": "11853319188",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "旅客詢問處 Informações Turísticas"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5418441,
+                    22.2130158
+                ]
+            },
+            "properties": {
+                "osm_id": "11853319189",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "旅客詢問處 Informações Turísticas"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5590854,
+                    22.1975797
+                ]
+            },
+            "properties": {
+                "osm_id": "11853319190",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "旅客詢問處 Informações Turísticas"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5742219,
+                    22.1575971
+                ]
+            },
+            "properties": {
+                "osm_id": "11853323583",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "旅客詢問處 Informações Turísticas"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5768282,
+                    22.163282
+                ]
+            },
+            "properties": {
+                "osm_id": "11853323584",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "旅客詢問處 Informações Turísticas"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5771207,
+                    22.134099
+                ]
+            },
+            "properties": {
+                "osm_id": "12084974974",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C48"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.57499080000001,
+                    22.129755
+                ]
+            },
+            "properties": {
+                "osm_id": "12497451997",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "C37a"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5396305,
+                    22.1937934,
+                    113.5399637,
+                    22.1941029
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5396305,
+                            22.1939977
+                        ],
+                        [
+                            113.5397713,
+                            22.1941029
+                        ],
+                        [
+                            113.5399637,
+                            22.1939093
+                        ],
+                        [
+                            113.5398335,
+                            22.1937934
+                        ],
+                        [
+                            113.5396305,
+                            22.1939977
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "391321516",
+                "code": 2701,
+                "fclass": "tourist_info",
+                "name": "澳門商務旅遊中心 Macau Government Tourist Office"
+            }
+        }
+    ]
+}

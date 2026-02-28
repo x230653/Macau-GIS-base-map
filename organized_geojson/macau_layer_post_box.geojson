@@ -1,0 +1,421 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54310520000001,
+                    22.1584347
+                ]
+            },
+            "properties": {
+                "osm_id": "3100107810",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5474779,
+                    22.1631513
+                ]
+            },
+            "properties": {
+                "osm_id": "3100110021",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5401977,
+                    22.2111739
+                ]
+            },
+            "properties": {
+                "osm_id": "3231330624",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5654329,
+                    22.1515579
+                ]
+            },
+            "properties": {
+                "osm_id": "3296514024",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5551661,
+                    22.1525998
+                ]
+            },
+            "properties": {
+                "osm_id": "3387972980",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5562116,
+                    22.1563479
+                ]
+            },
+            "properties": {
+                "osm_id": "3387983895",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5573833,
+                    22.157019
+                ]
+            },
+            "properties": {
+                "osm_id": "3387983897",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5515468,
+                    22.1573447
+                ]
+            },
+            "properties": {
+                "osm_id": "3387983898",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5495746,
+                    22.1575752
+                ]
+            },
+            "properties": {
+                "osm_id": "3387983901",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5549666,
+                    22.1577493
+                ]
+            },
+            "properties": {
+                "osm_id": "3387983902",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54205,
+                    22.1584457
+                ]
+            },
+            "properties": {
+                "osm_id": "3387983918",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5568635,
+                    22.1590011
+                ]
+            },
+            "properties": {
+                "osm_id": "3387983919",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5541469,
+                    22.1605402
+                ]
+            },
+            "properties": {
+                "osm_id": "3387983920",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5437671,
+                    22.1607817
+                ]
+            },
+            "properties": {
+                "osm_id": "3387983921",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5561625,
+                    22.1610461
+                ]
+            },
+            "properties": {
+                "osm_id": "3387983922",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5433595,
+                    22.162534800000003
+                ]
+            },
+            "properties": {
+                "osm_id": "3387983923",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5601604,
+                    22.1625867
+                ]
+            },
+            "properties": {
+                "osm_id": "3387983924",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5675997,
+                    22.1626697
+                ]
+            },
+            "properties": {
+                "osm_id": "3387983927",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5441352,
+                    22.1631614
+                ]
+            },
+            "properties": {
+                "osm_id": "3387983946",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5409829,
+                    22.1923868
+                ]
+            },
+            "properties": {
+                "osm_id": "4277845903",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5527412,
+                    22.2093702
+                ]
+            },
+            "properties": {
+                "osm_id": "4284895418",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55209390000002,
+                    22.2131529
+                ]
+            },
+            "properties": {
+                "osm_id": "4335429442",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5482142,
+                    22.1959871
+                ]
+            },
+            "properties": {
+                "osm_id": "7299434885",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.537608,
+                    22.1884827
+                ]
+            },
+            "properties": {
+                "osm_id": "7563307119",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5356155,
+                    22.1939555
+                ]
+            },
+            "properties": {
+                "osm_id": "7985401398",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54340660000001,
+                    22.1933438
+                ]
+            },
+            "properties": {
+                "osm_id": "13264410077",
+                "code": 2004,
+                "fclass": "post_box",
+                "name": ""
+            }
+        }
+    ]
+}

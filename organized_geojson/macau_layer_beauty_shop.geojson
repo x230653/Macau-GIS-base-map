@@ -1,0 +1,325 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5470582,
+                    22.2046781
+                ]
+            },
+            "properties": {
+                "osm_id": "4816663642",
+                "code": 2529,
+                "fclass": "beauty_shop",
+                "name": "Signature Salon"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54558830000002,
+                    22.2001258
+                ]
+            },
+            "properties": {
+                "osm_id": "4816701734",
+                "code": 2529,
+                "fclass": "beauty_shop",
+                "name": "Beauty Salon"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5480271,
+                    22.2041918
+                ]
+            },
+            "properties": {
+                "osm_id": "4818508456",
+                "code": 2529,
+                "fclass": "beauty_shop",
+                "name": "Mix"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5497219,
+                    22.2019564
+                ]
+            },
+            "properties": {
+                "osm_id": "4818810088",
+                "code": 2529,
+                "fclass": "beauty_shop",
+                "name": "G2 Beauty"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55032290000001,
+                    22.2064609
+                ]
+            },
+            "properties": {
+                "osm_id": "4818810109",
+                "code": 2529,
+                "fclass": "beauty_shop",
+                "name": "One Beauty"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5499865,
+                    22.2075911
+                ]
+            },
+            "properties": {
+                "osm_id": "4818913422",
+                "code": 2529,
+                "fclass": "beauty_shop",
+                "name": "Na Na Nail"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54515870000002,
+                    22.2003028
+                ]
+            },
+            "properties": {
+                "osm_id": "4818913461",
+                "code": 2529,
+                "fclass": "beauty_shop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54387800000002,
+                    22.1981291
+                ]
+            },
+            "properties": {
+                "osm_id": "4818972721",
+                "code": 2529,
+                "fclass": "beauty_shop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5497557,
+                    22.20024
+                ]
+            },
+            "properties": {
+                "osm_id": "4820498402",
+                "code": 2529,
+                "fclass": "beauty_shop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54306180000002,
+                    22.2010943
+                ]
+            },
+            "properties": {
+                "osm_id": "4820741990",
+                "code": 2529,
+                "fclass": "beauty_shop",
+                "name": "Iéng Chi"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.542978,
+                    22.2027731
+                ]
+            },
+            "properties": {
+                "osm_id": "4820878907",
+                "code": 2529,
+                "fclass": "beauty_shop",
+                "name": "Salão de Beleza Pak Lai"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5448555,
+                    22.1992032
+                ]
+            },
+            "properties": {
+                "osm_id": "4821507129",
+                "code": 2529,
+                "fclass": "beauty_shop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5459548,
+                    22.2002088
+                ]
+            },
+            "properties": {
+                "osm_id": "4823123094",
+                "code": 2529,
+                "fclass": "beauty_shop",
+                "name": "H.T Beauty"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5459187,
+                    22.2001774
+                ]
+            },
+            "properties": {
+                "osm_id": "4823123095",
+                "code": 2529,
+                "fclass": "beauty_shop",
+                "name": "LC Beauty"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54561520000001,
+                    22.1951402
+                ]
+            },
+            "properties": {
+                "osm_id": "4829436806",
+                "code": 2529,
+                "fclass": "beauty_shop",
+                "name": "Ann Beauty Center"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55894190000001,
+                    22.158071100000004
+                ]
+            },
+            "properties": {
+                "osm_id": "4834829956",
+                "code": 2529,
+                "fclass": "beauty_shop",
+                "name": "Amazing Beauty"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5596024,
+                    22.1566699
+                ]
+            },
+            "properties": {
+                "osm_id": "4836981243",
+                "code": 2529,
+                "fclass": "beauty_shop",
+                "name": "Anson Beauty"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5435006,
+                    22.2037389
+                ]
+            },
+            "properties": {
+                "osm_id": "5495284525",
+                "code": 2529,
+                "fclass": "beauty_shop",
+                "name": "花唄美容"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5518796,
+                    22.2106525
+                ]
+            },
+            "properties": {
+                "osm_id": "5761102624",
+                "code": 2529,
+                "fclass": "beauty_shop",
+                "name": "花唄美容"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5424725,
+                    22.2107816
+                ]
+            },
+            "properties": {
+                "osm_id": "8008443022",
+                "code": 2529,
+                "fclass": "beauty_shop",
+                "name": "Aphrodite 天妍國際美容中心 2.0"
+            }
+        }
+    ]
+}

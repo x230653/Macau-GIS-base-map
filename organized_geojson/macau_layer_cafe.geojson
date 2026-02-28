@@ -1,0 +1,1743 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5468471,
+                    22.195889
+                ]
+            },
+            "properties": {
+                "osm_id": "3074286849",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "紅樹林"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5304318,
+                    22.1861044
+                ]
+            },
+            "properties": {
+                "osm_id": "3210223505",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "海事博物館露天茶座 Esplanada do Museu Marítimo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.565359,
+                    22.1514697
+                ]
+            },
+            "properties": {
+                "osm_id": "3296513975",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "星巴克 Starbucks"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5451502,
+                    22.1955102
+                ]
+            },
+            "properties": {
+                "osm_id": "3992035012",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Blooom Coffee House"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5397766,
+                    22.1949515
+                ]
+            },
+            "properties": {
+                "osm_id": "4164241790",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "金馬輪咖啡餅店"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5595584,
+                    22.1565609
+                ]
+            },
+            "properties": {
+                "osm_id": "4192666992",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Cuppa Coffee"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5502414,
+                    22.2137229
+                ]
+            },
+            "properties": {
+                "osm_id": "4199931854",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Cafe Voyage"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5377619,
+                    22.1798101
+                ]
+            },
+            "properties": {
+                "osm_id": "4199931855",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "音樂豆咖啡 Singing Bean Coffee"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5532844,
+                    22.2142145
+                ]
+            },
+            "properties": {
+                "osm_id": "4204366089",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Love Me"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5537408,
+                    22.2121886
+                ]
+            },
+            "properties": {
+                "osm_id": "4208960791",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "86 Cafe"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5427084,
+                    22.194098
+                ]
+            },
+            "properties": {
+                "osm_id": "4210715191",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Ufufu Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5381124,
+                    22.1927199
+                ]
+            },
+            "properties": {
+                "osm_id": "4335037995",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "世記咖啡 Café Sei Kee"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5399076,
+                    22.1944808
+                ]
+            },
+            "properties": {
+                "osm_id": "4335084589",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "勝記咖啡 Café Seng Kei"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5453437,
+                    22.1962828
+                ]
+            },
+            "properties": {
+                "osm_id": "4394221994",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "禮記雪糕"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5543686,
+                    22.1583
+                ]
+            },
+            "properties": {
+                "osm_id": "4424808709",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5579781,
+                    22.1536118
+                ]
+            },
+            "properties": {
+                "osm_id": "4424826993",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Premier One"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.554427,
+                    22.158238
+                ]
+            },
+            "properties": {
+                "osm_id": "4424852189",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5501713,
+                    22.1863884
+                ]
+            },
+            "properties": {
+                "osm_id": "4430582689",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5497035,
+                    22.1588441
+                ]
+            },
+            "properties": {
+                "osm_id": "4730594122",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "KAFKA Sweets & Gourmandises 卡夫卡"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5564014,
+                    22.1528487
+                ]
+            },
+            "properties": {
+                "osm_id": "4730599623",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "monchhichi"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5523954,
+                    22.1212534
+                ]
+            },
+            "properties": {
+                "osm_id": "4733669121",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "漢記咖啡"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5553413,
+                    22.1523306
+                ]
+            },
+            "properties": {
+                "osm_id": "4733681322",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "青洲灶記咖啡 (雞翼，辣魚包)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5511706,
+                    22.1182233
+                ]
+            },
+            "properties": {
+                "osm_id": "4733802521",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "安德魯咖啡店 Lord Stow's Cafe"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5355144,
+                    22.189133900000005
+                ]
+            },
+            "properties": {
+                "osm_id": "4735533221",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5462397,
+                    22.2034136
+                ]
+            },
+            "properties": {
+                "osm_id": "4818913451",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Heong Tou Cafe"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.543605,
+                    22.1977011
+                ]
+            },
+            "properties": {
+                "osm_id": "4818945543",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Alves Café"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5436852,
+                    22.1981334
+                ]
+            },
+            "properties": {
+                "osm_id": "4818972726",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5528123,
+                    22.2017288
+                ]
+            },
+            "properties": {
+                "osm_id": "4829652507",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Alves Café"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5432285,
+                    22.1937491
+                ]
+            },
+            "properties": {
+                "osm_id": "4829676795",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Café E.S.Kimo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5455608,
+                    22.1965332
+                ]
+            },
+            "properties": {
+                "osm_id": "4831451088",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "KAFKA"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5517332,
+                    22.1907576
+                ]
+            },
+            "properties": {
+                "osm_id": "4833498025",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Akasaka Café"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5530275,
+                    22.1911957
+                ]
+            },
+            "properties": {
+                "osm_id": "4833567988",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Akasaka Café"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5519591,
+                    22.1907973
+                ]
+            },
+            "properties": {
+                "osm_id": "4833567996",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Simply Food and Coffee"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5384379,
+                    22.1977721
+                ]
+            },
+            "properties": {
+                "osm_id": "4851287022",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5517822,
+                    22.1921887
+                ]
+            },
+            "properties": {
+                "osm_id": "4866325623",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "est. de comidas chin fong"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5392503,
+                    22.1921445
+                ]
+            },
+            "properties": {
+                "osm_id": "4962599521",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5431036,
+                    22.2014376
+                ]
+            },
+            "properties": {
+                "osm_id": "5007609322",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "樂點咖啡"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5487884,
+                    22.2012144
+                ]
+            },
+            "properties": {
+                "osm_id": "5007672121",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5485771,
+                    22.2036174
+                ]
+            },
+            "properties": {
+                "osm_id": "5144263621",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5566988,
+                    22.153491
+                ]
+            },
+            "properties": {
+                "osm_id": "5144286021",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5428939,
+                    22.197863300000005
+                ]
+            },
+            "properties": {
+                "osm_id": "5144294522",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Cafe Philo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5545952,
+                    22.1571365
+                ]
+            },
+            "properties": {
+                "osm_id": "5180662621",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55956800000001,
+                    22.1632905
+                ]
+            },
+            "properties": {
+                "osm_id": "5235163206",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "中心咖啡店"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54035290000002,
+                    22.1901461
+                ]
+            },
+            "properties": {
+                "osm_id": "5515419727",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Caffe E.S. Kimo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5406891,
+                    22.1968074
+                ]
+            },
+            "properties": {
+                "osm_id": "5532949521",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "星巴克 Starbucks"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5419154,
+                    22.1919386
+                ]
+            },
+            "properties": {
+                "osm_id": "5542495721",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Caravela"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5572001,
+                    22.1531366
+                ]
+            },
+            "properties": {
+                "osm_id": "5606474921",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Cafe Veng Koi"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5569123,
+                    22.1537906
+                ]
+            },
+            "properties": {
+                "osm_id": "5606474923",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Kafelaku Coffee"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5399357,
+                    22.1964983
+                ]
+            },
+            "properties": {
+                "osm_id": "5911059788",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Piri-Piri"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5379298,
+                    22.194473
+                ]
+            },
+            "properties": {
+                "osm_id": "6033684288",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Акулий плавник"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5416129,
+                    22.1939824
+                ]
+            },
+            "properties": {
+                "osm_id": "6178191888",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Bless Juice Bar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5575195,
+                    22.1530722
+                ]
+            },
+            "properties": {
+                "osm_id": "6178191985",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "rooftopmacau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5510963,
+                    22.1612918
+                ]
+            },
+            "properties": {
+                "osm_id": "6636571185",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5552681,
+                    22.152475
+                ]
+            },
+            "properties": {
+                "osm_id": "6646099472",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5411203,
+                    22.1894977
+                ]
+            },
+            "properties": {
+                "osm_id": "6646117327",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Cuppacoffee"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.554807,
+                    22.156621
+                ]
+            },
+            "properties": {
+                "osm_id": "6646117328",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5398556,
+                    22.1962381
+                ]
+            },
+            "properties": {
+                "osm_id": "6656938985",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "A Porta da Arte"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5372835,
+                    22.1950338
+                ]
+            },
+            "properties": {
+                "osm_id": "6926725285",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "三元粥品專家"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.553781,
+                    22.160626
+                ]
+            },
+            "properties": {
+                "osm_id": "7632802506",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "星巴克 Starbucks"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5403945,
+                    22.1901028
+                ]
+            },
+            "properties": {
+                "osm_id": "7658892843",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "星巴克 Starbucks"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5423559,
+                    22.1941634
+                ]
+            },
+            "properties": {
+                "osm_id": "7658892847",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "星巴克 Starbucks"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5683451,
+                    22.1466766
+                ]
+            },
+            "properties": {
+                "osm_id": "8999397554",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Starbucks Reserve"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5398849,
+                    22.1927859
+                ]
+            },
+            "properties": {
+                "osm_id": "9689286317",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5506217,
+                    22.1916826
+                ]
+            },
+            "properties": {
+                "osm_id": "9729537117",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "GOTA COFFEE"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5671069,
+                    22.1486527
+                ]
+            },
+            "properties": {
+                "osm_id": "9817756145",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "星巴克 Starbucks"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.564996,
+                    22.147326
+                ]
+            },
+            "properties": {
+                "osm_id": "9817756146",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "星巴克 Starbucks"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5606336,
+                    22.1472418
+                ]
+            },
+            "properties": {
+                "osm_id": "10063864599",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "星巴克 Starbucks"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.550625,
+                    22.1864893
+                ]
+            },
+            "properties": {
+                "osm_id": "10682689335",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "花花fafafafafafa花花"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.539257,
+                    22.1971979
+                ]
+            },
+            "properties": {
+                "osm_id": "10713633235",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Fitment Lifestyle Studio"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5735326,
+                    22.1440552
+                ]
+            },
+            "properties": {
+                "osm_id": "10970178769",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "星巴克 Starbucks"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5342289,
+                    22.1903386
+                ]
+            },
+            "properties": {
+                "osm_id": "11071998339",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Portuguese Bakery"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.540372,
+                    22.192645000000002
+                ]
+            },
+            "properties": {
+                "osm_id": "11259011239",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "星巴克 Starbucks"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5432413,
+                    22.1994495
+                ]
+            },
+            "properties": {
+                "osm_id": "11259031637",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5381703,
+                    22.1944572
+                ]
+            },
+            "properties": {
+                "osm_id": "11260098437",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Brew Lab"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.540122,
+                    22.2022088
+                ]
+            },
+            "properties": {
+                "osm_id": "11368292869",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5407134,
+                    22.193878900000005
+                ]
+            },
+            "properties": {
+                "osm_id": "11368633669",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55777490000001,
+                    22.1571489
+                ]
+            },
+            "properties": {
+                "osm_id": "11401270735",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "KOI Thé"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5526727,
+                    22.1598962
+                ]
+            },
+            "properties": {
+                "osm_id": "11617795066",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "喜茶 Heytea"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5618337,
+                    22.1487024
+                ]
+            },
+            "properties": {
+                "osm_id": "11617795067",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "喜茶 Heytea"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5545945,
+                    22.1496017
+                ]
+            },
+            "properties": {
+                "osm_id": "11617795068",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "喜茶 Heytea"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5427579,
+                    22.1939764
+                ]
+            },
+            "properties": {
+                "osm_id": "11617815965",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "喜茶 Heytea"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5427244,
+                    22.1939975
+                ]
+            },
+            "properties": {
+                "osm_id": "11617815966",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "茶理宜世"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5515267,
+                    22.2077106
+                ]
+            },
+            "properties": {
+                "osm_id": "11617832172",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "星巴克 Starbucks"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5434356,
+                    22.194057
+                ]
+            },
+            "properties": {
+                "osm_id": "11641368247",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "KOI"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5427235,
+                    22.1939328
+                ]
+            },
+            "properties": {
+                "osm_id": "11641368248",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "天仁茗茶"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5405818,
+                    22.1965591
+                ]
+            },
+            "properties": {
+                "osm_id": "11641368255",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "星巴克 Starbucks"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5405268,
+                    22.1971539
+                ]
+            },
+            "properties": {
+                "osm_id": "11641368256",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "% Arabica"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.558911,
+                    22.1972643
+                ]
+            },
+            "properties": {
+                "osm_id": "11853319191",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "星巴克 Starbucks"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.551279,
+                    22.1185094
+                ]
+            },
+            "properties": {
+                "osm_id": "11950059485",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "安德魯花園咖啡店 Lord Stow's Garden Cafe"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5396145,
+                    22.191538900000005
+                ]
+            },
+            "properties": {
+                "osm_id": "11978530369",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Vegetarian Cafe"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5595855,
+                    22.1417385
+                ]
+            },
+            "properties": {
+                "osm_id": "12188494487",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "星巴克 Starbucks"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5396109,
+                    22.1940487
+                ]
+            },
+            "properties": {
+                "osm_id": "12450972008",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "麥口咖啡"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5527492,
+                    22.159933
+                ]
+            },
+            "properties": {
+                "osm_id": "12470368009",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Chénson"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.547468,
+                    22.200985300000003
+                ]
+            },
+            "properties": {
+                "osm_id": "12470769779",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Connect Coffee Roasters"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5398884,
+                    22.1964855
+                ]
+            },
+            "properties": {
+                "osm_id": "12470769780",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Connect Coffee Roasters"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5570662,
+                    22.1532754
+                ]
+            },
+            "properties": {
+                "osm_id": "12828886896",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "茶百道"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5573014,
+                    22.1530672
+                ]
+            },
+            "properties": {
+                "osm_id": "12828886897",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "老虎堂"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5578706,
+                    22.1570401
+                ]
+            },
+            "properties": {
+                "osm_id": "12828886898",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "1點點"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5578478,
+                    22.1572106
+                ]
+            },
+            "properties": {
+                "osm_id": "12828886899",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "茶理宜世"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5746733,
+                    22.1580836
+                ]
+            },
+            "properties": {
+                "osm_id": "13176244330",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "星巴克 Starbucks"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5408441,
+                    22.1938678
+                ]
+            },
+            "properties": {
+                "osm_id": "13478870838",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Cali Boy"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56611620000001,
+                    22.14603
+                ]
+            },
+            "properties": {
+                "osm_id": "13482113223",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "安德魯餅店及咖啡店 倫敦人店"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5441078,
+                    22.2019923
+                ]
+            },
+            "properties": {
+                "osm_id": "13523381886",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Common Room （新橋店）"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5477876,
+                    22.203838
+                ]
+            },
+            "properties": {
+                "osm_id": "13545152308",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Artigiano Coffee 艾奇諾咖啡"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5570435,
+                    22.2089741
+                ]
+            },
+            "properties": {
+                "osm_id": "13576167071",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "KOI Thé"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5313497,
+                    22.1872914
+                ]
+            },
+            "properties": {
+                "osm_id": "13587088101",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Choi Kei Noodle Shop"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5892471,
+                    22.130722,
+                    113.58935350000002,
+                    22.1308544
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5892471,
+                            22.1307416
+                        ],
+                        [
+                            113.5892849,
+                            22.1308544
+                        ],
+                        [
+                            113.58935350000002,
+                            22.1308348
+                        ],
+                        [
+                            113.5893158,
+                            22.130722
+                        ],
+                        [
+                            113.5892471,
+                            22.1307416
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "333975756",
+                "code": 2303,
+                "fclass": "cafe",
+                "name": "Hold On To Hope Cafe"
+            }
+        }
+    ]
+}

@@ -1,0 +1,1369 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5435078,
+                    22.1884065
+                ]
+            },
+            "properties": {
+                "osm_id": "1793358408",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5317092,
+                    22.1795429
+                ]
+            },
+            "properties": {
+                "osm_id": "3100110600",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "融和門 Portas do Entendimento"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.539284,
+                    22.200642
+                ]
+            },
+            "properties": {
+                "osm_id": "4082314901",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "賈梅士洞 Gruta de Camões"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.539379,
+                    22.2001257
+                ]
+            },
+            "properties": {
+                "osm_id": "4082314902",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "擁抱 Abraço"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5402775,
+                    22.1916222
+                ]
+            },
+            "properties": {
+                "osm_id": "4223812229",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "歐維士石像 Monumento a Jorge Álvares"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54001210000001,
+                    22.196737
+                ]
+            },
+            "properties": {
+                "osm_id": "4432537890",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "Street Art & Alternative Stores"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5424592,
+                    22.1995866
+                ]
+            },
+            "properties": {
+                "osm_id": "5117496072",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "孫中山雕像 Estátua de Sun Yat-Sen"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5680698,
+                    22.1475532
+                ]
+            },
+            "properties": {
+                "osm_id": "5418613442",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "MGM 金獅"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55945950000002,
+                    22.2113248
+                ]
+            },
+            "properties": {
+                "osm_id": "5732202951",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "東方明珠 Pérola Oriental"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5706361,
+                    22.1207419
+                ]
+            },
+            "properties": {
+                "osm_id": "6515764968",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "人魚雕塑 Escultura de Sereia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5524105,
+                    22.2039401
+                ]
+            },
+            "properties": {
+                "osm_id": "7671255495",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "聖若望鮑思高塑像 San Giovanni Bosco Statue"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5465512,
+                    22.2162325
+                ]
+            },
+            "properties": {
+                "osm_id": "7671321889",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "孫中山雕像 Estátua de Sun Yat-Sen"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5489828,
+                    22.2000725
+                ]
+            },
+            "properties": {
+                "osm_id": "7671337107",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "孫中山雕像 Estátua de Sun Yat-Sen"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5546804,
+                    22.1625797
+                ]
+            },
+            "properties": {
+                "osm_id": "7671450047",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "宋玉生 Dr. Carlos Augusto Corrêa Paes d’Assumpção"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5638161,
+                    22.148566
+                ]
+            },
+            "properties": {
+                "osm_id": "7672507059",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "蛇 (十二生肖雕塑) Serpente (Esculturas do 12 Signos Chineses)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5637866,
+                    22.147761100000004
+                ]
+            },
+            "properties": {
+                "osm_id": "7672507060",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "馬 (十二生肖雕塑) Cavalo (Esculturas do 12 Signos Chineses)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5637088,
+                    22.1461736
+                ]
+            },
+            "properties": {
+                "osm_id": "7672507061",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "猴 (十二生肖雕塑) Macaco (Esculturas do 12 Signos Chineses)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5637479,
+                    22.1469464
+                ]
+            },
+            "properties": {
+                "osm_id": "7672507062",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "羊 (十二生肖雕塑) Cabra (Esculturas do 12 Signos Chineses)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5636686,
+                    22.1453775
+                ]
+            },
+            "properties": {
+                "osm_id": "7672507063",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "雞 (十二生肖雕塑) Galo (Esculturas do 12 Signos Chineses)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.563631,
+                    22.1445911
+                ]
+            },
+            "properties": {
+                "osm_id": "7672507064",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "狗 (十二生肖雕塑) Cão (Esculturas do 12 Signos Chineses)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5635827,
+                    22.1437414
+                ]
+            },
+            "properties": {
+                "osm_id": "7672507065",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "豬 (十二生肖雕塑) Porco (Esculturas do 12 Signos Chineses)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5635398,
+                    22.1429887
+                ]
+            },
+            "properties": {
+                "osm_id": "7672507066",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "鼠 (十二生肖雕塑) Rato (Esculturas do 12 Signos Chineses)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5635184,
+                    22.1422061
+                ]
+            },
+            "properties": {
+                "osm_id": "7672507067",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "牛 (十二生肖雕塑) Boi (Esculturas do 12 Signos Chineses)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5634808,
+                    22.141421
+                ]
+            },
+            "properties": {
+                "osm_id": "7672507068",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "虎 (十二生肖雕塑) Tigre (Esculturas do 12 Signos Chineses)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56344590000002,
+                    22.140611100000005
+                ]
+            },
+            "properties": {
+                "osm_id": "7672507069",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "兔 (十二生肖雕塑) Coelho (Esculturas do 12 Signos Chineses)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56386,
+                    22.1493566
+                ]
+            },
+            "properties": {
+                "osm_id": "7672507070",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "龍 (十二生肖雕塑) Dragão (Esculturas do 12 Signos Chineses)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54422560000002,
+                    22.1329644
+                ]
+            },
+            "properties": {
+                "osm_id": "7729882691",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "博雅之璧 A Muralha da Grande Sabedoria"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5395228,
+                    22.2015294
+                ]
+            },
+            "properties": {
+                "osm_id": "9189251472",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "金大建 Andrew Kim Taegon"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5532076,
+                    22.15633
+                ]
+            },
+            "properties": {
+                "osm_id": "9255023356",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "勝利在望 O Tento da Vitória"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5535093,
+                    22.1561686
+                ]
+            },
+            "properties": {
+                "osm_id": "9255023357",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "壯志凌雲 Corpo e Alma"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5505408,
+                    22.1910119
+                ]
+            },
+            "properties": {
+                "osm_id": "9339462424",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "樹"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5494585,
+                    22.1906443
+                ]
+            },
+            "properties": {
+                "osm_id": "9339462425",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "樹"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5697248,
+                    22.1410592
+                ]
+            },
+            "properties": {
+                "osm_id": "9706451879",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "揚帆"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.531591,
+                    22.1814993
+                ]
+            },
+            "properties": {
+                "osm_id": "9843430987",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "亨利．杜南 Henri Dunant"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53934100000001,
+                    22.1932341
+                ]
+            },
+            "properties": {
+                "osm_id": "12156871686",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "狄若翰 João de Deus"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5394515,
+                    22.1931353
+                ]
+            },
+            "properties": {
+                "osm_id": "12156871687",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "賈梅士 Luís Vaz de Camões"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5406069,
+                    22.1935871
+                ]
+            },
+            "properties": {
+                "osm_id": "12156929707",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "賈尼勞主教 D. Belchior Carneiro"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54700840000001,
+                    22.1899215
+                ]
+            },
+            "properties": {
+                "osm_id": "12156947936",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "若瑟·山度士·飛利拉 Jose dos Santos Ferreira"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5477313,
+                    22.1902455
+                ]
+            },
+            "properties": {
+                "osm_id": "12156947937",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "鄭觀應 Zheng Guanying"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5474553,
+                    22.2096826
+                ]
+            },
+            "properties": {
+                "osm_id": "12156952959",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "林則徐 Lin Zexu"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5528701,
+                    22.1918123
+                ]
+            },
+            "properties": {
+                "osm_id": "12156958865",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "冼星海 Xian Xing Hai"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5595324,
+                    22.1543082
+                ]
+            },
+            "properties": {
+                "osm_id": "12346540667",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "賈梅士"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5642781,
+                    22.1449317
+                ]
+            },
+            "properties": {
+                "osm_id": "12438168501",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "Boedicea"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5409993,
+                    22.1938977
+                ]
+            },
+            "properties": {
+                "osm_id": "13481904791",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5462619,
+                    22.2076694
+                ]
+            },
+            "properties": {
+                "osm_id": "13482189975",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "小孩與狗 Criança e Cão"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5533426,
+                    22.1943705,
+                    113.5534671,
+                    22.1944866
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5533426,
+                            22.1944378
+                        ],
+                        [
+                            113.5533498,
+                            22.1944568
+                        ],
+                        [
+                            113.5533635,
+                            22.1944725
+                        ],
+                        [
+                            113.5533823,
+                            22.1944828
+                        ],
+                        [
+                            113.5534037,
+                            22.1944866
+                        ],
+                        [
+                            113.5534252,
+                            22.1944833
+                        ],
+                        [
+                            113.5534443,
+                            22.1944735
+                        ],
+                        [
+                            113.5534585,
+                            22.1944582
+                        ],
+                        [
+                            113.5534658,
+                            22.194441300000005
+                        ],
+                        [
+                            113.5534671,
+                            22.1944232
+                        ],
+                        [
+                            113.5534623,
+                            22.1944055
+                        ],
+                        [
+                            113.55345180000002,
+                            22.1943901
+                        ],
+                        [
+                            113.5534367,
+                            22.194378500000003
+                        ],
+                        [
+                            113.55341840000001,
+                            22.1943717
+                        ],
+                        [
+                            113.5533988,
+                            22.1943705
+                        ],
+                        [
+                            113.5533798,
+                            22.194375
+                        ],
+                        [
+                            113.5533632,
+                            22.1943847
+                        ],
+                        [
+                            113.5533506,
+                            22.194398700000004
+                        ],
+                        [
+                            113.5533429,
+                            22.1944176
+                        ],
+                        [
+                            113.5533426,
+                            22.1944378
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "192179914",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "盛世蓮花 Lotus Flower in Full Bloom"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.564003,
+                    22.1236158,
+                    113.564172,
+                    22.1237698
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.564003,
+                            22.1236978
+                        ],
+                        [
+                            113.5640379,
+                            22.1237499
+                        ],
+                        [
+                            113.56409690000001,
+                            22.1237698
+                        ],
+                        [
+                            113.5641559,
+                            22.123737500000004
+                        ],
+                        [
+                            113.564172,
+                            22.1236754
+                        ],
+                        [
+                            113.5641452,
+                            22.1236307
+                        ],
+                        [
+                            113.5640808,
+                            22.1236158
+                        ],
+                        [
+                            113.5640272,
+                            22.1236356
+                        ],
+                        [
+                            113.564003,
+                            22.1236978
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "229196841",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "媽祖塑像 Estátua da Deusa A-Ma"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.55204770000002,
+                    22.1856913,
+                    113.5522352,
+                    22.185865000000003
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.55204770000002,
+                            22.1857865
+                        ],
+                        [
+                            113.5520535,
+                            22.1858094
+                        ],
+                        [
+                            113.5520657,
+                            22.18583
+                        ],
+                        [
+                            113.5520834,
+                            22.1858468
+                        ],
+                        [
+                            113.5521038,
+                            22.1858581
+                        ],
+                        [
+                            113.5521265,
+                            22.1858643
+                        ],
+                        [
+                            113.5521502,
+                            22.185865000000003
+                        ],
+                        [
+                            113.5521734,
+                            22.1858601
+                        ],
+                        [
+                            113.5521945,
+                            22.1858502
+                        ],
+                        [
+                            113.5522122,
+                            22.1858355
+                        ],
+                        [
+                            113.5522255,
+                            22.1858173
+                        ],
+                        [
+                            113.5522333,
+                            22.1857965
+                        ],
+                        [
+                            113.5522352,
+                            22.1857747
+                        ],
+                        [
+                            113.5522313,
+                            22.1857531
+                        ],
+                        [
+                            113.5522216,
+                            22.185733
+                        ],
+                        [
+                            113.55220680000001,
+                            22.1857158
+                        ],
+                        [
+                            113.5521864,
+                            22.1857019
+                        ],
+                        [
+                            113.5521627,
+                            22.1856936
+                        ],
+                        [
+                            113.5521374,
+                            22.1856913
+                        ],
+                        [
+                            113.5521124,
+                            22.1856955
+                        ],
+                        [
+                            113.5520896,
+                            22.1857056
+                        ],
+                        [
+                            113.5520705,
+                            22.1857211
+                        ],
+                        [
+                            113.5520565,
+                            22.1857407
+                        ],
+                        [
+                            113.5520488,
+                            22.1857631
+                        ],
+                        [
+                            113.55204770000002,
+                            22.1857865
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "231068755",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "觀音蓮花苑 Centro de Ecuménico Kun Iam"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5632456,
+                    22.1394726,
+                    113.56359,
+                    22.1423852
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5632456,
+                            22.1394957
+                        ],
+                        [
+                            113.5632603,
+                            22.1395147
+                        ],
+                        [
+                            113.5632836,
+                            22.1395453
+                        ],
+                        [
+                            113.5633148,
+                            22.139606
+                        ],
+                        [
+                            113.5633324,
+                            22.1396601
+                        ],
+                        [
+                            113.5633436,
+                            22.1397186
+                        ],
+                        [
+                            113.5634671,
+                            22.1423643
+                        ],
+                        [
+                            113.56348850000002,
+                            22.1423793
+                        ],
+                        [
+                            113.5635221,
+                            22.1423852
+                        ],
+                        [
+                            113.56355160000001,
+                            22.142383
+                        ],
+                        [
+                            113.5635748,
+                            22.1423741
+                        ],
+                        [
+                            113.56359,
+                            22.1423533
+                        ],
+                        [
+                            113.5634663,
+                            22.139721
+                        ],
+                        [
+                            113.5634641,
+                            22.1396734
+                        ],
+                        [
+                            113.563472,
+                            22.1396179
+                        ],
+                        [
+                            113.5634895,
+                            22.139565
+                        ],
+                        [
+                            113.56351380000001,
+                            22.1395221
+                        ],
+                        [
+                            113.5635318,
+                            22.1394906
+                        ],
+                        [
+                            113.5635436,
+                            22.1394726
+                        ],
+                        [
+                            113.5634967,
+                            22.1394888
+                        ],
+                        [
+                            113.5634403,
+                            22.1395015
+                        ],
+                        [
+                            113.56338840000001,
+                            22.139507400000003
+                        ],
+                        [
+                            113.5633387,
+                            22.139508000000003
+                        ],
+                        [
+                            113.5632812,
+                            22.1395025
+                        ],
+                        [
+                            113.5632456,
+                            22.1394957
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "317670571",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "十二生肖像-2 Esculturas do 12 Signos Chineses-2"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5634955,
+                    22.1426677,
+                    113.56381680000001,
+                    22.147215
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5634955,
+                            22.142686
+                        ],
+                        [
+                            113.5636938,
+                            22.1471397
+                        ],
+                        [
+                            113.5637443,
+                            22.147156
+                        ],
+                        [
+                            113.56381680000001,
+                            22.147215
+                        ],
+                        [
+                            113.5635775,
+                            22.1426836
+                        ],
+                        [
+                            113.5635545,
+                            22.1426677
+                        ],
+                        [
+                            113.5635189,
+                            22.142669000000005
+                        ],
+                        [
+                            113.5634955,
+                            22.142686
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "354089720",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "十二生肖像-1 Esculturas do 12 Signos Chineses-1"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5517322,
+                    22.1991034,
+                    113.5521225,
+                    22.1993404
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5517322,
+                            22.199120700000005
+                        ],
+                        [
+                            113.5521138,
+                            22.1993404
+                        ],
+                        [
+                            113.5521225,
+                            22.1993227
+                        ],
+                        [
+                            113.551745,
+                            22.1991034
+                        ],
+                        [
+                            113.5517322,
+                            22.199120700000005
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "653296258",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "旅程 - 石刻壁畫 ''Viagem'' - Painel em Pedra Gravada"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5489848,
+                    22.1634039,
+                    113.5492069,
+                    22.1635715
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5489848,
+                            22.1634163
+                        ],
+                        [
+                            113.5490111,
+                            22.1635715
+                        ],
+                        [
+                            113.5492015,
+                            22.1635593
+                        ],
+                        [
+                            113.5492069,
+                            22.1634039
+                        ],
+                        [
+                            113.5489848,
+                            22.1634163
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "818947757",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "氹仔眺望台 Miradouro da Taipa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5490083,
+                    22.1856787,
+                    113.54912020000002,
+                    22.1857826
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5490083,
+                            22.1857243
+                        ],
+                        [
+                            113.5490089,
+                            22.1857406
+                        ],
+                        [
+                            113.54901490000002,
+                            22.185756
+                        ],
+                        [
+                            113.5490257,
+                            22.1857689
+                        ],
+                        [
+                            113.5490403,
+                            22.185778100000004
+                        ],
+                        [
+                            113.5490572,
+                            22.1857826
+                        ],
+                        [
+                            113.5490749,
+                            22.1857821
+                        ],
+                        [
+                            113.5490915,
+                            22.1857765
+                        ],
+                        [
+                            113.5491054,
+                            22.1857665
+                        ],
+                        [
+                            113.5491153,
+                            22.1857529
+                        ],
+                        [
+                            113.54912020000002,
+                            22.1857372
+                        ],
+                        [
+                            113.5491192,
+                            22.1857191
+                        ],
+                        [
+                            113.5491116,
+                            22.1857024
+                        ],
+                        [
+                            113.5490982,
+                            22.1856892
+                        ],
+                        [
+                            113.54908080000001,
+                            22.1856809
+                        ],
+                        [
+                            113.5490614,
+                            22.1856787
+                        ],
+                        [
+                            113.5490423,
+                            22.1856827
+                        ],
+                        [
+                            113.5490259,
+                            22.185692500000002
+                        ],
+                        [
+                            113.5490141,
+                            22.185707
+                        ],
+                        [
+                            113.5490083,
+                            22.1857243
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "823036882",
+                "code": 2725,
+                "fclass": "artwork",
+                "name": "美高梅金獅 Golden Lion of MGM"
+            }
+        }
+    ]
+}

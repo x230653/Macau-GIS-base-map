@@ -1,0 +1,485 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5585313,
+                    22.1199811
+                ]
+            },
+            "properties": {
+                "osm_id": "2697520382",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5664424,
+                    22.1241442
+                ]
+            },
+            "properties": {
+                "osm_id": "2697520715",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5472079,
+                    22.1977441
+                ]
+            },
+            "properties": {
+                "osm_id": "5264125721",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5472834,
+                    22.1978283
+                ]
+            },
+            "properties": {
+                "osm_id": "5264125722",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54734960000002,
+                    22.1979253
+                ]
+            },
+            "properties": {
+                "osm_id": "5264125723",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5475098,
+                    22.1980964
+                ]
+            },
+            "properties": {
+                "osm_id": "5264125724",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54743120000002,
+                    22.198018
+                ]
+            },
+            "properties": {
+                "osm_id": "5264125725",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5471308,
+                    22.1976628
+                ]
+            },
+            "properties": {
+                "osm_id": "5264125726",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54704,
+                    22.1975601
+                ]
+            },
+            "properties": {
+                "osm_id": "5264125727",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5579186,
+                    22.203294
+                ]
+            },
+            "properties": {
+                "osm_id": "6239245885",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5469085,
+                    22.1618934
+                ]
+            },
+            "properties": {
+                "osm_id": "6239246286",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55735620000002,
+                    22.1209462
+                ]
+            },
+            "properties": {
+                "osm_id": "6594535688",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5478662,
+                    22.2088516
+                ]
+            },
+            "properties": {
+                "osm_id": "6938895786",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5698805,
+                    22.1190925
+                ]
+            },
+            "properties": {
+                "osm_id": "10061737348",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5698829,
+                    22.1190438
+                ]
+            },
+            "properties": {
+                "osm_id": "10061737349",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5698694,
+                    22.1190189
+                ]
+            },
+            "properties": {
+                "osm_id": "10061737350",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5541322,
+                    22.1930609
+                ]
+            },
+            "properties": {
+                "osm_id": "13431395201",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.554149,
+                    22.1930207
+                ]
+            },
+            "properties": {
+                "osm_id": "13431395301",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5541829,
+                    22.1929822
+                ]
+            },
+            "properties": {
+                "osm_id": "13431395401",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5542254,
+                    22.1929334
+                ]
+            },
+            "properties": {
+                "osm_id": "13431395402",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5542851,
+                    22.1929182
+                ]
+            },
+            "properties": {
+                "osm_id": "13431395501",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5543462,
+                    22.1929093
+                ]
+            },
+            "properties": {
+                "osm_id": "13431395601",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.560048,
+                    22.1184485
+                ]
+            },
+            "properties": {
+                "osm_id": "13505835702",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55826840000002,
+                    22.1548724
+                ]
+            },
+            "properties": {
+                "osm_id": "13588571108",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5598921,
+                    22.1538506
+                ]
+            },
+            "properties": {
+                "osm_id": "13588571110",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55981390000001,
+                    22.1538227
+                ]
+            },
+            "properties": {
+                "osm_id": "13588571113",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5586617,
+                    22.1547654
+                ]
+            },
+            "properties": {
+                "osm_id": "13588571114",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5597793,
+                    22.153804000000004
+                ]
+            },
+            "properties": {
+                "osm_id": "13588571115",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5583977,
+                    22.1548138
+                ]
+            },
+            "properties": {
+                "osm_id": "13588571116",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5599857,
+                    22.1538958
+                ]
+            },
+            "properties": {
+                "osm_id": "13588571124",
+                "code": 2902,
+                "fclass": "bench",
+                "name": ""
+            }
+        }
+    ]
+}

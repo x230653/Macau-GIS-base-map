@@ -1,0 +1,901 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5627353,
+                    22.147469
+                ]
+            },
+            "properties": {
+                "osm_id": "2026613302",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": "The Venetian Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.546399,
+                    22.1240682
+                ]
+            },
+            "properties": {
+                "osm_id": "2564134217",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5743708,
+                    22.1581628
+                ]
+            },
+            "properties": {
+                "osm_id": "2992378971",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5562325,
+                    22.154598
+                ]
+            },
+            "properties": {
+                "osm_id": "3212331674",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5437135,
+                    22.1900602
+                ]
+            },
+            "properties": {
+                "osm_id": "3212331820",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5407957,
+                    22.1914337
+                ]
+            },
+            "properties": {
+                "osm_id": "3212331825",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5351552,
+                    22.1932992
+                ]
+            },
+            "properties": {
+                "osm_id": "3212331826",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5595783,
+                    22.1979845
+                ]
+            },
+            "properties": {
+                "osm_id": "3212331993",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5521309,
+                    22.1502984
+                ]
+            },
+            "properties": {
+                "osm_id": "3410467756",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5765931,
+                    22.1634165
+                ]
+            },
+            "properties": {
+                "osm_id": "4062730719",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5380252,
+                    22.1801574
+                ]
+            },
+            "properties": {
+                "osm_id": "4063023494",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5464395,
+                    22.1864901
+                ]
+            },
+            "properties": {
+                "osm_id": "4116150392",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5485658,
+                    22.186931
+                ]
+            },
+            "properties": {
+                "osm_id": "4116150415",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5449924,
+                    22.2058021
+                ]
+            },
+            "properties": {
+                "osm_id": "4208824335",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5412223,
+                    22.1923752
+                ]
+            },
+            "properties": {
+                "osm_id": "4223812431",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5530269,
+                    22.1884488
+                ]
+            },
+            "properties": {
+                "osm_id": "4833568004",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": "Companhia de Serviços de Radio Táxi Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5745702,
+                    22.202744
+                ]
+            },
+            "properties": {
+                "osm_id": "6072205737",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5492124,
+                    22.2150119
+                ]
+            },
+            "properties": {
+                "osm_id": "6138479907",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54932110000001,
+                    22.214998300000005
+                ]
+            },
+            "properties": {
+                "osm_id": "6138479908",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.552126,
+                    22.1457176
+                ]
+            },
+            "properties": {
+                "osm_id": "6237401122",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5745626,
+                    22.202674
+                ]
+            },
+            "properties": {
+                "osm_id": "6919466839",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.566908,
+                    22.1483336
+                ]
+            },
+            "properties": {
+                "osm_id": "6994221889",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5421406,
+                    22.1996041
+                ]
+            },
+            "properties": {
+                "osm_id": "8189633183",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5427498,
+                    22.1996705
+                ]
+            },
+            "properties": {
+                "osm_id": "8189633184",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5481434,
+                    22.1853496
+                ]
+            },
+            "properties": {
+                "osm_id": "8189652667",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5341216,
+                    22.2125347
+                ]
+            },
+            "properties": {
+                "osm_id": "8189656115",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5518295,
+                    22.2107327
+                ]
+            },
+            "properties": {
+                "osm_id": "8189656821",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5480603,
+                    22.1899666
+                ]
+            },
+            "properties": {
+                "osm_id": "8189661574",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54615970000002,
+                    22.202890900000003
+                ]
+            },
+            "properties": {
+                "osm_id": "8189661994",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5451249,
+                    22.2089323
+                ]
+            },
+            "properties": {
+                "osm_id": "8189671420",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5482024,
+                    22.1886081
+                ]
+            },
+            "properties": {
+                "osm_id": "8189683396",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5459574,
+                    22.188551
+                ]
+            },
+            "properties": {
+                "osm_id": "8189683397",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5435756,
+                    22.190478200000005
+                ]
+            },
+            "properties": {
+                "osm_id": "8189683398",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55382990000001,
+                    22.1605889
+                ]
+            },
+            "properties": {
+                "osm_id": "8189696862",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5548277,
+                    22.1619279
+                ]
+            },
+            "properties": {
+                "osm_id": "8189696863",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.558917,
+                    22.1492037
+                ]
+            },
+            "properties": {
+                "osm_id": "8189703300",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5618808,
+                    22.1458051
+                ]
+            },
+            "properties": {
+                "osm_id": "8189703301",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5644825,
+                    22.1449083
+                ]
+            },
+            "properties": {
+                "osm_id": "8189703302",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5655983,
+                    22.1476882
+                ]
+            },
+            "properties": {
+                "osm_id": "8189703303",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5683101,
+                    22.1487466
+                ]
+            },
+            "properties": {
+                "osm_id": "8189703304",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56528720000001,
+                    22.150011
+                ]
+            },
+            "properties": {
+                "osm_id": "8189703305",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5666444,
+                    22.1499688
+                ]
+            },
+            "properties": {
+                "osm_id": "8189703306",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5707133,
+                    22.1489403
+                ]
+            },
+            "properties": {
+                "osm_id": "8189703307",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5709493,
+                    22.1467442
+                ]
+            },
+            "properties": {
+                "osm_id": "8189703308",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5683154,
+                    22.1451716
+                ]
+            },
+            "properties": {
+                "osm_id": "8189703309",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5623797,
+                    22.143281
+                ]
+            },
+            "properties": {
+                "osm_id": "8189703310",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5622939,
+                    22.1408736
+                ]
+            },
+            "properties": {
+                "osm_id": "8189703311",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.555642,
+                    22.146538
+                ]
+            },
+            "properties": {
+                "osm_id": "8189709658",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.57278740000001,
+                    22.1424832
+                ]
+            },
+            "properties": {
+                "osm_id": "9246293112",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5556008,
+                    22.1633413
+                ]
+            },
+            "properties": {
+                "osm_id": "9246583774",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5724465,
+                    22.1436634
+                ]
+            },
+            "properties": {
+                "osm_id": "9366446074",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5727583,
+                    22.1639224
+                ]
+            },
+            "properties": {
+                "osm_id": "9671455197",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5547723,
+                    22.126958
+                ]
+            },
+            "properties": {
+                "osm_id": "11245062460",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5417828,
+                    22.2129087
+                ]
+            },
+            "properties": {
+                "osm_id": "11271737598",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5649096,
+                    22.1370076
+                ]
+            },
+            "properties": {
+                "osm_id": "11433624036",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5436056,
+                    22.1897992
+                ]
+            },
+            "properties": {
+                "osm_id": "12828886900",
+                "code": 5641,
+                "fclass": "taxi",
+                "name": ""
+            }
+        }
+    ]
+}

@@ -1,0 +1,47 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5413636,
+                    22.1977921,
+                    113.5415991,
+                    22.1979999
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5413636,
+                            22.197994500000004
+                        ],
+                        [
+                            113.5415936,
+                            22.1979999
+                        ],
+                        [
+                            113.5415991,
+                            22.1977975
+                        ],
+                        [
+                            113.5413691,
+                            22.1977921
+                        ],
+                        [
+                            113.5413636,
+                            22.197994500000004
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1001793444",
+                "code": 2733,
+                "fclass": "archaeological",
+                "name": "高園街大坑遺跡保護展示區 Área de Conservação e Exposição dos Vestígios Arqueológi"
+            }
+        }
+    ]
+}

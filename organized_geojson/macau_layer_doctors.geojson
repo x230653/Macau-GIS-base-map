@@ -1,0 +1,79 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5461459,
+                    22.1964519
+                ]
+            },
+            "properties": {
+                "osm_id": "4831453227",
+                "code": 2120,
+                "fclass": "doctors",
+                "name": "Dr. Face"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.566611,
+                    22.2054503
+                ]
+            },
+            "properties": {
+                "osm_id": "13304614301",
+                "code": 2120,
+                "fclass": "doctors",
+                "name": "新城A區衛生站 Posto de Saúde da Zona A dos Novos Aterros Urbanos"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5498272,
+                    22.1989071,
+                    113.5505017,
+                    22.1994857
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5498272,
+                            22.199231100000002
+                        ],
+                        [
+                            113.5500847,
+                            22.1994857
+                        ],
+                        [
+                            113.5505017,
+                            22.1991008
+                        ],
+                        [
+                            113.5500967,
+                            22.1989071
+                        ],
+                        [
+                            113.5498272,
+                            22.199231100000002
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1313298123",
+                "code": 2120,
+                "fclass": "doctors",
+                "name": "結核病防治中心 Centro de Prevenção e Tratamento de Tuberculose"
+            }
+        }
+    ]
+}

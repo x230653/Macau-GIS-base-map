@@ -1,0 +1,21 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.542972,
+                    22.2019973
+                ]
+            },
+            "properties": {
+                "osm_id": "5692359221",
+                "code": 2424,
+                "fclass": "caravan_site",
+                "name": ""
+            }
+        }
+    ]
+}

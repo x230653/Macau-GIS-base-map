@@ -1,0 +1,21 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5359985,
+                    22.2079267
+                ]
+            },
+            "properties": {
+                "osm_id": "1522474587",
+                "code": 5301,
+                "fclass": "slipway",
+                "name": ""
+            }
+        }
+    ]
+}

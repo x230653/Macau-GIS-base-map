@@ -1,0 +1,37 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5436464,
+                    22.197387
+                ]
+            },
+            "properties": {
+                "osm_id": "4818945557",
+                "code": 2129,
+                "fclass": "veterinary",
+                "name": "Plus"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5590987,
+                    22.1578327
+                ]
+            },
+            "properties": {
+                "osm_id": "4834829957",
+                "code": 2129,
+                "fclass": "veterinary",
+                "name": "Elwood"
+            }
+        }
+    ]
+}

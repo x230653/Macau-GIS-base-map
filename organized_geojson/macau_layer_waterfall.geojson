@@ -1,0 +1,21 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53957090000002,
+                    22.2011906
+                ]
+            },
+            "properties": {
+                "osm_id": "11368283670",
+                "code": 5321,
+                "fclass": "waterfall",
+                "name": ""
+            }
+        }
+    ]
+}

@@ -1,0 +1,261 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5459731,
+                    22.1240611
+                ]
+            },
+            "properties": {
+                "osm_id": "2948029926",
+                "code": 2593,
+                "fclass": "vending_any",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5457739,
+                    22.1235435
+                ]
+            },
+            "properties": {
+                "osm_id": "3048670122",
+                "code": 2593,
+                "fclass": "vending_any",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.545011,
+                    22.1235463
+                ]
+            },
+            "properties": {
+                "osm_id": "3048670123",
+                "code": 2593,
+                "fclass": "vending_any",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5444062,
+                    22.1243371
+                ]
+            },
+            "properties": {
+                "osm_id": "3048670124",
+                "code": 2593,
+                "fclass": "vending_any",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5436084,
+                    22.1243822
+                ]
+            },
+            "properties": {
+                "osm_id": "3048670125",
+                "code": 2593,
+                "fclass": "vending_any",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5442239,
+                    22.1268834
+                ]
+            },
+            "properties": {
+                "osm_id": "3048670128",
+                "code": 2593,
+                "fclass": "vending_any",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5459852,
+                    22.1290054
+                ]
+            },
+            "properties": {
+                "osm_id": "3048670129",
+                "code": 2593,
+                "fclass": "vending_any",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5411239,
+                    22.129522400000003
+                ]
+            },
+            "properties": {
+                "osm_id": "3048670130",
+                "code": 2593,
+                "fclass": "vending_any",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.544888,
+                    22.1300162
+                ]
+            },
+            "properties": {
+                "osm_id": "3048670131",
+                "code": 2593,
+                "fclass": "vending_any",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5473143,
+                    22.1352425
+                ]
+            },
+            "properties": {
+                "osm_id": "3048670132",
+                "code": 2593,
+                "fclass": "vending_any",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5422971,
+                    22.134184
+                ]
+            },
+            "properties": {
+                "osm_id": "3048670333",
+                "code": 2593,
+                "fclass": "vending_any",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.58348960000001,
+                    22.1338273
+                ]
+            },
+            "properties": {
+                "osm_id": "3398461350",
+                "code": 2593,
+                "fclass": "vending_any",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5515176,
+                    22.1181526
+                ]
+            },
+            "properties": {
+                "osm_id": "6591700770",
+                "code": 2593,
+                "fclass": "vending_any",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5458002,
+                    22.2016729
+                ]
+            },
+            "properties": {
+                "osm_id": "9097245070",
+                "code": 2593,
+                "fclass": "vending_any",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5557665,
+                    22.2075198
+                ]
+            },
+            "properties": {
+                "osm_id": "9097245890",
+                "code": 2593,
+                "fclass": "vending_any",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5827208,
+                    22.1337149
+                ]
+            },
+            "properties": {
+                "osm_id": "11762310397",
+                "code": 2593,
+                "fclass": "vending_any",
+                "name": ""
+            }
+        }
+    ]
+}

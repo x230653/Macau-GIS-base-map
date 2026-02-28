@@ -1,0 +1,357 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5461824,
+                    22.2029232
+                ]
+            },
+            "properties": {
+                "osm_id": "4816701694",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "屈臣氏 Watsons"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5435748,
+                    22.1935383
+                ]
+            },
+            "properties": {
+                "osm_id": "4831313070",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "屈臣氏 Watsons"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5543016,
+                    22.2075969
+                ]
+            },
+            "properties": {
+                "osm_id": "7657892182",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "屈臣氏 Watsons"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55523520000001,
+                    22.2109577
+                ]
+            },
+            "properties": {
+                "osm_id": "7657892184",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5499577,
+                    22.2133846
+                ]
+            },
+            "properties": {
+                "osm_id": "7657990204",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "屈臣氏 Watsons"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5496976,
+                    22.2142661
+                ]
+            },
+            "properties": {
+                "osm_id": "7657990205",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5508055,
+                    22.2113534
+                ]
+            },
+            "properties": {
+                "osm_id": "7658782301",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "屈臣氏 Watsons"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5503187,
+                    22.2113888
+                ]
+            },
+            "properties": {
+                "osm_id": "7658782303",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5483538,
+                    22.2032074
+                ]
+            },
+            "properties": {
+                "osm_id": "7658782307",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5444125,
+                    22.2050684
+                ]
+            },
+            "properties": {
+                "osm_id": "7658822249",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5434362,
+                    22.2092241
+                ]
+            },
+            "properties": {
+                "osm_id": "7658822253",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5487684,
+                    22.2128955
+                ]
+            },
+            "properties": {
+                "osm_id": "7658822255",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5411454,
+                    22.191244
+                ]
+            },
+            "properties": {
+                "osm_id": "7658887712",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5533263,
+                    22.160649900000003
+                ]
+            },
+            "properties": {
+                "osm_id": "7658890561",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5535945,
+                    22.1605915
+                ]
+            },
+            "properties": {
+                "osm_id": "7658890562",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "屈臣氏 Watsons"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5396903,
+                    22.1937387
+                ]
+            },
+            "properties": {
+                "osm_id": "7658892844",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5399968,
+                    22.1940802
+                ]
+            },
+            "properties": {
+                "osm_id": "7658892845",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "屈臣氏 Watsons"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5416538,
+                    22.1943894
+                ]
+            },
+            "properties": {
+                "osm_id": "7658892846",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5433731,
+                    22.2064333
+                ]
+            },
+            "properties": {
+                "osm_id": "8794896966",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5476729,
+                    22.202003100000002
+                ]
+            },
+            "properties": {
+                "osm_id": "8794947341",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "屈臣氏 Watsons"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5450908,
+                    22.2018392
+                ]
+            },
+            "properties": {
+                "osm_id": "8795196852",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5347359,
+                    22.1898919
+                ]
+            },
+            "properties": {
+                "osm_id": "11644419401",
+                "code": 2514,
+                "fclass": "chemist",
+                "name": "萬寧 Mannings"
+            }
+        }
+    ]
+}

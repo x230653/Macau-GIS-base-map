@@ -1,0 +1,69 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5443332,
+                    22.1240753
+                ]
+            },
+            "properties": {
+                "osm_id": "3016306583",
+                "code": 2546,
+                "fclass": "computer_shop",
+                "name": "卓越科技 Excel"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53833880000002,
+                    22.1947652
+                ]
+            },
+            "properties": {
+                "osm_id": "4829052071",
+                "code": 2546,
+                "fclass": "computer_shop",
+                "name": "Lapc"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5476631,
+                    22.2043891
+                ]
+            },
+            "properties": {
+                "osm_id": "5264045612",
+                "code": 2546,
+                "fclass": "computer_shop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5443454,
+                    22.1613036
+                ]
+            },
+            "properties": {
+                "osm_id": "7965637319",
+                "code": 2546,
+                "fclass": "computer_shop",
+                "name": "電腦鋪"
+            }
+        }
+    ]
+}

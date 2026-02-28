@@ -1,0 +1,79 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5409962,
+                    22.162619500000005
+                ]
+            },
+            "properties": {
+                "osm_id": "7727792738",
+                "code": 2566,
+                "fclass": "bicycle_rental",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5555167,
+                    22.1526435
+                ]
+            },
+            "properties": {
+                "osm_id": "9522159996",
+                "code": 2566,
+                "fclass": "bicycle_rental",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5521159,
+                    22.1357739,
+                    113.55218670000001,
+                    22.1359344
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5521159,
+                            22.1357739
+                        ],
+                        [
+                            113.5521159,
+                            22.1359344
+                        ],
+                        [
+                            113.55218670000001,
+                            22.1359344
+                        ],
+                        [
+                            113.55218670000001,
+                            22.1357739
+                        ],
+                        [
+                            113.5521159,
+                            22.1357739
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1033560517",
+                "code": 2566,
+                "fclass": "bicycle_rental",
+                "name": ""
+            }
+        }
+    ]
+}

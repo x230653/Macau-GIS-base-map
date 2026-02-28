@@ -1,0 +1,22 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5380454,
+                    22.1899448
+                ]
+            },
+            "properties": {
+                "osm_id": "1939592594",
+                "code": 1001,
+                "fclass": "city",
+                "population": 622567,
+                "name": "澳門 Macau"
+            }
+        }
+    ]
+}

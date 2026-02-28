@@ -1,0 +1,797 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5353644,
+                    22.1936078
+                ]
+            },
+            "properties": {
+                "osm_id": "1846251038",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5528614,
+                    22.1580893
+                ]
+            },
+            "properties": {
+                "osm_id": "3412254929",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "仁輝藥房 Farmácia Yan Fai"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5565883,
+                    22.160910700000002
+                ]
+            },
+            "properties": {
+                "osm_id": "3412254930",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "億生大藥房 Farmácia Iek Sang"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55699290000001,
+                    22.1571184
+                ]
+            },
+            "properties": {
+                "osm_id": "3412261419",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "萬輝大藥房 Farmácia Man Fai"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.531197,
+                    22.1871286
+                ]
+            },
+            "properties": {
+                "osm_id": "3558540239",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "創見大藥房 Farmácia Chong Kin"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5491113,
+                    22.2093683
+                ]
+            },
+            "properties": {
+                "osm_id": "4818526736",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "Casa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5437616,
+                    22.1948094
+                ]
+            },
+            "properties": {
+                "osm_id": "4818810082",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "Alpha"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54754570000001,
+                    22.2025687
+                ]
+            },
+            "properties": {
+                "osm_id": "4820543671",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.543064,
+                    22.2010582
+                ]
+            },
+            "properties": {
+                "osm_id": "4820741989",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "Fo Lam"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5429803,
+                    22.2027329
+                ]
+            },
+            "properties": {
+                "osm_id": "4820878906",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54434570000001,
+                    22.2051098
+                ]
+            },
+            "properties": {
+                "osm_id": "4821213667",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54262780000002,
+                    22.1998545
+                ]
+            },
+            "properties": {
+                "osm_id": "4823280687",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5393048,
+                    22.1937464
+                ]
+            },
+            "properties": {
+                "osm_id": "4828853111",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "Tsan Heng"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5383128,
+                    22.1946732
+                ]
+            },
+            "properties": {
+                "osm_id": "4828861332",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "Iao Son"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5459478,
+                    22.1945159
+                ]
+            },
+            "properties": {
+                "osm_id": "4829436816",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5459595,
+                    22.1947326
+                ]
+            },
+            "properties": {
+                "osm_id": "4829465593",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "國衛大藥房"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5458874,
+                    22.1946287
+                ]
+            },
+            "properties": {
+                "osm_id": "4829465598",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "Guía"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5458203,
+                    22.1945273
+                ]
+            },
+            "properties": {
+                "osm_id": "4829465603",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54570240000001,
+                    22.1955944
+                ]
+            },
+            "properties": {
+                "osm_id": "4831190421",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "Pak Leng Medical and Rehabilitation Center"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54891080000002,
+                    22.1892254
+                ]
+            },
+            "properties": {
+                "osm_id": "4831638601",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "Loyal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.556048,
+                    22.1615135
+                ]
+            },
+            "properties": {
+                "osm_id": "4835191834",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "Chon Weng"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5555427,
+                    22.1620311
+                ]
+            },
+            "properties": {
+                "osm_id": "4835420767",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "Loyal Health & Care"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5507437,
+                    22.2031801
+                ]
+            },
+            "properties": {
+                "osm_id": "5261386470",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54752240000002,
+                    22.195974
+                ]
+            },
+            "properties": {
+                "osm_id": "7299434886",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "立基藥房"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55523520000001,
+                    22.2109577
+                ]
+            },
+            "properties": {
+                "osm_id": "7657892184",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5499577,
+                    22.2133846
+                ]
+            },
+            "properties": {
+                "osm_id": "7657990204",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "屈臣氏 Watsons"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5496976,
+                    22.2142661
+                ]
+            },
+            "properties": {
+                "osm_id": "7657990205",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5503187,
+                    22.2113888
+                ]
+            },
+            "properties": {
+                "osm_id": "7658782303",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5483538,
+                    22.2032074
+                ]
+            },
+            "properties": {
+                "osm_id": "7658782307",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5444125,
+                    22.2050684
+                ]
+            },
+            "properties": {
+                "osm_id": "7658822249",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5434362,
+                    22.2092241
+                ]
+            },
+            "properties": {
+                "osm_id": "7658822253",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5487684,
+                    22.2128955
+                ]
+            },
+            "properties": {
+                "osm_id": "7658822255",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5411454,
+                    22.191244
+                ]
+            },
+            "properties": {
+                "osm_id": "7658887712",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5533263,
+                    22.160649900000003
+                ]
+            },
+            "properties": {
+                "osm_id": "7658890561",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5396903,
+                    22.1937387
+                ]
+            },
+            "properties": {
+                "osm_id": "7658892844",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5399968,
+                    22.1940802
+                ]
+            },
+            "properties": {
+                "osm_id": "7658892845",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "屈臣氏 Watsons"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5416538,
+                    22.1943894
+                ]
+            },
+            "properties": {
+                "osm_id": "7658892846",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5504148,
+                    22.208523600000003
+                ]
+            },
+            "properties": {
+                "osm_id": "8720352337",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "便民藥房"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5433731,
+                    22.2064333
+                ]
+            },
+            "properties": {
+                "osm_id": "8794896966",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5450908,
+                    22.2018392
+                ]
+            },
+            "properties": {
+                "osm_id": "8795196852",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5450283,
+                    22.2057406
+                ]
+            },
+            "properties": {
+                "osm_id": "11111168163",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "耀華大藥房"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5347359,
+                    22.1898919
+                ]
+            },
+            "properties": {
+                "osm_id": "11644419401",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "萬寧 Mannings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5401582,
+                    22.1941127
+                ]
+            },
+            "properties": {
+                "osm_id": "12450972005",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "永春藥房 Farmácia Weng Chon"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.539635,
+                    22.1940242
+                ]
+            },
+            "properties": {
+                "osm_id": "12450972007",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "泰來藥房 Farmácia Tai Loi"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5381405,
+                    22.1951711,
+                    113.53833760000002,
+                    22.1953815
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5381405,
+                            22.1953444
+                        ],
+                        [
+                            113.5381944,
+                            22.1953815
+                        ],
+                        [
+                            113.53833760000002,
+                            22.1952132
+                        ],
+                        [
+                            113.538286,
+                            22.1951711
+                        ],
+                        [
+                            113.5381405,
+                            22.1953444
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "660475561",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "同善堂藥局 Tong Sin Tong Farmácia Chinesa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5401669,
+                    22.1938118,
+                    113.5403447,
+                    22.1939743
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5401669,
+                            22.1938928
+                        ],
+                        [
+                            113.5402289,
+                            22.1939743
+                        ],
+                        [
+                            113.5403447,
+                            22.1938891
+                        ],
+                        [
+                            113.5402918,
+                            22.1938118
+                        ],
+                        [
+                            113.5402242,
+                            22.1938557
+                        ],
+                        [
+                            113.5401669,
+                            22.1938928
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "780249151",
+                "code": 2101,
+                "fclass": "pharmacy",
+                "name": "便民藥房"
+            }
+        }
+    ]
+}

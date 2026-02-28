@@ -1,0 +1,73 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54383780000002,
+                    22.1284604
+                ]
+            },
+            "properties": {
+                "osm_id": "2805421752",
+                "code": 1050,
+                "fclass": "locality",
+                "population": 0,
+                "name": "澳門大學 Universidade de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5600925,
+                    22.1587165
+                ]
+            },
+            "properties": {
+                "osm_id": "5882130599",
+                "code": 1050,
+                "fclass": "locality",
+                "population": 0,
+                "name": "三家村 Povoação de Sam Ka"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55776930000002,
+                    22.161211300000005
+                ]
+            },
+            "properties": {
+                "osm_id": "5882130600",
+                "code": 1050,
+                "fclass": "locality",
+                "population": 0,
+                "name": "卓家村 Povoação de Cheok Ka"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.534872,
+                    22.2099709
+                ]
+            },
+            "properties": {
+                "osm_id": "6054923637",
+                "code": 1050,
+                "fclass": "locality",
+                "population": 0,
+                "name": "珠澳跨境工業區 (澳門園區) Zona Industrial Transfronteiriça Macau-Zhuhai"
+            }
+        }
+    ]
+}

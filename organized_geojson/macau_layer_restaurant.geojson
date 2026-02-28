@@ -1,0 +1,5211 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.535716,
+                    22.1934998
+                ]
+            },
+            "properties": {
+                "osm_id": "1793358535",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55113910000001,
+                    22.1867848
+                ]
+            },
+            "properties": {
+                "osm_id": "2390671456",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Golden Island"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5375219,
+                    22.2000107
+                ]
+            },
+            "properties": {
+                "osm_id": "2854344139",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Ngao Kei Ka Lei Chon"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54427180000002,
+                    22.1242756
+                ]
+            },
+            "properties": {
+                "osm_id": "2931447451",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "東望洋餅店 Padaria da Guia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5450764,
+                    22.130596
+                ]
+            },
+            "properties": {
+                "osm_id": "2931448635",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "玫瑰園 Café Rose Garden"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55250060000002,
+                    22.1889259
+                ]
+            },
+            "properties": {
+                "osm_id": "2948029922",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Studio321"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5451277,
+                    22.128045
+                ]
+            },
+            "properties": {
+                "osm_id": "2948030377",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "時光屋 Next Kitchen"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5623064,
+                    22.129565600000003
+                ]
+            },
+            "properties": {
+                "osm_id": "2950690410",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "小泉居 Café Eskimo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5638584,
+                    22.1299776
+                ]
+            },
+            "properties": {
+                "osm_id": "2950690413",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "石排灣餐飲店 Estabelecimento de Comidas Seac Pai Van"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5624724,
+                    22.1295617
+                ]
+            },
+            "properties": {
+                "osm_id": "2950694039",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "飯飯佳茶餐廳 Cantina Tudo Bom"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.545715,
+                    22.1335289
+                ]
+            },
+            "properties": {
+                "osm_id": "3048670121",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "萬豪軒 Grand Plaza"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55381,
+                    22.1969584
+                ]
+            },
+            "properties": {
+                "osm_id": "3100104706",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "御膳坊中餐廳"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5555175,
+                    22.197064200000003
+                ]
+            },
+            "properties": {
+                "osm_id": "3100104708",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "珍厨中菜廳 GEM Kitchen"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5538662,
+                    22.1968402
+                ]
+            },
+            "properties": {
+                "osm_id": "3100104709",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "珮納宮西餐廳"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5557637,
+                    22.1966781
+                ]
+            },
+            "properties": {
+                "osm_id": "3100104710",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "發財粥麵 Jackpot Noodles"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5559586,
+                    22.1969914
+                ]
+            },
+            "properties": {
+                "osm_id": "3100110599",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "聚財飯店 Treasure House"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.557921,
+                    22.1900091
+                ]
+            },
+            "properties": {
+                "osm_id": "3210223504",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "怡景餐廳 Vic's Cafe"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5580445,
+                    22.156598500000005
+                ]
+            },
+            "properties": {
+                "osm_id": "3290013571",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "必勝客 Pizza Hut"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.566359,
+                    22.1523846
+                ]
+            },
+            "properties": {
+                "osm_id": "3296513976",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "點聚 Food Connection"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5563902,
+                    22.1904728
+                ]
+            },
+            "properties": {
+                "osm_id": "3343889300",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "珀克餐廳 Restaurante da Praha"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5549377,
+                    22.152092400000004
+                ]
+            },
+            "properties": {
+                "osm_id": "3387972976",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "一品日本料理 Estabelecimento de Comidas \"Ippinnihonryouri\" em Chinês"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5550451,
+                    22.152766200000002
+                ]
+            },
+            "properties": {
+                "osm_id": "3387972978",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "小泉居 Café Eskimo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5455152,
+                    22.1915366
+                ]
+            },
+            "properties": {
+                "osm_id": "3731306664",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "聚龍海鮮火鍋酒家"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5409524,
+                    22.1952199
+                ]
+            },
+            "properties": {
+                "osm_id": "3842177037",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "鳳城軒"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54178710000001,
+                    22.1918018
+                ]
+            },
+            "properties": {
+                "osm_id": "4109201891",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "瑪嘉烈蛋撻店 Cafe e Nata Margaret's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5561613,
+                    22.1538996
+                ]
+            },
+            "properties": {
+                "osm_id": "4109201991",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "小飛象葡國餐廳"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5347567,
+                    22.1911551
+                ]
+            },
+            "properties": {
+                "osm_id": "4114240915",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "城市美食 Estabelecimento de Comidas Cidade"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5408061,
+                    22.19425
+                ]
+            },
+            "properties": {
+                "osm_id": "4163090091",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "九如坊"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5410134,
+                    22.1942386
+                ]
+            },
+            "properties": {
+                "osm_id": "4163198389",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "檸檬車露 LemonCello Gelato"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5409694,
+                    22.194391
+                ]
+            },
+            "properties": {
+                "osm_id": "4163207790",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "恆友咖哩魚蛋 Caril bolas de peixe Hang Jau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5410197,
+                    22.1953371
+                ]
+            },
+            "properties": {
+                "osm_id": "4163322309",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "潘榮記"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5401885,
+                    22.1941438
+                ]
+            },
+            "properties": {
+                "osm_id": "4163338992",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "黃枝記 粥麵雙絕 Wong Chi Kei"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53866830000001,
+                    22.1976279
+                ]
+            },
+            "properties": {
+                "osm_id": "4164247295",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "洪馨椰子冰淇淋"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5396937,
+                    22.1961553
+                ]
+            },
+            "properties": {
+                "osm_id": "4164256689",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "楊六記牛雜粥"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5374884,
+                    22.1948212
+                ]
+            },
+            "properties": {
+                "osm_id": "4164428990",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "祥記麵家"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5375585,
+                    22.1947145
+                ]
+            },
+            "properties": {
+                "osm_id": "4164438089",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "佛笑樓"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5407617,
+                    22.194003
+                ]
+            },
+            "properties": {
+                "osm_id": "4194592689",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Caffè Toscana"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5547081,
+                    22.1579771
+                ]
+            },
+            "properties": {
+                "osm_id": "4194831027",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Il cafe"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5504092,
+                    22.2132556
+                ]
+            },
+            "properties": {
+                "osm_id": "4199987597",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "廣來興粉麵食館"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5512615,
+                    22.214741200000002
+                ]
+            },
+            "properties": {
+                "osm_id": "4202153597",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "東北手工餃子 Bolinhos de Massa Feitos à Mão Chineses da Nordeste"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5513258,
+                    22.2147544
+                ]
+            },
+            "properties": {
+                "osm_id": "4202154296",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "三杯酒燒烤 Churrascaria da Três Cervejas"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5498421,
+                    22.2139549
+                ]
+            },
+            "properties": {
+                "osm_id": "4202300685",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Cafe Eskimo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5473861,
+                    22.2122132
+                ]
+            },
+            "properties": {
+                "osm_id": "4202313740",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "泰好味美食"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5492075,
+                    22.2136997
+                ]
+            },
+            "properties": {
+                "osm_id": "4202316842",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "稻庭"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5504291,
+                    22.2130698
+                ]
+            },
+            "properties": {
+                "osm_id": "4202335194",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "茶茶子外帶壽司"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.551189,
+                    22.2147121
+                ]
+            },
+            "properties": {
+                "osm_id": "4203701889",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "368魚湯粉緬甸美食 Pó de Sopa Peixe e Culinária Birmânia 368"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5513005,
+                    22.214566000000005
+                ]
+            },
+            "properties": {
+                "osm_id": "4204636489",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "后宮 Palácio Traseiro"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54969120000001,
+                    22.2113961
+                ]
+            },
+            "properties": {
+                "osm_id": "4208768290",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "何伯扒房廚房 Churrasqueira de Tio Ho"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5589013,
+                    22.2109133
+                ]
+            },
+            "properties": {
+                "osm_id": "4209378711",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "鮨味亭- (海天居店)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5492225,
+                    22.2131427
+                ]
+            },
+            "properties": {
+                "osm_id": "4209389018",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "武二廣潮福粉麵食館"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5401597,
+                    22.1945228
+                ]
+            },
+            "properties": {
+                "osm_id": "4211589990",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "義順鮮奶"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5506853,
+                    22.2144786
+                ]
+            },
+            "properties": {
+                "osm_id": "4213306589",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "新文記豬扒麵 Costeleta de Porco com Macarrão de San Man"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54613600000002,
+                    22.2003522
+                ]
+            },
+            "properties": {
+                "osm_id": "4213506189",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "南洋小食"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5478692,
+                    22.2037221
+                ]
+            },
+            "properties": {
+                "osm_id": "4213651995",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "旗艦日本料理"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5453655,
+                    22.2017311
+                ]
+            },
+            "properties": {
+                "osm_id": "4213656193",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Cafe E.S.KIMO"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54548900000002,
+                    22.2016924
+                ]
+            },
+            "properties": {
+                "osm_id": "4213663591",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "The Royal dessert 御滿糖"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5405749,
+                    22.1919952
+                ]
+            },
+            "properties": {
+                "osm_id": "4223812230",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "沙利文餐廳 Solmar Restaurant"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.543847,
+                    22.1965059
+                ]
+            },
+            "properties": {
+                "osm_id": "4228055692",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "酷・藝術畫廊・意式廚房 COOL Gallery・Italian Kitchen"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5416309,
+                    22.1921756
+                ]
+            },
+            "properties": {
+                "osm_id": "4230453790",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "陳光記燒臘 Cha Kuong Kei Casa De Pasto"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5378756,
+                    22.1980262
+                ]
+            },
+            "properties": {
+                "osm_id": "4230462791",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "南屏雅敘"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5346829,
+                    22.1908954
+                ]
+            },
+            "properties": {
+                "osm_id": "4235361205",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "吳廷記糕餅"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5447184,
+                    22.1949981
+                ]
+            },
+            "properties": {
+                "osm_id": "4235361206",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "張姐記食坊"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.535875,
+                    22.1894429
+                ]
+            },
+            "properties": {
+                "osm_id": "4235364093",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "志記甜品"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5373773,
+                    22.2001283
+                ]
+            },
+            "properties": {
+                "osm_id": "4235365992",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "權記骨粥"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5494623,
+                    22.1999421
+                ]
+            },
+            "properties": {
+                "osm_id": "4235366295",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "玫瑰咖啡室"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5447269,
+                    22.1949647
+                ]
+            },
+            "properties": {
+                "osm_id": "4235396589",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "朝豐麵家"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5447346,
+                    22.194983400000005
+                ]
+            },
+            "properties": {
+                "osm_id": "4235396689",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "張姐記食坊"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5463627,
+                    22.1984087
+                ]
+            },
+            "properties": {
+                "osm_id": "4280010717",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Veggie Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5537326,
+                    22.1589635
+                ]
+            },
+            "properties": {
+                "osm_id": "4281812591",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Indian Kitchen"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56172,
+                    22.1484602
+                ]
+            },
+            "properties": {
+                "osm_id": "4284354189",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Lord Stow's Bakery and Café"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5569556,
+                    22.1530282
+                ]
+            },
+            "properties": {
+                "osm_id": "4286938890",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Tai lei loi kei"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5604168,
+                    22.1477419
+                ]
+            },
+            "properties": {
+                "osm_id": "4286938891",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Tai Lei Loi Kei"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5526559,
+                    22.157333
+                ]
+            },
+            "properties": {
+                "osm_id": "4288651489",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Alibaba Kebab"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5371524,
+                    22.2009802
+                ]
+            },
+            "properties": {
+                "osm_id": "4298669593",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "六記粥麵 Lok Kei"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.537027,
+                    22.194758
+                ]
+            },
+            "properties": {
+                "osm_id": "4298722298",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "杏香園雪糕甜品屋"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5515106,
+                    22.1612839
+                ]
+            },
+            "properties": {
+                "osm_id": "4310070189",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "心椽"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5578993,
+                    22.1587386
+                ]
+            },
+            "properties": {
+                "osm_id": "4310197648",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "金隆米線(氹仔店)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5477668,
+                    22.213701
+                ]
+            },
+            "properties": {
+                "osm_id": "4320351100",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "華峰食館（關閘店）"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5571519,
+                    22.1533974
+                ]
+            },
+            "properties": {
+                "osm_id": "4320543291",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "莫義記"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5569782,
+                    22.153306000000004
+                ]
+            },
+            "properties": {
+                "osm_id": "4320568489",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "大利來記"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5441568,
+                    22.191734400000005
+                ]
+            },
+            "properties": {
+                "osm_id": "4325083289",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Clube militar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5559176,
+                    22.1524583
+                ]
+            },
+            "properties": {
+                "osm_id": "4330997691",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "大利來記"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5574017,
+                    22.1534982
+                ]
+            },
+            "properties": {
+                "osm_id": "4331176469",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "興記冰室"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5569931,
+                    22.1534886
+                ]
+            },
+            "properties": {
+                "osm_id": "4331177165",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "晃記餅家"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.545054,
+                    22.1951912
+                ]
+            },
+            "properties": {
+                "osm_id": "4332038391",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "釗記美食"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5451332,
+                    22.2036078
+                ]
+            },
+            "properties": {
+                "osm_id": "4332052290",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "永豐燒味飯店"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5385902,
+                    22.1942169
+                ]
+            },
+            "properties": {
+                "osm_id": "4335078289",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "成記粥品"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53957650000001,
+                    22.1962113
+                ]
+            },
+            "properties": {
+                "osm_id": "4335154089",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "南記煲仔飯"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5390504,
+                    22.1943965
+                ]
+            },
+            "properties": {
+                "osm_id": "4399251391",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "勝利茶餐廳"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5405882,
+                    22.1951454
+                ]
+            },
+            "properties": {
+                "osm_id": "4399258691",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "世記咖啡"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5378639,
+                    22.1938488
+                ]
+            },
+            "properties": {
+                "osm_id": "4399290989",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "添發碗仔翅美食 Delícias Tim Fat Wun Tsai Ci"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5453308,
+                    22.1962286
+                ]
+            },
+            "properties": {
+                "osm_id": "4400145292",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "禮記雪糕"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5312171,
+                    22.1871538
+                ]
+            },
+            "properties": {
+                "osm_id": "4413426992",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "A Lorcha"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5377196,
+                    22.194761
+                ]
+            },
+            "properties": {
+                "osm_id": "4413436392",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Tou Tou Koi"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5406557,
+                    22.1967186
+                ]
+            },
+            "properties": {
+                "osm_id": "4413436393",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Tai Lei Loi Kei"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5413311,
+                    22.204193
+                ]
+            },
+            "properties": {
+                "osm_id": "4419754889",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Wolfpack Tapas Grille Lounge"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5555965,
+                    22.1528635
+                ]
+            },
+            "properties": {
+                "osm_id": "4424828106",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5546629,
+                    22.157984200000005
+                ]
+            },
+            "properties": {
+                "osm_id": "4424830392",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5393852,
+                    22.192272
+                ]
+            },
+            "properties": {
+                "osm_id": "4425349197",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "一和味雅"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5746378,
+                    22.1260053
+                ]
+            },
+            "properties": {
+                "osm_id": "4430550090",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "美麗華餐廳 Restaurante Miramar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5530605,
+                    22.1568577
+                ]
+            },
+            "properties": {
+                "osm_id": "4443991389",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5379173,
+                    22.1938343
+                ]
+            },
+            "properties": {
+                "osm_id": "4449943791",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "禮記魚翅海鮮酒家"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5377011,
+                    22.1942399
+                ]
+            },
+            "properties": {
+                "osm_id": "4450002689",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "福龍葡國餐廳 Restaurant Dragon"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.555592,
+                    22.153431
+                ]
+            },
+            "properties": {
+                "osm_id": "4450113289",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "波爾圖餐廳"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5512368,
+                    22.1170521
+                ]
+            },
+            "properties": {
+                "osm_id": "4450165193",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Café Nga Tim 雅憩花園餐廳"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53879570000001,
+                    22.1930804
+                ]
+            },
+            "properties": {
+                "osm_id": "4467819789",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "柏林頓班戟屋"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5312247,
+                    22.187164900000003
+                ]
+            },
+            "properties": {
+                "osm_id": "4537880192",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "船屋葡國餐廳"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5560782,
+                    22.1536386
+                ]
+            },
+            "properties": {
+                "osm_id": "4537967390",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "葡國美食天地"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5433858,
+                    22.1944099
+                ]
+            },
+            "properties": {
+                "osm_id": "4615509289",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5463135,
+                    22.1869097
+                ]
+            },
+            "properties": {
+                "osm_id": "4670357890",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "永利軒"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.558316,
+                    22.1538168
+                ]
+            },
+            "properties": {
+                "osm_id": "4730574921",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "L'Altro Restaurant Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5560698,
+                    22.1533397
+                ]
+            },
+            "properties": {
+                "osm_id": "4730627321",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "葡國美食天地"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5415563,
+                    22.1957585
+                ]
+            },
+            "properties": {
+                "osm_id": "4733699326",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "蕃茄屋 (葡國菜)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5424861,
+                    22.1956707
+                ]
+            },
+            "properties": {
+                "osm_id": "4733699524",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "蕃茄屋 (葡國菜)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5595722,
+                    22.1564609
+                ]
+            },
+            "properties": {
+                "osm_id": "4733771822",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "喜蓮咖啡麵食 (牛尾湯通粉)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5516664,
+                    22.1166184
+                ]
+            },
+            "properties": {
+                "osm_id": "4733805123",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "橋記咖啡美食"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5512489,
+                    22.117048
+                ]
+            },
+            "properties": {
+                "osm_id": "4733805124",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "雅憩花園餐廳 (原個菠蘿焗海鮮飯)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5513357,
+                    22.1167984
+                ]
+            },
+            "properties": {
+                "osm_id": "4733805125",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "陳勝記 (陳皮鴨)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5463596,
+                    22.2024536
+                ]
+            },
+            "properties": {
+                "osm_id": "4734380822",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "雅馨緬甸餐廳 (魚湯粉，椰汁雞麵)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54692970000002,
+                    22.2039887
+                ]
+            },
+            "properties": {
+                "osm_id": "4816663657",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5448081,
+                    22.2006911
+                ]
+            },
+            "properties": {
+                "osm_id": "4816701719",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5493785,
+                    22.2093598
+                ]
+            },
+            "properties": {
+                "osm_id": "4818913425",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5466527,
+                    22.203824
+                ]
+            },
+            "properties": {
+                "osm_id": "4818913450",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.544151,
+                    22.1988447
+                ]
+            },
+            "properties": {
+                "osm_id": "4818913462",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "必勝客 Pizza Hut"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54678540000002,
+                    22.1973333
+                ]
+            },
+            "properties": {
+                "osm_id": "4818945521",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Establecimento de Comidas Bangkok"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5436265,
+                    22.1980479
+                ]
+            },
+            "properties": {
+                "osm_id": "4818945541",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Son Hou"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5496879,
+                    22.200145
+                ]
+            },
+            "properties": {
+                "osm_id": "4820498404",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Casa de Fitas"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5430933,
+                    22.2007714
+                ]
+            },
+            "properties": {
+                "osm_id": "4820741978",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Heng Lei"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54295290000002,
+                    22.201535
+                ]
+            },
+            "properties": {
+                "osm_id": "4820741997",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5431157,
+                    22.201308600000004
+                ]
+            },
+            "properties": {
+                "osm_id": "4820878881",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5427361,
+                    22.1999089
+                ]
+            },
+            "properties": {
+                "osm_id": "4823280693",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5449843,
+                    22.1900733
+                ]
+            },
+            "properties": {
+                "osm_id": "4829364804",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Shanghai 4,5,6 Restaurant"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5458834,
+                    22.1944574
+                ]
+            },
+            "properties": {
+                "osm_id": "4829436921",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Cofy"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.545996,
+                    22.1947694
+                ]
+            },
+            "properties": {
+                "osm_id": "4829465592",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Establecimento de Comidas Tai Kan"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.545877,
+                    22.1958447
+                ]
+            },
+            "properties": {
+                "osm_id": "4831188220",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Meng Mun Koi Hoi Suk Sec Fu"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5512566,
+                    22.2013461
+                ]
+            },
+            "properties": {
+                "osm_id": "4831313051",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "澳門退休、退役及領取撫恤金人士協會 APOMAC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5510182,
+                    22.1866822
+                ]
+            },
+            "properties": {
+                "osm_id": "4831638594",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Gold Coast"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5509771,
+                    22.1870145
+                ]
+            },
+            "properties": {
+                "osm_id": "4831638595",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Indian Spice"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5490697,
+                    22.1901578
+                ]
+            },
+            "properties": {
+                "osm_id": "4831638599",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Mengmun"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5463392,
+                    22.1900565
+                ]
+            },
+            "properties": {
+                "osm_id": "4831674471",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Ah Yat"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5405171,
+                    22.207296
+                ]
+            },
+            "properties": {
+                "osm_id": "4831769799",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Maya"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5528232,
+                    22.188123
+                ]
+            },
+            "properties": {
+                "osm_id": "4833498037",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Pizza Hut"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5521345,
+                    22.1878381
+                ]
+            },
+            "properties": {
+                "osm_id": "4833544345",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Yen Fuki Japanese Food"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5489355,
+                    22.1918777
+                ]
+            },
+            "properties": {
+                "osm_id": "4833544349",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Establecimento de Comidas Seong Mun Un"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5506072,
+                    22.1869958
+                ]
+            },
+            "properties": {
+                "osm_id": "4833568007",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Man"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55029240000002,
+                    22.1868837
+                ]
+            },
+            "properties": {
+                "osm_id": "4833568010",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Carlos"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5499726,
+                    22.1866291
+                ]
+            },
+            "properties": {
+                "osm_id": "4833568015",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Don Galo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5500281,
+                    22.1867887
+                ]
+            },
+            "properties": {
+                "osm_id": "4833568017",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Don Galo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5588,
+                    22.1582072
+                ]
+            },
+            "properties": {
+                "osm_id": "4834829954",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Tongkong Fishing Village"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5594833,
+                    22.1574597
+                ]
+            },
+            "properties": {
+                "osm_id": "4834829959",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "The Terrace"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5599434,
+                    22.155923
+                ]
+            },
+            "properties": {
+                "osm_id": "4836928008",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55995620000002,
+                    22.1559678
+                ]
+            },
+            "properties": {
+                "osm_id": "4836928009",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Cozinha Pequena"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5572649,
+                    22.1538438
+                ]
+            },
+            "properties": {
+                "osm_id": "4836973621",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Cozinha Pinocchio"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5422559,
+                    22.1942599
+                ]
+            },
+            "properties": {
+                "osm_id": "4868436022",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "榮記牛雜"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5375663,
+                    22.1959051
+                ]
+            },
+            "properties": {
+                "osm_id": "4868693621",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "芬記燒臘"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5466842,
+                    22.2006956
+                ]
+            },
+            "properties": {
+                "osm_id": "4868729021",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "新鴻發咖啡美食"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54091550000001,
+                    22.1953245
+                ]
+            },
+            "properties": {
+                "osm_id": "5007607522",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "台灣帝鈞炭烤胡椒餅"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5559717,
+                    22.152487
+                ]
+            },
+            "properties": {
+                "osm_id": "5019277221",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "葡多利"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.556306,
+                    22.1546526
+                ]
+            },
+            "properties": {
+                "osm_id": "5035019731",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "世紀咖啡"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5458601,
+                    22.2018214
+                ]
+            },
+            "properties": {
+                "osm_id": "5035295322",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "馬慶康咖啡室"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5525118,
+                    22.1885486
+                ]
+            },
+            "properties": {
+                "osm_id": "5049919121",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "新海灣"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5564788,
+                    22.152806300000005
+                ]
+            },
+            "properties": {
+                "osm_id": "5049927124",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "安東尼奧餐廳"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55198500000002,
+                    22.204948500000004
+                ]
+            },
+            "properties": {
+                "osm_id": "5114026063",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "泰友麵"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5410296,
+                    22.1941656
+                ]
+            },
+            "properties": {
+                "osm_id": "5142648523",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "錦華牛雜"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.549593,
+                    22.2031492
+                ]
+            },
+            "properties": {
+                "osm_id": "5144294521",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "彪記腸粉(老舖)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5458122,
+                    22.2030972
+                ]
+            },
+            "properties": {
+                "osm_id": "5144296322",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "馮記三盞燈豬腳薑"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5394649,
+                    22.1914397
+                ]
+            },
+            "properties": {
+                "osm_id": "5144306723",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "葉熾記勁秋美食之家"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5373758,
+                    22.2002765
+                ]
+            },
+            "properties": {
+                "osm_id": "5144307921",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "勤記甜品"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5450998,
+                    22.194638
+                ]
+            },
+            "properties": {
+                "osm_id": "5162762524",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "富仕葡式美食"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5440119,
+                    22.2053524
+                ]
+            },
+            "properties": {
+                "osm_id": "5183032621",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "琛情咖喱"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5482356,
+                    22.189762800000004
+                ]
+            },
+            "properties": {
+                "osm_id": "5183032622",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "風味居"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5399991,
+                    22.1956901
+                ]
+            },
+            "properties": {
+                "osm_id": "5209960523",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Hong Yelin"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5524522,
+                    22.201699200000004
+                ]
+            },
+            "properties": {
+                "osm_id": "5255642615",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "鮨味亭日本創作料理"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5527595,
+                    22.2020268
+                ]
+            },
+            "properties": {
+                "osm_id": "5257326704",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "珈琲館mgs"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5571453,
+                    22.1602852
+                ]
+            },
+            "properties": {
+                "osm_id": "5273869423",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "肥仔文美食"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5376152,
+                    22.1982782
+                ]
+            },
+            "properties": {
+                "osm_id": "5273876921",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "榮暉咖啡美食"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5392634,
+                    22.197275
+                ]
+            },
+            "properties": {
+                "osm_id": "5273883721",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "榮記豆腐麵食"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.555765,
+                    22.1468891
+                ]
+            },
+            "properties": {
+                "osm_id": "5295862021",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "名廚都匯"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5317936,
+                    22.1880468
+                ]
+            },
+            "properties": {
+                "osm_id": "5303238821",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "海灣餐廳"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5694208,
+                    22.1193085
+                ]
+            },
+            "properties": {
+                "osm_id": "5529906321",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "法蘭度餐廳 Resturante Fernando"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5444258,
+                    22.1950181
+                ]
+            },
+            "properties": {
+                "osm_id": "5531547862",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "胡椒廚房 Pepper Lunch"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5607782,
+                    22.144113
+                ]
+            },
+            "properties": {
+                "osm_id": "5537455922",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54134670000002,
+                    22.1955558
+                ]
+            },
+            "properties": {
+                "osm_id": "5599599654",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Mariazinha"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5748422,
+                    22.1615653
+                ]
+            },
+            "properties": {
+                "osm_id": "5613316621",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "澳門航空食品供應股份有限公司 Macau Catering Services Company Limited (Servair Macau)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5500283,
+                    22.158291
+                ]
+            },
+            "properties": {
+                "osm_id": "5660417023",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5548865,
+                    22.1512597
+                ]
+            },
+            "properties": {
+                "osm_id": "5801053854",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "La Cucina Italiana"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5344819,
+                    22.1891968
+                ]
+            },
+            "properties": {
+                "osm_id": "5874697786",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "亭一亭素食漢堡"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5566628,
+                    22.1575671
+                ]
+            },
+            "properties": {
+                "osm_id": "5922075786",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5409206,
+                    22.1936531
+                ]
+            },
+            "properties": {
+                "osm_id": "6159078140",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Boa Mesa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.543705,
+                    22.2075314
+                ]
+            },
+            "properties": {
+                "osm_id": "6176413585",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "李家菜"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5583231,
+                    22.1537231
+                ]
+            },
+            "properties": {
+                "osm_id": "6178356286",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "純正的"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5565399,
+                    22.1528638
+                ]
+            },
+            "properties": {
+                "osm_id": "6178361886",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5408258,
+                    22.1937324
+                ]
+            },
+            "properties": {
+                "osm_id": "6178513285",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5406206,
+                    22.1939472
+                ]
+            },
+            "properties": {
+                "osm_id": "6178561485",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "葡藝園"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5572161,
+                    22.1538005
+                ]
+            },
+            "properties": {
+                "osm_id": "6178979585",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "亞馬交美食"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5536834,
+                    22.191813
+                ]
+            },
+            "properties": {
+                "osm_id": "6226615939",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "灆泰國餐廳 Naam"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55167880000002,
+                    22.1881469
+                ]
+            },
+            "properties": {
+                "osm_id": "6226615943",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "味蔵"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5512459,
+                    22.1890407
+                ]
+            },
+            "properties": {
+                "osm_id": "6226615945",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "桜"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5539384,
+                    22.1889733
+                ]
+            },
+            "properties": {
+                "osm_id": "6226615948",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Indian Garden"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5584752,
+                    22.157011100000002
+                ]
+            },
+            "properties": {
+                "osm_id": "6317221485",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "囍囍茶餐厅"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5561487,
+                    22.1525577
+                ]
+            },
+            "properties": {
+                "osm_id": "6356351988",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5556537,
+                    22.1522477
+                ]
+            },
+            "properties": {
+                "osm_id": "6378466820",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5411033,
+                    22.1994313
+                ]
+            },
+            "properties": {
+                "osm_id": "6392309385",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "馬來東"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5403416,
+                    22.1929542
+                ]
+            },
+            "properties": {
+                "osm_id": "6431631587",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Restaurante Escada"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5578549,
+                    22.1542685
+                ]
+            },
+            "properties": {
+                "osm_id": "6527920086",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "文記咖啡美食"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5519847,
+                    22.2016913
+                ]
+            },
+            "properties": {
+                "osm_id": "6636571186",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5494879,
+                    22.2015988
+                ]
+            },
+            "properties": {
+                "osm_id": "6636578085",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5519769,
+                    22.2017141
+                ]
+            },
+            "properties": {
+                "osm_id": "6646117326",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5494756,
+                    22.2015972
+                ]
+            },
+            "properties": {
+                "osm_id": "6646117498",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5427967,
+                    22.1983561
+                ]
+            },
+            "properties": {
+                "osm_id": "6728957386",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Café Xina Afonso"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5432978,
+                    22.207104
+                ]
+            },
+            "properties": {
+                "osm_id": "6818511218",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "鑽葡咖啡美食"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5400461,
+                    22.1928777
+                ]
+            },
+            "properties": {
+                "osm_id": "6853026942",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "必勝客 Pizza Hut"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5425459,
+                    22.1957056
+                ]
+            },
+            "properties": {
+                "osm_id": "6926778185",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "番茄屋葡式美食"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5450087,
+                    22.2053482
+                ]
+            },
+            "properties": {
+                "osm_id": "7010286585",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "紅街市牛雜檔"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5459995,
+                    22.2030935
+                ]
+            },
+            "properties": {
+                "osm_id": "7010286586",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "成群小食店"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5570438,
+                    22.1535145
+                ]
+            },
+            "properties": {
+                "osm_id": "7013145485",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "官也街誠昌水蟹粥"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5400962,
+                    22.1957571
+                ]
+            },
+            "properties": {
+                "osm_id": "7049578446",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "強記秘製羊腩煲"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5668851,
+                    22.1487076
+                ]
+            },
+            "properties": {
+                "osm_id": "7133586513",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "鼎泰丰"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5548139,
+                    22.206616600000004
+                ]
+            },
+            "properties": {
+                "osm_id": "7657990194",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "必勝客 Pizza Hut"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54333830000002,
+                    22.2059052
+                ]
+            },
+            "properties": {
+                "osm_id": "7658822247",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "必勝客 Pizza Hut"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5586708,
+                    22.1567332
+                ]
+            },
+            "properties": {
+                "osm_id": "7663837485",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "优食家"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55645000000001,
+                    22.1561695
+                ]
+            },
+            "properties": {
+                "osm_id": "7684121385",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "彪記 Piu Kei"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5567619,
+                    22.2126521
+                ]
+            },
+            "properties": {
+                "osm_id": "8528888150",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "愛找餐 Just like to eat"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5427321,
+                    22.2105152
+                ]
+            },
+            "properties": {
+                "osm_id": "8843766393",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "美居大酒樓 Restaurante Mayfair"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5577033,
+                    22.1581495
+                ]
+            },
+            "properties": {
+                "osm_id": "8866082718",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "熊野日本料理"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55532520000001,
+                    22.2070532
+                ]
+            },
+            "properties": {
+                "osm_id": "8868269317",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "愛甜品冰室"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5569629,
+                    22.1574118
+                ]
+            },
+            "properties": {
+                "osm_id": "8921497336",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "弄堂十三"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.560478,
+                    22.147132400000004
+                ]
+            },
+            "properties": {
+                "osm_id": "10063864600",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "海底撈火鍋 Haidilao Hot Pot"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5673348,
+                    22.151682100000002
+                ]
+            },
+            "properties": {
+                "osm_id": "10079068687",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "季節 The Seasons"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.566608,
+                    22.1510933
+                ]
+            },
+            "properties": {
+                "osm_id": "10079068688",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "廚藝天地 Food Studio"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5665731,
+                    22.1527155
+                ]
+            },
+            "properties": {
+                "osm_id": "10079068693",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "檸檬韓宮社 The Lemon House"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.57033210000002,
+                    22.1517608
+                ]
+            },
+            "properties": {
+                "osm_id": "10086523955",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "科大點綻"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5573001,
+                    22.1536104
+                ]
+            },
+            "properties": {
+                "osm_id": "10119949648",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Everlasting"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5591241,
+                    22.156231700000003
+                ]
+            },
+            "properties": {
+                "osm_id": "10120224839",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "The Other Pizza 澳門 L' Altra Pizza Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5455417,
+                    22.1352028
+                ]
+            },
+            "properties": {
+                "osm_id": "10556610977",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "糖主 Azucar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55571540000001,
+                    22.1949931
+                ]
+            },
+            "properties": {
+                "osm_id": "10682262327",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "蒂曼南歐餐廳 Terra Mar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5472104,
+                    22.2045162
+                ]
+            },
+            "properties": {
+                "osm_id": "10687883573",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "金富瑤 Kam Fu Yiu"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5439568,
+                    22.2015734
+                ]
+            },
+            "properties": {
+                "osm_id": "10811107905",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "華麗燒烤"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5445273,
+                    22.1244462
+                ]
+            },
+            "properties": {
+                "osm_id": "10920886495",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "賽百味 Subway"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5350336,
+                    22.1905599
+                ]
+            },
+            "properties": {
+                "osm_id": "11072032714",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Tomate"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5429744,
+                    22.2025844
+                ]
+            },
+            "properties": {
+                "osm_id": "11111168164",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "雅佳茶餐廳"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5388834,
+                    22.1938279
+                ]
+            },
+            "properties": {
+                "osm_id": "11111393752",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "保叔美食"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5375734,
+                    22.1971499
+                ]
+            },
+            "properties": {
+                "osm_id": "11129526001",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "龍門辣雞美食"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5411776,
+                    22.1966817
+                ]
+            },
+            "properties": {
+                "osm_id": "11259031737",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Vinotopia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5383726,
+                    22.194044
+                ]
+            },
+            "properties": {
+                "osm_id": "11260105537",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Peking Dumplings"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5458206,
+                    22.1337317
+                ]
+            },
+            "properties": {
+                "osm_id": "11295472303",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "香榭里法式餐廳 Le Bistro by Élysée"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5442731,
+                    22.1242117
+                ]
+            },
+            "properties": {
+                "osm_id": "11372920671",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "小郡肝 Siu Gwan Gon"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5417016,
+                    22.2018815
+                ]
+            },
+            "properties": {
+                "osm_id": "11544831256",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "輝盛根記食館 Estabelecimento de Comidas Fai Seng"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5662652,
+                    22.1458424
+                ]
+            },
+            "properties": {
+                "osm_id": "11617858004",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "海底撈火鍋 Haidilao Hot Pot"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5612226,
+                    22.1483044
+                ]
+            },
+            "properties": {
+                "osm_id": "11617858006",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "海底撈火鍋 Haidilao Hot Pot"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53688930000001,
+                    22.1971373
+                ]
+            },
+            "properties": {
+                "osm_id": "11850770269",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Mr Gung, Dim Sum"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5443879,
+                    22.1977416
+                ]
+            },
+            "properties": {
+                "osm_id": "11850774869",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.556773,
+                    22.193164700000004
+                ]
+            },
+            "properties": {
+                "osm_id": "12147571422",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "零角度"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5422939,
+                    22.195785600000004
+                ]
+            },
+            "properties": {
+                "osm_id": "12183731244",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "彬記美食"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5545564,
+                    22.1600459
+                ]
+            },
+            "properties": {
+                "osm_id": "12438342952",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "E.S.Kimo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5391455,
+                    22.1954231
+                ]
+            },
+            "properties": {
+                "osm_id": "12450306331",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "安妮亞與D Aria by Chef D"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.539607,
+                    22.1950976
+                ]
+            },
+            "properties": {
+                "osm_id": "12450972003",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "澳門順興悅美味坊 Estabelecimento de Comidas Shun Xing Yue"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5396627,
+                    22.1951158
+                ]
+            },
+            "properties": {
+                "osm_id": "12450972004",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "澳門好景飯店"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5463379,
+                    22.2025614
+                ]
+            },
+            "properties": {
+                "osm_id": "12475051094",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Un Lam"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5570278,
+                    22.1594566
+                ]
+            },
+            "properties": {
+                "osm_id": "12475076012",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "金利食店 Kam Lei"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5537223,
+                    22.1954948
+                ]
+            },
+            "properties": {
+                "osm_id": "12475181401",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "陶香居酒家"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5384561,
+                    22.1939194
+                ]
+            },
+            "properties": {
+                "osm_id": "12485965501",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "鳳城珠記麵家"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5493686,
+                    22.1870631
+                ]
+            },
+            "properties": {
+                "osm_id": "12647008701",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "丰收台The"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54088010000001,
+                    22.1938481
+                ]
+            },
+            "properties": {
+                "osm_id": "12709431249",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "武二廣潮福粉麵食館"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5454495,
+                    22.1250957
+                ]
+            },
+            "properties": {
+                "osm_id": "12780222126",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5445263,
+                    22.1243935
+                ]
+            },
+            "properties": {
+                "osm_id": "13003480451",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "意茶舍 Café Fantasy"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5649913,
+                    22.1470231
+                ]
+            },
+            "properties": {
+                "osm_id": "13006100699",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "戈登·拉姆齊英式酒吧"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54427140000001,
+                    22.1243128
+                ]
+            },
+            "properties": {
+                "osm_id": "13081996909",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "庫迪咖啡 Cotti Coffee"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5644745,
+                    22.1498229
+                ]
+            },
+            "properties": {
+                "osm_id": "13176235483",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "空中躍薈 Dinner In The Sky Macao"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5444087,
+                    22.1949817
+                ]
+            },
+            "properties": {
+                "osm_id": "13264309889",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "坤記餐食 A Vencedora"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5412638,
+                    22.1890013
+                ]
+            },
+            "properties": {
+                "osm_id": "13316147814",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Bep Macao"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5583391,
+                    22.1537441
+                ]
+            },
+            "properties": {
+                "osm_id": "13327403867",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "Cafe Hanoi 上河內咖啡"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5479192,
+                    22.2068585
+                ]
+            },
+            "properties": {
+                "osm_id": "13341855613",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "教學餐廳 Educational Restaurant"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5646584,
+                    22.1474029
+                ]
+            },
+            "properties": {
+                "osm_id": "13399420001",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5729112,
+                    22.1510225
+                ]
+            },
+            "properties": {
+                "osm_id": "13407988288",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "外賣放置區"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5409765,
+                    22.1943316
+                ]
+            },
+            "properties": {
+                "osm_id": "13478966314",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "壹家茶餐廳"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5367514,
+                    22.1797934
+                ]
+            },
+            "properties": {
+                "osm_id": "13479147040",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5555079,
+                    22.2100634
+                ]
+            },
+            "properties": {
+                "osm_id": "13535773949",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "皇太子粥粉面食"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5486099,
+                    22.1973983,
+                    113.5487574,
+                    22.1975141
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5486099,
+                            22.1974577
+                        ],
+                        [
+                            113.54865400000001,
+                            22.1974938
+                        ],
+                        [
+                            113.5486788,
+                            22.1975141
+                        ],
+                        [
+                            113.5487574,
+                            22.1974739
+                        ],
+                        [
+                            113.5486839,
+                            22.1973983
+                        ],
+                        [
+                            113.5486099,
+                            22.1974577
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "265436730",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "小賣部"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5526422,
+                    22.1868875,
+                    113.5529296,
+                    22.1870417
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5526422,
+                            22.1869426
+                        ],
+                        [
+                            113.5528681,
+                            22.1870277
+                        ],
+                        [
+                            113.5528655,
+                            22.187033400000004
+                        ],
+                        [
+                            113.5528877,
+                            22.1870417
+                        ],
+                        [
+                            113.5528916,
+                            22.1870327
+                        ],
+                        [
+                            113.5529038,
+                            22.1870373
+                        ],
+                        [
+                            113.5529138,
+                            22.1870329
+                        ],
+                        [
+                            113.5529296,
+                            22.1869904
+                        ],
+                        [
+                            113.5529142,
+                            22.1869847
+                        ],
+                        [
+                            113.5529144,
+                            22.1869773
+                        ],
+                        [
+                            113.5529031,
+                            22.1869737
+                        ],
+                        [
+                            113.5529026,
+                            22.1869778
+                        ],
+                        [
+                            113.5526622,
+                            22.1868875
+                        ],
+                        [
+                            113.5526422,
+                            22.1869426
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "376509790",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5567913,
+                    22.1538876,
+                    113.5569175,
+                    22.1539777
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5567913,
+                            22.1539269
+                        ],
+                        [
+                            113.55686270000001,
+                            22.1539619
+                        ],
+                        [
+                            113.5568951,
+                            22.1539777
+                        ],
+                        [
+                            113.5569175,
+                            22.1539385
+                        ],
+                        [
+                            113.55681370000002,
+                            22.1538876
+                        ],
+                        [
+                            113.5567913,
+                            22.1539269
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "400425540",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "中心咖啡美食"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.55681370000002,
+                    22.1538498,
+                    113.5569392,
+                    22.1539385
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.55681370000002,
+                            22.1538876
+                        ],
+                        [
+                            113.5569175,
+                            22.1539385
+                        ],
+                        [
+                            113.5569392,
+                            22.1539006
+                        ],
+                        [
+                            113.5568351,
+                            22.1538498
+                        ],
+                        [
+                            113.55681370000002,
+                            22.1538876
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "400425559",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "必達士 Bitter Sweet"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5568351,
+                    22.1538079,
+                    113.5569631,
+                    22.1539006
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5568351,
+                            22.1538498
+                        ],
+                        [
+                            113.5569392,
+                            22.1539006
+                        ],
+                        [
+                            113.5569537,
+                            22.1538753
+                        ],
+                        [
+                            113.5569631,
+                            22.1538586
+                        ],
+                        [
+                            113.5568589,
+                            22.1538079
+                        ],
+                        [
+                            113.5568351,
+                            22.1538498
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "400425560",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "沛記咖啡室 Elstabelecimento do Coimdas Pui Kei"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5568786,
+                    22.153739400000003,
+                    113.5570017,
+                    22.1538233
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5568786,
+                            22.1537729
+                        ],
+                        [
+                            113.5569828,
+                            22.1538233
+                        ],
+                        [
+                            113.5570017,
+                            22.1537895
+                        ],
+                        [
+                            113.5569886,
+                            22.153783500000003
+                        ],
+                        [
+                            113.5568975,
+                            22.153739400000003
+                        ],
+                        [
+                            113.5568786,
+                            22.1537729
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "400425561",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "福臨居海鮮菜館"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.552721,
+                    22.2040971,
+                    113.5528364,
+                    22.2042001
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.552721,
+                            22.2041306
+                        ],
+                        [
+                            113.5528042,
+                            22.2042001
+                        ],
+                        [
+                            113.5528364,
+                            22.2041616
+                        ],
+                        [
+                            113.5527572,
+                            22.2040971
+                        ],
+                        [
+                            113.552721,
+                            22.2041306
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "405470900",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "奔墟小廚"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5600949,
+                    22.1574096,
+                    113.5603109,
+                    22.1576599
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5600949,
+                            22.1574096
+                        ],
+                        [
+                            113.5601272,
+                            22.1576487
+                        ],
+                        [
+                            113.5602949,
+                            22.1576599
+                        ],
+                        [
+                            113.5603109,
+                            22.157508300000003
+                        ],
+                        [
+                            113.560209,
+                            22.1574363
+                        ],
+                        [
+                            113.5601385,
+                            22.1574138
+                        ],
+                        [
+                            113.5601281,
+                            22.1574128
+                        ],
+                        [
+                            113.5600949,
+                            22.1574096
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "408892470",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5512829,
+                    22.2006759,
+                    113.5513911,
+                    22.2007976
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5512829,
+                            22.2006939
+                        ],
+                        [
+                            113.5513096,
+                            22.2007976
+                        ],
+                        [
+                            113.5513911,
+                            22.2007796
+                        ],
+                        [
+                            113.5513645,
+                            22.2006759
+                        ],
+                        [
+                            113.5512829,
+                            22.2006939
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "411045015",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "二龍喉茶座 Jardim Flora Café Shop"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5449918,
+                    22.2056266,
+                    113.5451959,
+                    22.2058329
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5449918,
+                            22.2057387
+                        ],
+                        [
+                            113.5450422,
+                            22.2058329
+                        ],
+                        [
+                            113.5451159,
+                            22.2057964
+                        ],
+                        [
+                            113.5451037,
+                            22.2057631
+                        ],
+                        [
+                            113.5451959,
+                            22.2057038
+                        ],
+                        [
+                            113.5451333,
+                            22.2056266
+                        ],
+                        [
+                            113.54501440000001,
+                            22.2057183
+                        ],
+                        [
+                            113.5449918,
+                            22.2057387
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "421036569",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "龍華茶樓 Casa de Cha Long Wa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.55883220000001,
+                    22.1131546,
+                    113.5591042,
+                    22.113318600000003
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.55883220000001,
+                            22.1132312
+                        ],
+                        [
+                            113.5588579,
+                            22.1132893
+                        ],
+                        [
+                            113.55887280000002,
+                            22.113318600000003
+                        ],
+                        [
+                            113.5591042,
+                            22.1132504
+                        ],
+                        [
+                            113.5590807,
+                            22.1131843
+                        ],
+                        [
+                            113.558967,
+                            22.1132185
+                        ],
+                        [
+                            113.5589529,
+                            22.113186800000005
+                        ],
+                        [
+                            113.5589103,
+                            22.1131991
+                        ],
+                        [
+                            113.5588895,
+                            22.1131546
+                        ],
+                        [
+                            113.55883220000001,
+                            22.1132312
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "665229342",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "陸舟餐廳 Ristorante La Gondola"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5338634,
+                    22.1840171,
+                    113.5340375,
+                    22.184238
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5338634,
+                            22.1842015
+                        ],
+                        [
+                            113.5339612,
+                            22.184238
+                        ],
+                        [
+                            113.5340375,
+                            22.1840592
+                        ],
+                        [
+                            113.5339317,
+                            22.1840171
+                        ],
+                        [
+                            113.5338915,
+                            22.1841057
+                        ],
+                        [
+                            113.5339104,
+                            22.1841131
+                        ],
+                        [
+                            113.5338634,
+                            22.1842015
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "816926089",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "1826 Restaurante 澳門網球會1826餐廳"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5387264,
+                    22.195723,
+                    113.5388488,
+                    22.1958128
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5387264,
+                            22.1957871
+                        ],
+                        [
+                            113.5387379,
+                            22.1958032
+                        ],
+                        [
+                            113.5387462,
+                            22.1958128
+                        ],
+                        [
+                            113.5388488,
+                            22.1957538
+                        ],
+                        [
+                            113.538829,
+                            22.195723
+                        ],
+                        [
+                            113.5387541,
+                            22.1957683
+                        ],
+                        [
+                            113.5387264,
+                            22.1957871
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "887921720",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "文記咖啡"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5346718,
+                    22.1847033,
+                    113.5348187,
+                    22.1847921
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5346718,
+                            22.1847486
+                        ],
+                        [
+                            113.5346792,
+                            22.1847921
+                        ],
+                        [
+                            113.5348187,
+                            22.1847717
+                        ],
+                        [
+                            113.5348071,
+                            22.1847033
+                        ],
+                        [
+                            113.53472330000001,
+                            22.184715600000004
+                        ],
+                        [
+                            113.5347276,
+                            22.1847404
+                        ],
+                        [
+                            113.5346718,
+                            22.1847486
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "993558774",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "澳門陸軍俱樂部網球會 Cluba Militar de Macau Campos de Tenis"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5726908,
+                    22.1419687,
+                    113.5729363,
+                    22.1422896
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5726908,
+                            22.1419926
+                        ],
+                        [
+                            113.5727692,
+                            22.1421823
+                        ],
+                        [
+                            113.57271870000001,
+                            22.1422019
+                        ],
+                        [
+                            113.5727532,
+                            22.1422896
+                        ],
+                        [
+                            113.5729363,
+                            22.1422311
+                        ],
+                        [
+                            113.5728459,
+                            22.1419687
+                        ],
+                        [
+                            113.5726908,
+                            22.1419926
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1046445861",
+                "code": 2301,
+                "fclass": "restaurant",
+                "name": "皇宮海鮮舫"
+            }
+        }
+    ]
+}

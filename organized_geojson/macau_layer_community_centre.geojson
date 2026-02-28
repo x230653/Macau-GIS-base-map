@@ -1,0 +1,1205 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5637636,
+                    22.129612
+                ]
+            },
+            "properties": {
+                "osm_id": "2950694037",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "澳門街總石排灣家庭及社區綜合服務中心 Complexo de Apoio à Família e de Serviço C"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5555436,
+                    22.1550215
+                ]
+            },
+            "properties": {
+                "osm_id": "3294161010",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "黑橋市政康樂中心 Centro Recreativo Municipal da Ponte Negra"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56171230000001,
+                    22.1587712
+                ]
+            },
+            "properties": {
+                "osm_id": "4056140475",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "湖畔綜合活動中心 Centro de Actividades Polivalentes do Lago"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5469642,
+                    22.1971349
+                ]
+            },
+            "properties": {
+                "osm_id": "4079439284",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "青年試館 Centro de Experimentação para Jovens"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5438404,
+                    22.1919494
+                ]
+            },
+            "properties": {
+                "osm_id": "4539908297",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "教育資源中心 Centro de Recursos Educativos"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5397229,
+                    22.1943443
+                ]
+            },
+            "properties": {
+                "osm_id": "6040820038",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "營地活動中心 Centro de Actividades de S. Domingos"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5347914,
+                    22.1908787
+                ]
+            },
+            "properties": {
+                "osm_id": "6040835456",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "下環活動中心 Centro de Actividades de S. Lourenço"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5513732,
+                    22.2113579
+                ]
+            },
+            "properties": {
+                "osm_id": "6040835917",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "祐漢活動中心 Centro de Actividades do Iao Hon"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53716500000002,
+                    22.2026697
+                ]
+            },
+            "properties": {
+                "osm_id": "6040841400",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "沙梨頭活動中心 Centro de Actividades do Patane"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5618111,
+                    22.1285566
+                ]
+            },
+            "properties": {
+                "osm_id": "6040845999",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "石排灣活動中心 Centro de Actividades de Seac Pai Van"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5526777,
+                    22.1951405
+                ]
+            },
+            "properties": {
+                "osm_id": "7611119510",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "外港活動中心 Centro de Actividades do Porto Exterior"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55728550000002,
+                    22.2063553
+                ]
+            },
+            "properties": {
+                "osm_id": "7657990197",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "健康生活教育園地 Casa de Educação de Vida Sadia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5518916,
+                    22.2124757
+                ]
+            },
+            "properties": {
+                "osm_id": "10054232114",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "德育中心 Centro de Educação Moral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5438745,
+                    22.2112391
+                ]
+            },
+            "properties": {
+                "osm_id": "10054306417",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "家國情懷館 Pavilhão do Sentimento de Amor Pela Pátria"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5557547,
+                    22.1575148
+                ]
+            },
+            "properties": {
+                "osm_id": "13194822387",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "公務人員活動中心 Centro de Actividades para os Trabalhadores dos Serviços Públicos"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5387223,
+                    22.2066525
+                ]
+            },
+            "properties": {
+                "osm_id": "13202934799",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "筷子基活動中心 Centro de Actividades do Fai Chi Kei"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54344,
+                    22.2115968
+                ]
+            },
+            "properties": {
+                "osm_id": "13202934800",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "青洲坊活動中心 Centro de Actividades Comunitárias no Edifício do Bairro da Ilha Verde"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5459284,
+                    22.2026054
+                ]
+            },
+            "properties": {
+                "osm_id": "13202969401",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "三盞燈活動中心 Centro de Actividades da Rotunda de Carlos da Maia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.549534,
+                    22.2084316
+                ]
+            },
+            "properties": {
+                "osm_id": "13456463183",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "同善堂長者活動中心 Centro de Actividades para Idosos de “TUNG SIN TONG”"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5350656,
+                    22.1940332
+                ]
+            },
+            "properties": {
+                "osm_id": "13509323825",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "九號碼頭 Ponte 9"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5431618,
+                    22.2031243
+                ]
+            },
+            "properties": {
+                "osm_id": "13571745343",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "同善堂新橋長者活動中心 Centro de Actividades para Idosos do Bairro “San Kio” de “TU"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.54607050000001,
+                    22.2122125,
+                    113.5467086,
+                    22.2127108
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.54607050000001,
+                            22.2122723
+                        ],
+                        [
+                            113.5463934,
+                            22.2123904
+                        ],
+                        [
+                            113.5462889,
+                            22.2126351
+                        ],
+                        [
+                            113.546496,
+                            22.2127108
+                        ],
+                        [
+                            113.5465876,
+                            22.2125062
+                        ],
+                        [
+                            113.5467086,
+                            22.2122125
+                        ],
+                        [
+                            113.5464483,
+                            22.21223
+                        ],
+                        [
+                            113.5460811,
+                            22.2122474
+                        ],
+                        [
+                            113.54607050000001,
+                            22.2122723
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "206823999",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "台山社區中心 Centro Comunitário Tamagnini Barbosa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5615127,
+                    22.1283804,
+                    113.562601,
+                    22.1288495
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5615127,
+                            22.1288118
+                        ],
+                        [
+                            113.561514,
+                            22.1288479
+                        ],
+                        [
+                            113.5615681,
+                            22.128848000000005
+                        ],
+                        [
+                            113.5616401,
+                            22.1288481
+                        ],
+                        [
+                            113.5618876,
+                            22.1288485
+                        ],
+                        [
+                            113.5626002,
+                            22.1288495
+                        ],
+                        [
+                            113.5626002,
+                            22.1288337
+                        ],
+                        [
+                            113.562601,
+                            22.1287756
+                        ],
+                        [
+                            113.5626005,
+                            22.1286802
+                        ],
+                        [
+                            113.5626006,
+                            22.128588700000005
+                        ],
+                        [
+                            113.56260080000001,
+                            22.1284951
+                        ],
+                        [
+                            113.562601,
+                            22.1284128
+                        ],
+                        [
+                            113.562601,
+                            22.128382
+                        ],
+                        [
+                            113.5615148,
+                            22.1283804
+                        ],
+                        [
+                            113.5615148,
+                            22.1283956
+                        ],
+                        [
+                            113.5615127,
+                            22.1288118
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "290884051",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "石排灣綜合社區大樓 Complexo de Habitação Pública de Seac Pai Van"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5657198,
+                    22.1187492,
+                    113.5659798,
+                    22.1191136
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5657198,
+                            22.1190793
+                        ],
+                        [
+                            113.5657575,
+                            22.119078300000005
+                        ],
+                        [
+                            113.5658351,
+                            22.1190867
+                        ],
+                        [
+                            113.5659688,
+                            22.1191136
+                        ],
+                        [
+                            113.5659679,
+                            22.1190073
+                        ],
+                        [
+                            113.5659781,
+                            22.1188799
+                        ],
+                        [
+                            113.5659798,
+                            22.1187641
+                        ],
+                        [
+                            113.5658767,
+                            22.118757
+                        ],
+                        [
+                            113.5658053,
+                            22.1187492
+                        ],
+                        [
+                            113.5657414,
+                            22.1189475
+                        ],
+                        [
+                            113.5657198,
+                            22.1190793
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "322642518",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "黑沙青年活動發展基地 Base de Desenvolvimento de Actividades Juvenis de Hác Sá"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5537531,
+                    22.2129615,
+                    113.5544855,
+                    22.2140601
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5537531,
+                            22.2140314
+                        ],
+                        [
+                            113.5537546,
+                            22.2140454
+                        ],
+                        [
+                            113.5537613,
+                            22.2140544
+                        ],
+                        [
+                            113.5537763,
+                            22.2140601
+                        ],
+                        [
+                            113.553791,
+                            22.2140562
+                        ],
+                        [
+                            113.5541296,
+                            22.2139261
+                        ],
+                        [
+                            113.55425,
+                            22.2138818
+                        ],
+                        [
+                            113.554328,
+                            22.2138416
+                        ],
+                        [
+                            113.5543884,
+                            22.2137946
+                        ],
+                        [
+                            113.554434,
+                            22.2137411
+                        ],
+                        [
+                            113.5544703,
+                            22.2136728
+                        ],
+                        [
+                            113.5544849,
+                            22.213607
+                        ],
+                        [
+                            113.5544855,
+                            22.2135239
+                        ],
+                        [
+                            113.5544589,
+                            22.2134351
+                        ],
+                        [
+                            113.5542946,
+                            22.2129863
+                        ],
+                        [
+                            113.55428560000001,
+                            22.2129705
+                        ],
+                        [
+                            113.5542697,
+                            22.2129627
+                        ],
+                        [
+                            113.5542505,
+                            22.2129615
+                        ],
+                        [
+                            113.5542297,
+                            22.2129664
+                        ],
+                        [
+                            113.5542171,
+                            22.2129769
+                        ],
+                        [
+                            113.55421010000002,
+                            22.2129924
+                        ],
+                        [
+                            113.5541889,
+                            22.2132111
+                        ],
+                        [
+                            113.5541591,
+                            22.2133351
+                        ],
+                        [
+                            113.554131,
+                            22.2134326
+                        ],
+                        [
+                            113.5540948,
+                            22.213535
+                        ],
+                        [
+                            113.55405090000001,
+                            22.213621
+                        ],
+                        [
+                            113.5539874,
+                            22.2137349
+                        ],
+                        [
+                            113.5539037,
+                            22.213862
+                        ],
+                        [
+                            113.5537581,
+                            22.2140192
+                        ],
+                        [
+                            113.5537531,
+                            22.2140314
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "330088762",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "駿菁活動中心 Centro de Juventude do Bairro do Hipódromo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5521769,
+                    22.194138,
+                    113.5531847,
+                    22.1952061
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5521769,
+                            22.1943516
+                        ],
+                        [
+                            113.55237200000002,
+                            22.194617
+                        ],
+                        [
+                            113.5525809,
+                            22.1944914
+                        ],
+                        [
+                            113.55276100000002,
+                            22.194748
+                        ],
+                        [
+                            113.55271960000002,
+                            22.1947729
+                        ],
+                        [
+                            113.5527041,
+                            22.1947966
+                        ],
+                        [
+                            113.5527124,
+                            22.1948071
+                        ],
+                        [
+                            113.5526288,
+                            22.1948574
+                        ],
+                        [
+                            113.5527431,
+                            22.1949971
+                        ],
+                        [
+                            113.552914,
+                            22.1952061
+                        ],
+                        [
+                            113.5531847,
+                            22.1950193
+                        ],
+                        [
+                            113.5528368,
+                            22.1945791
+                        ],
+                        [
+                            113.5524957,
+                            22.194138
+                        ],
+                        [
+                            113.5521769,
+                            22.1943516
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "347579889",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "旅遊活動中心 Centro de Actividades Turísticas"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5488593,
+                    22.2070401,
+                    113.5491143,
+                    22.2072512
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5488593,
+                            22.207179700000005
+                        ],
+                        [
+                            113.5488876,
+                            22.2072134
+                        ],
+                        [
+                            113.548916,
+                            22.2072472
+                        ],
+                        [
+                            113.5489343,
+                            22.2072341
+                        ],
+                        [
+                            113.54894860000002,
+                            22.2072512
+                        ],
+                        [
+                            113.54910610000002,
+                            22.2071377
+                        ],
+                        [
+                            113.5490918,
+                            22.2071207
+                        ],
+                        [
+                            113.5491143,
+                            22.2071045
+                        ],
+                        [
+                            113.54908440000001,
+                            22.207069
+                        ],
+                        [
+                            113.5490602,
+                            22.2070401
+                        ],
+                        [
+                            113.5490301,
+                            22.2070618
+                        ],
+                        [
+                            113.5490162,
+                            22.2070453
+                        ],
+                        [
+                            113.5488679,
+                            22.2071521
+                        ],
+                        [
+                            113.5488791,
+                            22.2071654
+                        ],
+                        [
+                            113.5488593,
+                            22.207179700000005
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "347579893",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "望廈山環境資訊中心 Ecoteca da Mong-Há"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5373643,
+                    22.2000666,
+                    113.5378472,
+                    22.2002514
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5373643,
+                            22.2002029
+                        ],
+                        [
+                            113.53784050000002,
+                            22.2002514
+                        ],
+                        [
+                            113.5378442,
+                            22.2002004
+                        ],
+                        [
+                            113.5378472,
+                            22.2001579
+                        ],
+                        [
+                            113.537495,
+                            22.2000879
+                        ],
+                        [
+                            113.5373877,
+                            22.2000666
+                        ],
+                        [
+                            113.5373849,
+                            22.2000845
+                        ],
+                        [
+                            113.5373799,
+                            22.2001171
+                        ],
+                        [
+                            113.5373643,
+                            22.2002029
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "399013237",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "工聯大廈 Edifício da Federação das Associações dos Operários"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.544053,
+                    22.2128578,
+                    113.5443049,
+                    22.2136205
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.544053,
+                            22.2128707
+                        ],
+                        [
+                            113.5440659,
+                            22.2131081
+                        ],
+                        [
+                            113.5440859,
+                            22.2135206
+                        ],
+                        [
+                            113.5440905,
+                            22.2135559
+                        ],
+                        [
+                            113.5441068,
+                            22.213591300000004
+                        ],
+                        [
+                            113.5441156,
+                            22.2136003
+                        ],
+                        [
+                            113.5441289,
+                            22.2136138
+                        ],
+                        [
+                            113.5441668,
+                            22.2136205
+                        ],
+                        [
+                            113.54426940000002,
+                            22.2136163
+                        ],
+                        [
+                            113.5443049,
+                            22.2136141
+                        ],
+                        [
+                            113.5442908,
+                            22.2133853
+                        ],
+                        [
+                            113.54427020000001,
+                            22.2130505
+                        ],
+                        [
+                            113.544256,
+                            22.2128578
+                        ],
+                        [
+                            113.544053,
+                            22.2128707
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "425318122",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "澳門街坊會聯合總會社區服務大樓 Edifício da União Geral das Associações dos Morado"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5481028,
+                    22.2038512,
+                    113.5484416,
+                    22.2042038
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5481028,
+                            22.203938
+                        ],
+                        [
+                            113.5481849,
+                            22.2040268
+                        ],
+                        [
+                            113.5482058,
+                            22.2040124
+                        ],
+                        [
+                            113.54823730000001,
+                            22.2040543
+                        ],
+                        [
+                            113.5482092,
+                            22.2040732
+                        ],
+                        [
+                            113.54830720000001,
+                            22.2041889
+                        ],
+                        [
+                            113.5483328,
+                            22.2041716
+                        ],
+                        [
+                            113.548358,
+                            22.2042038
+                        ],
+                        [
+                            113.5484167,
+                            22.2041642
+                        ],
+                        [
+                            113.5484037,
+                            22.204147600000002
+                        ],
+                        [
+                            113.5484416,
+                            22.204122
+                        ],
+                        [
+                            113.5484086,
+                            22.2040799
+                        ],
+                        [
+                            113.54838760000001,
+                            22.204094
+                        ],
+                        [
+                            113.5482976,
+                            22.2039794
+                        ],
+                        [
+                            113.5483208,
+                            22.2039638
+                        ],
+                        [
+                            113.54822000000001,
+                            22.2038512
+                        ],
+                        [
+                            113.5481028,
+                            22.203938
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "457680541",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "望廈聖方濟各堂中心 Centro da Igreja de Mong Ha"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5816681,
+                    22.1314719,
+                    113.5818008,
+                    22.1316387
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5816681,
+                            22.1314954
+                        ],
+                        [
+                            113.5817127,
+                            22.1316387
+                        ],
+                        [
+                            113.5818008,
+                            22.1316152
+                        ],
+                        [
+                            113.5817562,
+                            22.1314719
+                        ],
+                        [
+                            113.5816681,
+                            22.1314954
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "544331866",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "九澳活動中心 Centro de Actividades de Ká-Hó"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5632398,
+                    22.1283776,
+                    113.5639397,
+                    22.128848600000005
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5632398,
+                            22.1288446
+                        ],
+                        [
+                            113.5639397,
+                            22.128848600000005
+                        ],
+                        [
+                            113.5636876,
+                            22.1283819
+                        ],
+                        [
+                            113.5632413,
+                            22.1283776
+                        ],
+                        [
+                            113.5632398,
+                            22.1288446
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "680715506",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "石排灣社會及衛生服務大樓 Edifício de Serviços Sociais e de Saúde de Seac Pai Van"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.55340920000002,
+                    22.2078295,
+                    113.5539883,
+                    22.2083413
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.55340920000002,
+                            22.2081624
+                        ],
+                        [
+                            113.5536035,
+                            22.2083413
+                        ],
+                        [
+                            113.5539883,
+                            22.2080208
+                        ],
+                        [
+                            113.5537807,
+                            22.2078295
+                        ],
+                        [
+                            113.55340920000002,
+                            22.2081624
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "814835332",
+                "code": 2012,
+                "fclass": "community_centre",
+                "name": "黑沙環青年活動中心 Centro de Actividades Juvenis da Areia Preta"
+            }
+        }
+    ]
+}

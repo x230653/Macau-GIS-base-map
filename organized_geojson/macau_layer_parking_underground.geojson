@@ -1,0 +1,213 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5605498,
+                    22.1589613
+                ]
+            },
+            "properties": {
+                "osm_id": "2800435406",
+                "code": 5263,
+                "fclass": "parking_underground",
+                "name": "湖畔大廈停車場 Auto-Silo de Edifício do Lago"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5766766,
+                    22.1627978
+                ]
+            },
+            "properties": {
+                "osm_id": "2800435410",
+                "code": 5263,
+                "fclass": "parking_underground",
+                "name": "氹仔客運碼頭停車場 Auto-Silo do Terminal Marítimo de Passageiros da Taipa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5425705,
+                    22.1298204
+                ]
+            },
+            "properties": {
+                "osm_id": "2931448428",
+                "code": 5263,
+                "fclass": "parking_underground",
+                "name": "P4職員停車場 Staff Car Park P4"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5533836,
+                    22.1960938
+                ]
+            },
+            "properties": {
+                "osm_id": "3100110602",
+                "code": 5263,
+                "fclass": "parking_underground",
+                "name": "馬六甲街停車場 Auto - Silo da Rua de Malaca"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5491568,
+                    22.1926372
+                ]
+            },
+            "properties": {
+                "osm_id": "4105492595",
+                "code": 5263,
+                "fclass": "parking_underground",
+                "name": "何賢公園停車場 Auto-Silo Jardim Comendador Ho Yin"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55055720000001,
+                    22.2128471
+                ]
+            },
+            "properties": {
+                "osm_id": "4200398337",
+                "code": 5263,
+                "fclass": "parking_underground",
+                "name": "信託花園停車場"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55497200000002,
+                    22.1472699
+                ]
+            },
+            "properties": {
+                "osm_id": "6994357699",
+                "code": 5263,
+                "fclass": "parking_underground",
+                "name": "澳門銀河P2停車場 P2 Car Park of Galaxy Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5625736,
+                    22.1472255
+                ]
+            },
+            "properties": {
+                "osm_id": "7505395884",
+                "code": 5263,
+                "fclass": "parking_underground",
+                "name": "澳門威尼斯人停車場 Venetian Macau Car Park"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5624583,
+                    22.1435064
+                ]
+            },
+            "properties": {
+                "osm_id": "7505399985",
+                "code": 5263,
+                "fclass": "parking_underground",
+                "name": "澳門巴黎人停車場 The Parisian Macau Car Park"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5719951,
+                    22.148669000000005
+                ]
+            },
+            "properties": {
+                "osm_id": "7516814093",
+                "code": 5263,
+                "fclass": "parking_underground",
+                "name": "永利皇宮停車場 Wynn Palace Car Park"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5525096,
+                    22.1501536
+                ]
+            },
+            "properties": {
+                "osm_id": "11106958848",
+                "code": 5263,
+                "fclass": "parking_underground",
+                "name": "澳門銀河P1停車場 P1 Car Park of Galaxy Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5547138,
+                    22.1258057
+                ]
+            },
+            "properties": {
+                "osm_id": "11752085696",
+                "code": 5263,
+                "fclass": "parking_underground",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5434624,
+                    22.1883792
+                ]
+            },
+            "properties": {
+                "osm_id": "12495523094",
+                "code": 5263,
+                "fclass": "parking_underground",
+                "name": "Amaral"
+            }
+        }
+    ]
+}

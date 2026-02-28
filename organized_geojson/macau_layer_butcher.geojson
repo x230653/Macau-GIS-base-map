@@ -1,0 +1,21 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5347645,
+                    22.1900368
+                ]
+            },
+            "properties": {
+                "osm_id": "4374907790",
+                "code": 2516,
+                "fclass": "butcher",
+                "name": "鴻記凍肉"
+            }
+        }
+    ]
+}

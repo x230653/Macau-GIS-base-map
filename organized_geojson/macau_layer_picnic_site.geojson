@@ -1,0 +1,79 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5521178,
+                    22.1443895
+                ]
+            },
+            "properties": {
+                "osm_id": "5301580721",
+                "code": 2741,
+                "fclass": "picnic_site",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5779574,
+                    22.1340626
+                ]
+            },
+            "properties": {
+                "osm_id": "6467380986",
+                "code": 2741,
+                "fclass": "picnic_site",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.569064,
+                    22.1185165,
+                    113.5692824,
+                    22.1190446
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.569064,
+                            22.1185203
+                        ],
+                        [
+                            113.5690754,
+                            22.1190446
+                        ],
+                        [
+                            113.5692824,
+                            22.1190408
+                        ],
+                        [
+                            113.56927120000002,
+                            22.1185165
+                        ],
+                        [
+                            113.569064,
+                            22.1185203
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "875208077",
+                "code": 2741,
+                "fclass": "picnic_site",
+                "name": ""
+            }
+        }
+    ]
+}

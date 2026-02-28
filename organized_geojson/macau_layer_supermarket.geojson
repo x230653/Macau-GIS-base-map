@@ -1,0 +1,837 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54425450000001,
+                    22.124085
+                ]
+            },
+            "properties": {
+                "osm_id": "2931447460",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "聯豐超級市場 Luen Fung Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5634241,
+                    22.1296012
+                ]
+            },
+            "properties": {
+                "osm_id": "2950690412",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "來來超級市場"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5522981,
+                    22.1576333
+                ]
+            },
+            "properties": {
+                "osm_id": "3290013565",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "來來超級市場 Royal Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5581986,
+                    22.156698
+                ]
+            },
+            "properties": {
+                "osm_id": "3290013572",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "新苗超級市場 Sanmiu Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.560164,
+                    22.1591055
+                ]
+            },
+            "properties": {
+                "osm_id": "3290013574",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "新苗超級市場 Supermercado San Miu"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.556652,
+                    22.1568445
+                ]
+            },
+            "properties": {
+                "osm_id": "3290013577",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "百佳 PARKnSHOP"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5583173,
+                    22.1587251
+                ]
+            },
+            "properties": {
+                "osm_id": "3390802789",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "成昌超級市場 Supermercado Seng Cheong"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.552299,
+                    22.1568943
+                ]
+            },
+            "properties": {
+                "osm_id": "3390802790",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "新苗超級市場 San Miu Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5583169,
+                    22.1580459
+                ]
+            },
+            "properties": {
+                "osm_id": "3390802792",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "泰豐超級市場 Tai Fung Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5347593,
+                    22.1913103
+                ]
+            },
+            "properties": {
+                "osm_id": "4114240916",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "泰豐超級市場 Supermercado Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5504213,
+                    22.2141637
+                ]
+            },
+            "properties": {
+                "osm_id": "4203701689",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "百佳 PARKnSHOP"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5509096,
+                    22.2140604
+                ]
+            },
+            "properties": {
+                "osm_id": "4209380111",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "來來超級市場 Supermercado Royal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5500036,
+                    22.2134903
+                ]
+            },
+            "properties": {
+                "osm_id": "4209381691",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "新苗超級市場 Sanmiu Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5504665,
+                    22.2135184
+                ]
+            },
+            "properties": {
+                "osm_id": "4213310784",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "新苗超級市場 - 後門"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5501551,
+                    22.1886014
+                ]
+            },
+            "properties": {
+                "osm_id": "4221480189",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "新苗超級市場 Sanmiu Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5400627,
+                    22.2029188
+                ]
+            },
+            "properties": {
+                "osm_id": "4336637994",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "百佳 PARKnSHOP"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5440332,
+                    22.2073865
+                ]
+            },
+            "properties": {
+                "osm_id": "4568723382",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "來來超級市場"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5485282,
+                    22.2100773
+                ]
+            },
+            "properties": {
+                "osm_id": "4818526741",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "新苗超級市場 Sanmiu Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54756380000002,
+                    22.201853
+                ]
+            },
+            "properties": {
+                "osm_id": "5230804121",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "新苗超級市場 Sanmiu Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5471735,
+                    22.2013173
+                ]
+            },
+            "properties": {
+                "osm_id": "5230806221",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "百佳 PARKnSHOP"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5523313,
+                    22.2016432
+                ]
+            },
+            "properties": {
+                "osm_id": "5255642616",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "新惠康超級市場"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5432098,
+                    22.2042375
+                ]
+            },
+            "properties": {
+                "osm_id": "5495284522",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "來來超級市場"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5437139,
+                    22.2037732
+                ]
+            },
+            "properties": {
+                "osm_id": "5495284523",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "新苗超級市場 Sanmiu Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5390463,
+                    22.1909198
+                ]
+            },
+            "properties": {
+                "osm_id": "5516871620",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "Supermercado San Fa Seng"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5397964,
+                    22.1948431
+                ]
+            },
+            "properties": {
+                "osm_id": "5692359122",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "San Miu"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55136130000001,
+                    22.1577288
+                ]
+            },
+            "properties": {
+                "osm_id": "6094512751",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5528403,
+                    22.1602172
+                ]
+            },
+            "properties": {
+                "osm_id": "7654219756",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "TASTE"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5585408,
+                    22.2067011
+                ]
+            },
+            "properties": {
+                "osm_id": "7657892177",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "百佳 PARKnSHOP"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5574398,
+                    22.2062615
+                ]
+            },
+            "properties": {
+                "osm_id": "7657892181",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "新花城超級市場 Sunsco Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5541514,
+                    22.2093699
+                ]
+            },
+            "properties": {
+                "osm_id": "7657990188",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "新苗超級市場 Sanmiu Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5574652,
+                    22.2098914
+                ]
+            },
+            "properties": {
+                "osm_id": "7657990190",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "新苗超級市場 Sanmiu Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5523489,
+                    22.2066557
+                ]
+            },
+            "properties": {
+                "osm_id": "7657990192",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "泰豐超級市場 Tai Fung Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5509247,
+                    22.2084561
+                ]
+            },
+            "properties": {
+                "osm_id": "7657990193",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "泰豐超級市場 Tai Fung Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5569529,
+                    22.2128389
+                ]
+            },
+            "properties": {
+                "osm_id": "7657990196",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "成昌超級市場 Supermercado Seng Cheong"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5522913,
+                    22.2060653
+                ]
+            },
+            "properties": {
+                "osm_id": "7657990198",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "大榮超級市場 Supermercado Dai Win"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5512774,
+                    22.2118612
+                ]
+            },
+            "properties": {
+                "osm_id": "7657990202",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "新苗超級市場 Sanmiu Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5498934,
+                    22.2117196
+                ]
+            },
+            "properties": {
+                "osm_id": "7657990203",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "新苗超級市場 Sanmiu Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.555266,
+                    22.2086169
+                ]
+            },
+            "properties": {
+                "osm_id": "7658782298",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "泰豐超級市場 Tai Fung Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5552768,
+                    22.2088851
+                ]
+            },
+            "properties": {
+                "osm_id": "7658782299",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "利豐超級市場 Lee Fong Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5423405,
+                    22.2066031
+                ]
+            },
+            "properties": {
+                "osm_id": "7658848228",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "百佳 PARKnSHOP"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5449315,
+                    22.2026745
+                ]
+            },
+            "properties": {
+                "osm_id": "7658848231",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "百佳 PARKnSHOP"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5472019,
+                    22.192102
+                ]
+            },
+            "properties": {
+                "osm_id": "7658892839",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "新苗超級市場 Sanmiu Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5621102,
+                    22.1287318
+                ]
+            },
+            "properties": {
+                "osm_id": "7684197939",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "新苗超級市場 Sanmiu Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5576229,
+                    22.1290896
+                ]
+            },
+            "properties": {
+                "osm_id": "7684206072",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "百佳 PARKnSHOP"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.543956,
+                    22.1608043
+                ]
+            },
+            "properties": {
+                "osm_id": "7686442903",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "新苗超級市場 Sanmiu Supermarket"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5418961,
+                    22.1591437
+                ]
+            },
+            "properties": {
+                "osm_id": "7686442905",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "成昌超級市場 Supermercado Seng Cheong"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.536487,
+                    22.2087045
+                ]
+            },
+            "properties": {
+                "osm_id": "10207579040",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "湯姆超市"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5473965,
+                    22.2043709
+                ]
+            },
+            "properties": {
+                "osm_id": "10569378848",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "宏基超級市場"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5469411,
+                    22.2104613
+                ]
+            },
+            "properties": {
+                "osm_id": "11111168162",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "來來超級市場"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5369471,
+                    22.1936897
+                ]
+            },
+            "properties": {
+                "osm_id": "11129526000",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "新花城超級市場"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5596067,
+                    22.1414812
+                ]
+            },
+            "properties": {
+                "osm_id": "12438175101",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "DON DON DONKI"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5519786,
+                    22.2116637
+                ]
+            },
+            "properties": {
+                "osm_id": "13473638412",
+                "code": 2501,
+                "fclass": "supermarket",
+                "name": "來來超級市場 Supermercado Royal"
+            }
+        }
+    ]
+}

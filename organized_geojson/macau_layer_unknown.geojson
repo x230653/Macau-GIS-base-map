@@ -1,0 +1,39 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5389257,
+                    22.198838,
+                    113.5389547,
+                    22.1989065
+                ],
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        113.5389257,
+                        22.198838
+                    ],
+                    [
+                        113.5389547,
+                        22.1989065
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1305736102",
+                "code": 5199,
+                "fclass": "unknown",
+                "name": "瞭望圍(安懷居) Pátio do Mirante",
+                "ref": "",
+                "oneway": "B",
+                "maxspeed": 0,
+                "layer": 0,
+                "bridge": "F",
+                "tunnel": "F"
+            }
+        }
+    ]
+}

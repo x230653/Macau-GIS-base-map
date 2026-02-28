@@ -1,0 +1,85 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5510593,
+                    22.2011812
+                ]
+            },
+            "properties": {
+                "osm_id": "5261384086",
+                "code": 2527,
+                "fclass": "newsagent",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54184940000002,
+                    22.1923841
+                ]
+            },
+            "properties": {
+                "osm_id": "8910859663",
+                "code": 2527,
+                "fclass": "newsagent",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5392617,
+                    22.1938259
+                ]
+            },
+            "properties": {
+                "osm_id": "8910877527",
+                "code": 2527,
+                "fclass": "newsagent",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54739780000001,
+                    22.2024975
+                ]
+            },
+            "properties": {
+                "osm_id": "8910887191",
+                "code": 2527,
+                "fclass": "newsagent",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54535600000001,
+                    22.2042725
+                ]
+            },
+            "properties": {
+                "osm_id": "8910887192",
+                "code": 2527,
+                "fclass": "newsagent",
+                "name": ""
+            }
+        }
+    ]
+}

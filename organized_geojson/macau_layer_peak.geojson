@@ -1,0 +1,325 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5657964,
+                    22.1588902
+                ]
+            },
+            "properties": {
+                "osm_id": "2992376894",
+                "code": 4111,
+                "fclass": "peak",
+                "name": "大潭山 Taipa Grande"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5475519,
+                    22.1612782
+                ]
+            },
+            "properties": {
+                "osm_id": "2992376895",
+                "code": 4111,
+                "fclass": "peak",
+                "name": "小潭山 Taipa Pequena"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5612955,
+                    22.1206541
+                ]
+            },
+            "properties": {
+                "osm_id": "2992376898",
+                "code": 4111,
+                "fclass": "peak",
+                "name": "疊石塘山 Alto de Coloane"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5494821,
+                    22.1964446
+                ]
+            },
+            "properties": {
+                "osm_id": "6056499763",
+                "code": 4111,
+                "fclass": "peak",
+                "name": "東望洋山 (松山) Colina da Guia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5376385,
+                    22.2114303
+                ]
+            },
+            "properties": {
+                "osm_id": "6056503620",
+                "code": 4111,
+                "fclass": "peak",
+                "name": "青洲山 Colina da Ilha Verde"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5475826,
+                    22.2078141
+                ]
+            },
+            "properties": {
+                "osm_id": "6056505456",
+                "code": 4111,
+                "fclass": "peak",
+                "name": "望廈山 Colina de Mong Há"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5555657,
+                    22.2034148
+                ]
+            },
+            "properties": {
+                "osm_id": "6056514522",
+                "code": 4111,
+                "fclass": "peak",
+                "name": "馬交石山 Colina de D. Maria II"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5354271,
+                    22.1866484
+                ]
+            },
+            "properties": {
+                "osm_id": "6056561148",
+                "code": 4111,
+                "fclass": "peak",
+                "name": "西望洋山 (主教山) Colina da Penha"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5324046,
+                    22.1838629
+                ]
+            },
+            "properties": {
+                "osm_id": "6056570602",
+                "code": 4111,
+                "fclass": "peak",
+                "name": "媽閣山 Colina da Barra"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5846547,
+                    22.129977200000003
+                ]
+            },
+            "properties": {
+                "osm_id": "6056592519",
+                "code": 4111,
+                "fclass": "peak",
+                "name": "九澳山 Monte de Ká Hó"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5551437,
+                    22.1125578
+                ]
+            },
+            "properties": {
+                "osm_id": "6057600192",
+                "code": 4111,
+                "fclass": "peak",
+                "name": "礮臺山 Morro de Artilharia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5700017,
+                    22.1284492
+                ]
+            },
+            "properties": {
+                "osm_id": "6057634907",
+                "code": 4111,
+                "fclass": "peak",
+                "name": "中央山 Ponto Central"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5719984,
+                    22.1141627
+                ]
+            },
+            "properties": {
+                "osm_id": "6595074076",
+                "code": 4111,
+                "fclass": "peak",
+                "name": "大脾山"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5752176,
+                    22.1362172
+                ]
+            },
+            "properties": {
+                "osm_id": "6595074077",
+                "code": 4111,
+                "fclass": "peak",
+                "name": "合石嶺 Pico de Pedra Junta"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5727994,
+                    22.1336875
+                ]
+            },
+            "properties": {
+                "osm_id": "7503645131",
+                "code": 4111,
+                "fclass": "peak",
+                "name": "成功嶺 Pico de Sucesso"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5584234,
+                    22.1638682
+                ]
+            },
+            "properties": {
+                "osm_id": "7530994918",
+                "code": 4111,
+                "fclass": "peak",
+                "name": "北澳山"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55640740000001,
+                    22.1523851
+                ]
+            },
+            "properties": {
+                "osm_id": "7543661354",
+                "code": 4111,
+                "fclass": "peak",
+                "name": "復原所 Canhão Revólver"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5421869,
+                    22.1968391
+                ]
+            },
+            "properties": {
+                "osm_id": "7543685216",
+                "code": 4111,
+                "fclass": "peak",
+                "name": "大炮台山 Monte"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5615945,
+                    22.1176755
+                ]
+            },
+            "properties": {
+                "osm_id": "11222675737",
+                "code": 4111,
+                "fclass": "peak",
+                "name": "竹灣頂"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5508382,
+                    22.2049326
+                ]
+            },
+            "properties": {
+                "osm_id": "12243082315",
+                "code": 4111,
+                "fclass": "peak",
+                "name": "蟹山"
+            }
+        }
+    ]
+}

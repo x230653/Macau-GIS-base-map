@@ -1,0 +1,217 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5495336,
+                    22.1527048,
+                    113.549616,
+                    22.1529254
+                ],
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        113.549616,
+                        22.1527048
+                    ],
+                    [
+                        113.5495583,
+                        22.1528592
+                    ],
+                    [
+                        113.5495336,
+                        22.1529254
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1214251385",
+                "code": 5151,
+                "fclass": "bridleway",
+                "name": "",
+                "ref": "",
+                "oneway": "B",
+                "maxspeed": 0,
+                "layer": 1,
+                "bridge": "T",
+                "tunnel": "F"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5492723,
+                    22.152633900000005,
+                    113.549337,
+                    22.1528533
+                ],
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        113.549337,
+                        22.152633900000005
+                    ],
+                    [
+                        113.5493047,
+                        22.1527436
+                    ],
+                    [
+                        113.5492723,
+                        22.1528533
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1214251386",
+                "code": 5151,
+                "fclass": "bridleway",
+                "name": "",
+                "ref": "",
+                "oneway": "B",
+                "maxspeed": 0,
+                "layer": 1,
+                "bridge": "T",
+                "tunnel": "F"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.54925600000001,
+                    22.1528533,
+                    113.5492723,
+                    22.1529085
+                ],
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        113.5492723,
+                        22.1528533
+                    ],
+                    [
+                        113.54925600000001,
+                        22.1529085
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1214251387",
+                "code": 5151,
+                "fclass": "bridleway",
+                "name": "",
+                "ref": "",
+                "oneway": "B",
+                "maxspeed": 0,
+                "layer": 0,
+                "bridge": "F",
+                "tunnel": "F"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5495129,
+                    22.1529254,
+                    113.5495336,
+                    22.1529809
+                ],
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        113.5495336,
+                        22.1529254
+                    ],
+                    [
+                        113.5495129,
+                        22.1529809
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1214251388",
+                "code": 5151,
+                "fclass": "bridleway",
+                "name": "",
+                "ref": "",
+                "oneway": "B",
+                "maxspeed": 0,
+                "layer": 0,
+                "bridge": "F",
+                "tunnel": "F"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5513089,
+                    22.1545068,
+                    113.551545,
+                    22.1545992
+                ],
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        113.5513089,
+                        22.1545992
+                    ],
+                    [
+                        113.551545,
+                        22.1545068
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1214251389",
+                "code": 5151,
+                "fclass": "bridleway",
+                "name": "",
+                "ref": "",
+                "oneway": "B",
+                "maxspeed": 0,
+                "layer": 1,
+                "bridge": "T",
+                "tunnel": "F"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5512515,
+                    22.1545992,
+                    113.5513089,
+                    22.1546207
+                ],
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        113.5512515,
+                        22.1546207
+                    ],
+                    [
+                        113.5513089,
+                        22.1545992
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1214251390",
+                "code": 5151,
+                "fclass": "bridleway",
+                "name": "",
+                "ref": "",
+                "oneway": "B",
+                "maxspeed": 0,
+                "layer": 0,
+                "bridge": "F",
+                "tunnel": "F"
+            }
+        }
+    ]
+}

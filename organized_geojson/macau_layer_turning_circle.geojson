@@ -1,0 +1,21 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54370640000002,
+                    22.1632339
+                ]
+            },
+            "properties": {
+                "osm_id": "3100110052",
+                "code": 5207,
+                "fclass": "turning_circle",
+                "name": ""
+            }
+        }
+    ]
+}

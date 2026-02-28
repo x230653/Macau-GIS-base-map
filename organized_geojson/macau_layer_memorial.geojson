@@ -1,0 +1,133 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5424592,
+                    22.1995866
+                ]
+            },
+            "properties": {
+                "osm_id": "5117496072",
+                "code": 2724,
+                "fclass": "memorial",
+                "name": "孫中山雕像 Estátua de Sun Yat-Sen"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5398859,
+                    22.1936819
+                ]
+            },
+            "properties": {
+                "osm_id": "5692359322",
+                "code": 2724,
+                "fclass": "memorial",
+                "name": "噴水池 San Ma Lou"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.548728,
+                    22.1986899
+                ]
+            },
+            "properties": {
+                "osm_id": "7654791294",
+                "code": 2724,
+                "fclass": "memorial",
+                "name": "得勝紀念碑 Monumento da Vitória"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5629233,
+                    22.13153
+                ]
+            },
+            "properties": {
+                "osm_id": "7671526074",
+                "code": 2724,
+                "fclass": "memorial",
+                "name": "聖母像及拜苦路碑 Estátua de Nossa Senhora e placas de Via-Sacra"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5510265,
+                    22.1170145
+                ]
+            },
+            "properties": {
+                "osm_id": "9908906354",
+                "code": 2724,
+                "fclass": "memorial",
+                "name": "打海盜紀念碑 Placa Comemorativa da Vitória sobre os Piratas"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.551194,
+                    22.2060432
+                ]
+            },
+            "properties": {
+                "osm_id": "10211212270",
+                "code": 2724,
+                "fclass": "memorial",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5465721,
+                    22.1962537
+                ]
+            },
+            "properties": {
+                "osm_id": "12723729907",
+                "code": 2724,
+                "fclass": "memorial",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5371382,
+                    22.1797521
+                ]
+            },
+            "properties": {
+                "osm_id": "13478833336",
+                "code": 2724,
+                "fclass": "memorial",
+                "name": ""
+            }
+        }
+    ]
+}

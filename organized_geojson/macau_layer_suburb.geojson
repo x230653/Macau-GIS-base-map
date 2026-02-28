@@ -1,0 +1,107 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.547332,
+                    22.190888
+                ]
+            },
+            "properties": {
+                "osm_id": "3109976745",
+                "code": 1010,
+                "fclass": "suburb",
+                "population": 49966,
+                "name": "大堂區 Sé"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5489481,
+                    22.1998958
+                ]
+            },
+            "properties": {
+                "osm_id": "3109976747",
+                "code": 1010,
+                "fclass": "suburb",
+                "population": 33293,
+                "name": "望德堂區 São Lázaro"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.548344,
+                    22.2103163
+                ]
+            },
+            "properties": {
+                "osm_id": "3109980967",
+                "code": 1010,
+                "fclass": "suburb",
+                "population": 245427,
+                "name": "花地瑪堂區 Nossa Senhora de Fátima"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5419828,
+                    22.200918900000005
+                ]
+            },
+            "properties": {
+                "osm_id": "3109980968",
+                "code": 1010,
+                "fclass": "suburb",
+                "population": 137249,
+                "name": "花王堂區 Santo António"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5348815,
+                    22.1885104
+                ]
+            },
+            "properties": {
+                "osm_id": "3109980969",
+                "code": 1010,
+                "fclass": "suburb",
+                "population": 54231,
+                "name": "風順堂區 São Lourenço"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5919618,
+                    22.1297549
+                ]
+            },
+            "properties": {
+                "osm_id": "7488011960",
+                "code": 1010,
+                "fclass": "suburb",
+                "population": 0,
+                "name": "大擔角 Tai Tam Kok"
+            }
+        }
+    ]
+}

@@ -1,0 +1,5203 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5738392,
+                    22.157439
+                ]
+            },
+            "properties": {
+                "osm_id": "2992378882",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5746612,
+                    22.1583166
+                ]
+            },
+            "properties": {
+                "osm_id": "2992379004",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5533887,
+                    22.1972038
+                ]
+            },
+            "properties": {
+                "osm_id": "3016309374",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5470999,
+                    22.135987
+                ]
+            },
+            "properties": {
+                "osm_id": "3048670334",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T13 橫琴澳大校區大學北(近旅遊巴站)公廁 T13 Zona Norte do campus da Universidade de M"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5505337,
+                    22.1572186
+                ]
+            },
+            "properties": {
+                "osm_id": "3100106907",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T2 氹仔柯維納馬路(四面佛)公廁 T2 Sanitário Público na Estrada Governador Albano de Oli"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5497521,
+                    22.114248900000003
+                ]
+            },
+            "properties": {
+                "osm_id": "3124646820",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C8 路環譚公廟公廁 C8 Sanitário Público do Templo de Tam Kong"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5532469,
+                    22.1160854
+                ]
+            },
+            "properties": {
+                "osm_id": "3124646821",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C7 路環登峰路公廁 C7 Sanitário Público do Caminho de Tan Fong"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55216060000001,
+                    22.1179671
+                ]
+            },
+            "properties": {
+                "osm_id": "3124646822",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C4 路環竹灣馬路(市政街巿側)公廁 C4 Sanitário Público da Estrada de Cheoc Van (ao lado"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5513395,
+                    22.1187043
+                ]
+            },
+            "properties": {
+                "osm_id": "3124646824",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C5 路環船人街公廁 C5 Sanitário Público da Rua dos Navegantes"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5734386,
+                    22.1157742
+                ]
+            },
+            "properties": {
+                "osm_id": "3124646935",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C11 路環黑沙龍爪角公廁 C11 Sanitário público da Rua de Hac Sá Long Chao Kok"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.570651,
+                    22.1228143
+                ]
+            },
+            "properties": {
+                "osm_id": "3124646941",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C12 路環黑沙海灘燒烤區公廁"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5713635,
+                    22.1239818
+                ]
+            },
+            "properties": {
+                "osm_id": "3124646942",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C2 路環黑沙水庫郊野公園公廁 C2 Sanitário Público do Parque de Merendas da Barragem de"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5590041,
+                    22.1539673
+                ]
+            },
+            "properties": {
+                "osm_id": "3124646954",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T7 氹仔嘉模公園公廁 T7 Sanitário Público do Jardim do Carmo,Taipa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5481792,
+                    22.2073497
+                ]
+            },
+            "properties": {
+                "osm_id": "3161021271",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M13 望廈山公園公廁 M13 Sanitário Público do Parque Municipal da Colina de Mong-Há"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5306861,
+                    22.186437
+                ]
+            },
+            "properties": {
+                "osm_id": "3210224465",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M33 媽閣觀光船碼頭公廁 M33 Sanitário Público da Ponte para Barcos Turísticos na Barra"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53740050000002,
+                    22.2094712
+                ]
+            },
+            "properties": {
+                "osm_id": "3231330549",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M5 青洲河邊馬路(屠宰場側)公廁 M5 Sanitário Público da Estrada Marginal da Ilha Verde ("
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5542629,
+                    22.124456
+                ]
+            },
+            "properties": {
+                "osm_id": "3290013581",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5575132,
+                    22.1533925
+                ]
+            },
+            "properties": {
+                "osm_id": "3294160441",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T6 氹仔嘉模墟公廁 T6 Sanitário público da Feira do Carmo, Taipa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5564522,
+                    22.1541381
+                ]
+            },
+            "properties": {
+                "osm_id": "3294160450",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T5 氹仔街市側公廁 T5 Sanitário Público ao lado do Mercado Municipal da Taipa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.539963,
+                    22.1618528
+                ]
+            },
+            "properties": {
+                "osm_id": "3294160721",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T10 氹仔海濱休憩區(近東亞運圓形地)公廁 T10 Zona de Lazer da Marginal da Taipa (perto"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5491637,
+                    22.1633545
+                ]
+            },
+            "properties": {
+                "osm_id": "3294160991",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T1 氹仔浮雕公園公廁 T1 Sanitário Público do Jardim de Esculturas da Taipa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5456233,
+                    22.2134372
+                ]
+            },
+            "properties": {
+                "osm_id": "3415475037",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M3 台山菜園涌邊街(近油站側)公廁 M3 Sanitário Público da Rua Marginal do Canal das Hor"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5387111,
+                    22.1895879
+                ]
+            },
+            "properties": {
+                "osm_id": "3811243356",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M43 南灣雅文湖畔公廁 M43 Sanitário público do Anim 'Arte Nam Van"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55068940000001,
+                    22.2036282
+                ]
+            },
+            "properties": {
+                "osm_id": "3811329417",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M47 望廈墳場輔助大樓公廁 M47 Sanitário público do Edifício de apoio do Cemitério de No"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55354580000001,
+                    22.2068692
+                ]
+            },
+            "properties": {
+                "osm_id": "3811329419",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M45 南澳花園休憩區公廁 M45 Sanitário público da Zona de Lazer do jardim Nam Ou"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5367359,
+                    22.1810276
+                ]
+            },
+            "properties": {
+                "osm_id": "3811329421",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M38 西灣湖廣場公廁 M38 Sanitário Público da Praça do Lago Sai Van"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5519048,
+                    22.2110907
+                ]
+            },
+            "properties": {
+                "osm_id": "4047114615",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M8 祐漢公園公廁 M8 Sanitário Público do Jardim do Mercado do Iao Hon"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5613499,
+                    22.1586034
+                ]
+            },
+            "properties": {
+                "osm_id": "4056140754",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5546407,
+                    22.1588544
+                ]
+            },
+            "properties": {
+                "osm_id": "4078365076",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JT1 氹仔中央公園公廁 JT1 Sanitários públicos do Parque Central da Taipa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5345141,
+                    22.1908699
+                ]
+            },
+            "properties": {
+                "osm_id": "4114240913",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M29 下環街巿公廁 M29 Sanitário Público do Complexo Municipal do Mercado de S. Lourenço"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5395501,
+                    22.191127300000005
+                ]
+            },
+            "properties": {
+                "osm_id": "4183919165",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M50 區華利前地休憩區公廁 M50 Sanitário público da Zona de Lazer da Praça de Jorge Álva"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.552152,
+                    22.1988452
+                ]
+            },
+            "properties": {
+                "osm_id": "4443180914",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM17 松山市政公園公廁 (暫停開放) JM17 Sanitário Público do Parque Municipal da Colina"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5457299,
+                    22.2105739
+                ]
+            },
+            "properties": {
+                "osm_id": "5023840565",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M6 台山街市公廁 M6 Sanitários Públicos do Complexo Municipal do Mercado de Tamagnini Barbosa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.549012,
+                    22.1954249
+                ]
+            },
+            "properties": {
+                "osm_id": "5041570219",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M49 山邊街公廁 M49 Sanitário público da Rua da Encosta"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5468941,
+                    22.196153700000004
+                ]
+            },
+            "properties": {
+                "osm_id": "5041570220",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM20 華士古達嘉馬花園公廁 JM20 Sanitário público do Jardim de Vasco da Gama"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5394671,
+                    22.2003596
+                ]
+            },
+            "properties": {
+                "osm_id": "5041580408",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM10 白鴿巢公園公廁 JM10 Sanitário público do Jardim de Luís de Camões"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.538448,
+                    22.2005495
+                ]
+            },
+            "properties": {
+                "osm_id": "5041580409",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M16 沙梨頭口巷公廁 M16 Sanitário Público da Travessa da Palanchica"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5401064,
+                    22.1946454
+                ]
+            },
+            "properties": {
+                "osm_id": "5041580410",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M41 營地街市公廁 M41 Sanitário Público do Complexo Municipal do Mercado de S. Domingos"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5443846,
+                    22.19256
+                ]
+            },
+            "properties": {
+                "osm_id": "5041585094",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM21 加思欄花園公廁 JM21 Sanitário Público do Jardim de S. Francisco"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5475712,
+                    22.1999581
+                ]
+            },
+            "properties": {
+                "osm_id": "5041585095",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM12 盧廉若公園公廁 JM12 Sanitário Público do Jardim de Lou Lim Ioc"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5423779,
+                    22.1967972
+                ]
+            },
+            "properties": {
+                "osm_id": "5042082723",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM27 大炮台公園公廁 JM27 Sanitário Público do Parque da Fortaleza do Monte"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5488459,
+                    22.1968952
+                ]
+            },
+            "properties": {
+                "osm_id": "5042082724",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM15 松山市政公園公廁 JM15 Sanitário Público do Parque Municipal da Colina da Guia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5507409,
+                    22.1975393
+                ]
+            },
+            "properties": {
+                "osm_id": "5042082725",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM16 松山市政公園公廁 JM16 Sanitário Público do Parque Municipal da Colina da Guia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.552582,
+                    22.1993682
+                ]
+            },
+            "properties": {
+                "osm_id": "5042082726",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM18 松山市政公園公廁 JM18 Sanitário Público do Parque Municipal da Colina da Guia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5474106,
+                    22.1987024
+                ]
+            },
+            "properties": {
+                "osm_id": "5255643437",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M20 塔石廣場公廁 M20 Sanitário Público da Praça do Tap Seac"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5390876,
+                    22.2013754
+                ]
+            },
+            "properties": {
+                "osm_id": "5257199465",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM11 白鴿巢公園公廁 JM11 Sanitário público do Jardim de Luís de Camões"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5455034,
+                    22.2018861
+                ]
+            },
+            "properties": {
+                "osm_id": "5257364007",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M15 亞利鴉架街公廁 M15 Sanitário Público da Rua de Manuel de Arriaga"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.575706,
+                    22.1290997
+                ]
+            },
+            "properties": {
+                "osm_id": "5444197984",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C1 路環九澳高頂燒烤公園公廁 C1 Sanitário Público do Parque de Merendas do Altinho de K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5672832,
+                    22.1172418
+                ]
+            },
+            "properties": {
+                "osm_id": "5444197990",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "路環賈梅士大馬路(近海蘭花園)公廁 Na Avenida de Luís de Camões, Coloane (perto do He"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5562862,
+                    22.1191649
+                ]
+            },
+            "properties": {
+                "osm_id": "5444197991",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C3 路環平民村公廁 C3 Sanitário Público do Sanitário Público do Bairro das Missões"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5516942,
+                    22.1161931
+                ]
+            },
+            "properties": {
+                "osm_id": "5444197992",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C6 路環市政球場公廁 C6 Sanitário Público do Campo Desportivo Municipal de Coloane"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5472064,
+                    22.2165427
+                ]
+            },
+            "properties": {
+                "osm_id": "5444197993",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM4 紀念孫中山市政公園公廁 JM4 Sanitário público do Parque Municipal Dr. Sun Yat Sen"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56286560000001,
+                    22.114250000000002
+                ]
+            },
+            "properties": {
+                "osm_id": "5444197995",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JC3 竹灣燒烤公園公廁 JC3 Sanitários públicos do Parque de Merendas de Cheoc Van"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5780767,
+                    22.1342487
+                ]
+            },
+            "properties": {
+                "osm_id": "5444197996",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JC4 九澳水庫郊野公園公廁 JC4 Sanitários públicos do Parque Natural da Barragem de Ká H"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5591158,
+                    22.1221509
+                ]
+            },
+            "properties": {
+                "osm_id": "5444197997",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JC5 路環步行徑公廁 JC5 Sanitários públicos do Trilho de Coloane"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.564167,
+                    22.1225536
+                ]
+            },
+            "properties": {
+                "osm_id": "5444197998",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JC6 路環山頂公園公廁 JC6 Sanitários públicos do Parque de Merendas do Alto de Coloane"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5689112,
+                    22.1185159
+                ]
+            },
+            "properties": {
+                "osm_id": "5444197999",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JC8 黑沙公園公廁 JC8 Sanitário Público do Parque de Hac Sá"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5462603,
+                    22.2161724
+                ]
+            },
+            "properties": {
+                "osm_id": "5444198000",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM1 紀念孫中山市政公園公廁 JM1 Sanitário público do Parque Municipal Dr. Sun Yat Sen"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5528773,
+                    22.199490200000003
+                ]
+            },
+            "properties": {
+                "osm_id": "5444198002",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM26 松山自然資訊站公廁 JM26 Sanitário Público do Posto de Informação sobre a Natureza"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54958230000001,
+                    22.196409
+                ]
+            },
+            "properties": {
+                "osm_id": "5444198003",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5468968,
+                    22.1897674
+                ]
+            },
+            "properties": {
+                "osm_id": "5444231665",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM22公廁"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5331054,
+                    22.1849695
+                ]
+            },
+            "properties": {
+                "osm_id": "5444231666",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM23 西望洋花園公廁 JM23 Sanitário público do Jardim da Penha"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5499064,
+                    22.1914608
+                ]
+            },
+            "properties": {
+                "osm_id": "5444231667",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM24 何賢公園公廁 JM24 Sanitário público do Jardim Comendador Ho Yin"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5369998,
+                    22.1866488
+                ]
+            },
+            "properties": {
+                "osm_id": "5444231668",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM25 燒灰爐公園公廁 JM25 Sanitário público do Parque do Chunambeiro"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5453664,
+                    22.216437
+                ]
+            },
+            "properties": {
+                "osm_id": "5444231669",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM3 紀念孫中山市政公園公廁 JM3 Sanitário público do Parque Municipal Dr. Sun Yat Sen"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5541789,
+                    22.210970600000003
+                ]
+            },
+            "properties": {
+                "osm_id": "5444231670",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM5 黑沙環公園公廁 JM5 Sanitário público do Parque Urbano da Areia Preta"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5559278,
+                    22.20952
+                ]
+            },
+            "properties": {
+                "osm_id": "5444231671",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM6 黑沙環公園公廁 JM6 Sanitário público do Parque Urbano da Areia Preta"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5526389,
+                    22.2038591
+                ]
+            },
+            "properties": {
+                "osm_id": "5444231672",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM7 螺絲山公園公廁 JM7 Sanitário público do Jardim Municpal da Mantanha Russa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5527873,
+                    22.204168
+                ]
+            },
+            "properties": {
+                "osm_id": "5444231673",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM8 螺絲山公園公廁 JM8 Sanitário público do Jardim Municpal da Mantanha Russa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5606297,
+                    22.1589149
+                ]
+            },
+            "properties": {
+                "osm_id": "5444231674",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JT2 湖畔大廈平台花園公廁 JT2 Sanitário Público da Plataforma ajardinada do Edif. do Lago"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5612293,
+                    22.1592012
+                ]
+            },
+            "properties": {
+                "osm_id": "5444231675",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JT3 湖畔大廈平台花園公廁 JT3 Sanitário Público da Plataforma ajardinada do Edif. do Lago"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5429072,
+                    22.208506
+                ]
+            },
+            "properties": {
+                "osm_id": "5444231677",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M12 筷子基宏開、宏建休憩區公廁 M12 Sanitário Público da Zona de Lazer contígua ao Ed"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5475388,
+                    22.2077903
+                ]
+            },
+            "properties": {
+                "osm_id": "5444684164",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54473030000001,
+                    22.2040318
+                ]
+            },
+            "properties": {
+                "osm_id": "5444684165",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M14 道咩卑利士街公廁 M14 Sanitário Público da Rua de Tomé Pires"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5423621,
+                    22.1998907
+                ]
+            },
+            "properties": {
+                "osm_id": "5444684166",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M17 涼水街公廁 M17 Sanitário Público da Rua dos Curtidores"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5377074,
+                    22.1990335
+                ]
+            },
+            "properties": {
+                "osm_id": "5444684167",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M18 沙欄仔街公廁 M18 Sanitário Público da Rua do Tarrafeiro"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5566599,
+                    22.2033136
+                ]
+            },
+            "properties": {
+                "osm_id": "5444684168",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M19 瑪莉二世皇后眺望台公廁 M19 Sanitário Público do Miradouro de D. Maria II"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5529799,
+                    22.2137632
+                ]
+            },
+            "properties": {
+                "osm_id": "5444922411",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M2 永寧廣場休憩區公廁 M2 Sanitário Público da Zona de Lazer da Alameda da Tranquilidade"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5412117,
+                    22.1970096
+                ]
+            },
+            "properties": {
+                "osm_id": "5444922412",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M21 大三巴牌坊側公廁 M21 Sanitário Público ao lado das Ruínas de S. Paulo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53948450000001,
+                    22.1965322
+                ]
+            },
+            "properties": {
+                "osm_id": "5444922413",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M22 草堆橫街公廁 M22 Sanitário Público do Beco da Pinga"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5387098,
+                    22.1958392
+                ]
+            },
+            "properties": {
+                "osm_id": "5444922414",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M23 木橋街公廁 M23 Sanitário Público da Rua do Pagode"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5597729,
+                    22.1983307
+                ]
+            },
+            "properties": {
+                "osm_id": "5444922415",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M25 海港前地公廁 M25 Sanitário Público do Largo do Terminal Marítimo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5403354,
+                    22.1930253
+                ]
+            },
+            "properties": {
+                "osm_id": "5444922416",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M28 大堂街(郵政總局側)公廁 M28 Sanitário Público da Rua da Sé (ao lado da Direcção do"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5326179,
+                    22.188828
+                ]
+            },
+            "properties": {
+                "osm_id": "5444922417",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M31 沙井地巷公廁 M31 Sanitário Público da Travessa da Boa Morte"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5346456,
+                    22.1870598
+                ]
+            },
+            "properties": {
+                "osm_id": "5444922418",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M32 主教山眺望台公廁 M32 Sanitário Público do Miradouro da Colina da Penha"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53095710000001,
+                    22.1854671
+                ]
+            },
+            "properties": {
+                "osm_id": "5444922419",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M34 媽閣船塢公廁 M34 Sanitário Público das oficinas navais na Barra"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5507035,
+                    22.188422
+                ]
+            },
+            "properties": {
+                "osm_id": "5444922420",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M36 宋玉生廣場公廁 M36 Sanitário Público da Alameda Dr. Carlos d'Assumpção"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5323912,
+                    22.179575
+                ]
+            },
+            "properties": {
+                "osm_id": "5444925021",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M37 西灣大橋休憩區公廁 M37 Sanitário Público da Zona de Lazer da Ponte de Sai Van"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5411097,
+                    22.2105062
+                ]
+            },
+            "properties": {
+                "osm_id": "5444925022",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M4 筷子基北灣休憩區公廁 M4 Sanitário público da zona de lazer da Bacia Norte do Patane"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5465579,
+                    22.1255024
+                ]
+            },
+            "properties": {
+                "osm_id": "5444925024",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T12 橫琴澳大校區大學南(近河邊)公廁 T12 Zona Sul do campus da Universidade de Macau em"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54867090000002,
+                    22.1640121
+                ]
+            },
+            "properties": {
+                "osm_id": "5444925025",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T15 氹仔小潭山觀景台公廁 T15 Sanitário Público do Miradouro da Colina da Taipa Pequena,"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5411382,
+                    22.1623588
+                ]
+            },
+            "properties": {
+                "osm_id": "5444925026",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T16 氹仔海洋大馬路休憩區公廁 T16 Sanitário Público da Zona de Lazer da Avenida do Ocea"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5575765,
+                    22.1564455
+                ]
+            },
+            "properties": {
+                "osm_id": "7667519386",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T14 氹仔花城公園公廁 T14 Sanitários Públicos do Jardim da Cidade das Flores, Taipa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5448978,
+                    22.2156761
+                ]
+            },
+            "properties": {
+                "osm_id": "9600722219",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5451902,
+                    22.215763
+                ]
+            },
+            "properties": {
+                "osm_id": "9600722220",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5521824,
+                    22.1121578
+                ]
+            },
+            "properties": {
+                "osm_id": "9724684215",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "LC01 路環市政墳場公廁"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5527524,
+                    22.116934
+                ]
+            },
+            "properties": {
+                "osm_id": "9724684216",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JC12 澳門動物標本展示館公廁 JC12 Sanitário Público do Pavilhão de Animais Embalsamados"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5521154,
+                    22.1180283
+                ]
+            },
+            "properties": {
+                "osm_id": "9724704117",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "路環街市/地下公廁"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55666740000001,
+                    22.1154131
+                ]
+            },
+            "properties": {
+                "osm_id": "9724704118",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JC11 金像農場公廁 JC11 Sanitários públicos da Granja Óscar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5698022,
+                    22.1189212
+                ]
+            },
+            "properties": {
+                "osm_id": "9724704119",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C10 路環黑沙海灘公廁 C10 Sanitário Público da Praia de Hác-Sá"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5701007,
+                    22.1203952
+                ]
+            },
+            "properties": {
+                "osm_id": "9724704120",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C9 路環黑沙海灘公園公廁 C9 Sanitário público do Parque da Praia de Hac Sá, Coloane"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5390658,
+                    22.200485
+                ]
+            },
+            "properties": {
+                "osm_id": "9724704122",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM9 白鴿巢公園公廁 JM9 Sanitário público do Jardim de Luís de Camões"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5506552,
+                    22.200562
+                ]
+            },
+            "properties": {
+                "osm_id": "9724704123",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM13 二龍喉公園公廁 JM13 Sanitário Público do Jardim da Flora"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5496378,
+                    22.1958101
+                ]
+            },
+            "properties": {
+                "osm_id": "9724704124",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM19 松山市政公園公廁 JM19 Sanitário Público do Parque Municipal da Colina da Guia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5570342,
+                    22.1274509
+                ]
+            },
+            "properties": {
+                "osm_id": "9726948600",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JC9 棕櫚公園公廁 JC9 Sanitário Público do Parque das Palmeiras"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5567679,
+                    22.125663800000005
+                ]
+            },
+            "properties": {
+                "osm_id": "9726948601",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JC2 石排灣郊野公園公廁 JC2 Sanitários públicos do Parque de Seac Pai Van"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5580406,
+                    22.1255979
+                ]
+            },
+            "properties": {
+                "osm_id": "9726948602",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JC7 澳門大熊貓資訊中心公廁 JC7 Sanitários públicos do Centro de Informação do Panda G"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56197590000001,
+                    22.128395100000002
+                ]
+            },
+            "properties": {
+                "osm_id": "9726948603",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C15 路環石排灣社區綜合大樓公廁 C15 Sanitários públicos do Complexo Comunitário de Se"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5817356,
+                    22.1315034
+                ]
+            },
+            "properties": {
+                "osm_id": "9726948604",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "GC02 公廁"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5521652,
+                    22.1356608
+                ]
+            },
+            "properties": {
+                "osm_id": "9726948605",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T11 橫琴河底行人隧道(氹仔出入口側)公廁 T11 Túnel subaquático para peões do Novo C"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5537162,
+                    22.151504
+                ]
+            },
+            "properties": {
+                "osm_id": "9726948606",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T8 氹仔排角路公廁 T8 Sanitário Público da Rua do Pai Kok,Taipa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5594557,
+                    22.1539266
+                ]
+            },
+            "properties": {
+                "osm_id": "9726948607",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T19 氹仔龍環葡韻公廁 T19 Sanitário Público da Avenida da Praia, Taipa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5618193,
+                    22.155796
+                ]
+            },
+            "properties": {
+                "osm_id": "9726948608",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T9 氹仔大潭山眺望台公廁 T9 Sanitário público do Miradouro da Taipa Grande, Taipa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.57141710000002,
+                    22.159090000000003
+                ]
+            },
+            "properties": {
+                "osm_id": "9726948609",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T4 氹仔大潭山郊野公園公廁 T4 Sanitário Público do Parque da Taipa Grande"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.575792,
+                    22.1637842
+                ]
+            },
+            "properties": {
+                "osm_id": "9726948611",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T18 氹仔客運碼頭公廁 T18 Sanitário público do Terminal Marítimo de Passageiros da Taipa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5616305,
+                    22.1610687
+                ]
+            },
+            "properties": {
+                "osm_id": "9726948612",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "LT01氹仔沙崗市政墳場公廁"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56220380000002,
+                    22.1612878
+                ]
+            },
+            "properties": {
+                "osm_id": "9726948613",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "LT02氹仔沙崗市政墳場公廁"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5612676,
+                    22.1585243
+                ]
+            },
+            "properties": {
+                "osm_id": "9726948614",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55256850000002,
+                    22.1560772
+                ]
+            },
+            "properties": {
+                "osm_id": "9726948615",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T3 氹仔運動場圓形地公廁 T3 Sanitário Público da Rotunda do Estádio, Taipa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5361786,
+                    22.1934549
+                ]
+            },
+            "properties": {
+                "osm_id": "9727325410",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M27 司打口廣場公廁 M27 Sanitário Público da Praça de Ponte e Horta"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5572384,
+                    22.1876559
+                ]
+            },
+            "properties": {
+                "osm_id": "9727325411",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M44 科學館前地廣場公廁(露天停車場入口) M44 Sanitário Público do Largo do Centro de"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5544577,
+                    22.1908355
+                ]
+            },
+            "properties": {
+                "osm_id": "9727325412",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M35 文化中心廣場公廁 M35 Sanitário Público da Praça do Centro Cultural"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5540815,
+                    22.1945895
+                ]
+            },
+            "properties": {
+                "osm_id": "9727325413",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M30 金蓮花廣場公廁 M30 Sanitário Público da Praça do Lótus"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5549555,
+                    22.1984515
+                ]
+            },
+            "properties": {
+                "osm_id": "9727325414",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M24 水塘休憩區公廁 M24 Sanitário Público da Zona de Lazer do Reservatório"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.558538,
+                    22.1988729
+                ]
+            },
+            "properties": {
+                "osm_id": "9727325415",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M26 水塘步行徑公廁 M26 Sanitário Público no Passeio do Reservatório"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54476970000002,
+                    22.1981641
+                ]
+            },
+            "properties": {
+                "osm_id": "9727330021",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "LM01澳門聖味基墳場公廁"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5407011,
+                    22.2050677
+                ]
+            },
+            "properties": {
+                "osm_id": "9727330022",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M39 林茂塘公廁 M39 Sanitário Público da Doca do Lam Mau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5452325,
+                    22.2083044
+                ]
+            },
+            "properties": {
+                "osm_id": "9727330023",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M11 筷子基小販區公廁 M11 Sanitário Público da Zona de Vendilhões de Fai Chi Kei"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5483952,
+                    22.2107338
+                ]
+            },
+            "properties": {
+                "osm_id": "9727330024",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M7 黑沙環三角花園公廁"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5503313,
+                    22.2155364
+                ]
+            },
+            "properties": {
+                "osm_id": "9727330025",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M1 關閘廣場旅遊巴停泊區公廁 M1 Sanitário público da zona de estacionamento de autocarr"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5593418,
+                    22.2120719
+                ]
+            },
+            "properties": {
+                "osm_id": "9727330026",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M9 黑沙環海濱公園公廁 M9 Sanitário público do Parque Marginal da Areia Preta"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5502628,
+                    22.2095203
+                ]
+            },
+            "properties": {
+                "osm_id": "9727330027",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M10 黑沙環第四街休憩區公廁 M10 Sanitário Público da Zona de Lazer da Rua Quatro do Bair"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5508842,
+                    22.1991704
+                ]
+            },
+            "properties": {
+                "osm_id": "10063620866",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M55 松山行人隧道(北廣場)公廁 M55 Sanitário público do túnel pedonal da Colina da Guia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5494786,
+                    22.1913104
+                ]
+            },
+            "properties": {
+                "osm_id": "10067958260",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM24 何賢公園公廁 JM24 Sanitário público do Jardim Comendador Ho Yin"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5550701,
+                    22.125859800000004
+                ]
+            },
+            "properties": {
+                "osm_id": "11245062465",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54211,
+                    22.1971814
+                ]
+            },
+            "properties": {
+                "osm_id": "11368283571",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5726149,
+                    22.1995099
+                ]
+            },
+            "properties": {
+                "osm_id": "12084974984",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M51 港珠澳大橋西區貨倉公廁 M51 Sanitário público do armazém na zona oeste da Ponte Hon"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5566312,
+                    22.1930808
+                ]
+            },
+            "properties": {
+                "osm_id": "12147571417",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53403130000001,
+                    22.1883912
+                ]
+            },
+            "properties": {
+                "osm_id": "12438317601",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5603668,
+                    22.204449900000004
+                ]
+            },
+            "properties": {
+                "osm_id": "12504006331",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M40 水塘步行徑(近白雲花園)公廁 M40 Sanitário Público do Passeio do Reservatório (pert"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5536837,
+                    22.1959616
+                ]
+            },
+            "properties": {
+                "osm_id": "12504006332",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M48 馬六甲街公廁 M48 Sanitário público da Rua de Malaca"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5729035,
+                    22.1985083
+                ]
+            },
+            "properties": {
+                "osm_id": "12504006333",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M52 港珠澳大橋西區貨物檢驗區公廁 M52 Sanitário público da zona para inspecção de m"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5757855,
+                    22.2001642
+                ]
+            },
+            "properties": {
+                "osm_id": "12504006334",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M53 港珠澳大橋西區旅客檢查室公廁 M53 Sanitário público da sala de inspecção de pas"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5536902,
+                    22.1871656
+                ]
+            },
+            "properties": {
+                "osm_id": "12504006335",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M54 觀音像海濱休憩區公廁 M54 Sanitário público da Zona de Lazer da Marginal da Estátua"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5399164,
+                    22.2036697
+                ]
+            },
+            "properties": {
+                "osm_id": "12504006336",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M56 林茂塘臨時休憩區公廁 M56 Sanitário público da Zona de Lazer Temporária da Doca do L"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.57418710000002,
+                    22.1641593
+                ]
+            },
+            "properties": {
+                "osm_id": "12506113114",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T17 氹仔客運碼頭旅遊巴停泊區公廁 T17 Sanitário público da zona de estacionamento de"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5671628,
+                    22.135221
+                ]
+            },
+            "properties": {
+                "osm_id": "12507065266",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C16 路環石排灣市區公園公廁(北) C16 Sanitários públicos do Parque Urbano Seac Pai Van d"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56572160000002,
+                    22.1322478
+                ]
+            },
+            "properties": {
+                "osm_id": "12507065267",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C17 路環石排灣市區公園公廁(南) C17 Sanitários públicos do Parque Urbano Seac Pai Van d"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.570373,
+                    22.1254348
+                ]
+            },
+            "properties": {
+                "osm_id": "12507065268",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JC10 黑沙水庫健康徑公廁 C2 Sanitário Público do Parque de Merendas da Barragem de Hác-S"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5444701,
+                    22.215779000000005
+                ]
+            },
+            "properties": {
+                "osm_id": "12508832803",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM2 紀念孫中山市政公園公廁 JM2 Sanitário público do Parque Municipal Dr. Sun Yat Sen"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.545338,
+                    22.1891958
+                ]
+            },
+            "properties": {
+                "osm_id": "12508832804",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM22 藝園公廁 (暫停開放) JM22 Sanitário Público do Jardim das Artes (Encerramento provisó"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5514326,
+                    22.2074005
+                ]
+            },
+            "properties": {
+                "osm_id": "12508832805",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JM28 望德樓平台花園公廁 JM28 Sanitário Público da Plataforma ajardinada do Edifício Mong"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5623022,
+                    22.1293394
+                ]
+            },
+            "properties": {
+                "osm_id": "12548656727",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5615038,
+                    22.1299086
+                ]
+            },
+            "properties": {
+                "osm_id": "12548693060",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.530128,
+                    22.1832672
+                ]
+            },
+            "properties": {
+                "osm_id": "12664986601",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53950940000001,
+                    22.1933109
+                ]
+            },
+            "properties": {
+                "osm_id": "13478966312",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.57137170000001,
+                    22.1590562,
+                    113.57146170000001,
+                    22.1591229
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.57137170000001,
+                            22.1590598
+                        ],
+                        [
+                            113.5713747,
+                            22.1591229
+                        ],
+                        [
+                            113.57146170000001,
+                            22.1591193
+                        ],
+                        [
+                            113.5714587,
+                            22.1590562
+                        ],
+                        [
+                            113.57137170000001,
+                            22.1590598
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "241741574",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "氹仔大潭山郊野公園公廁"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.55363700000001,
+                    22.1514565,
+                    113.5538025,
+                    22.1515554
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.55363700000001,
+                            22.1515224
+                        ],
+                        [
+                            113.5536541,
+                            22.1515554
+                        ],
+                        [
+                            113.5538025,
+                            22.1514895
+                        ],
+                        [
+                            113.5537854,
+                            22.1514565
+                        ],
+                        [
+                            113.55363700000001,
+                            22.1515224
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "305387811",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "氹仔排角路公廁"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.55431,
+                    22.1907675,
+                    113.5545849,
+                    22.190911100000005
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.55431,
+                            22.1908575
+                        ],
+                        [
+                            113.5545778,
+                            22.190911100000005
+                        ],
+                        [
+                            113.5545849,
+                            22.1908807
+                        ],
+                        [
+                            113.5545489,
+                            22.1908735
+                        ],
+                        [
+                            113.5545639,
+                            22.1908094
+                        ],
+                        [
+                            113.5543547,
+                            22.1907675
+                        ],
+                        [
+                            113.5543398,
+                            22.1908313
+                        ],
+                        [
+                            113.5543171,
+                            22.1908268
+                        ],
+                        [
+                            113.55431,
+                            22.1908575
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "314945804",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "文化中心廣場公廁 Sanitário Público da Praça do Centro Cultural"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5361464,
+                    22.1934078,
+                    113.5362112,
+                    22.1935001
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5361464,
+                            22.1934158
+                        ],
+                        [
+                            113.5361951,
+                            22.1935001
+                        ],
+                        [
+                            113.5362112,
+                            22.1934922
+                        ],
+                        [
+                            113.5361625,
+                            22.1934078
+                        ],
+                        [
+                            113.5361464,
+                            22.1934158
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "315139984",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.537275,
+                    22.2093973,
+                    113.5374628,
+                    22.209498200000002
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.537275,
+                            22.2094518
+                        ],
+                        [
+                            113.5374456,
+                            22.209498200000002
+                        ],
+                        [
+                            113.5374628,
+                            22.2094437
+                        ],
+                        [
+                            113.5372923,
+                            22.2093973
+                        ],
+                        [
+                            113.5372864,
+                            22.2094156
+                        ],
+                        [
+                            113.537275,
+                            22.2094518
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "315139985",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5697651,
+                    22.118888,
+                    113.5698393,
+                    22.1189528
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5697651,
+                            22.1188899
+                        ],
+                        [
+                            113.56976710000002,
+                            22.1189528
+                        ],
+                        [
+                            113.5698393,
+                            22.1189509
+                        ],
+                        [
+                            113.56983740000001,
+                            22.118888
+                        ],
+                        [
+                            113.5697651,
+                            22.1188899
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "322642492",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C10 路環黑沙海灘公廁 C10 Sanitário Público da Praia de Hác-Sá"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5697676,
+                    22.1190004,
+                    113.5698417,
+                    22.1190651
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5697676,
+                            22.1190023
+                        ],
+                        [
+                            113.56976950000002,
+                            22.1190651
+                        ],
+                        [
+                            113.5698417,
+                            22.1190632
+                        ],
+                        [
+                            113.56983980000001,
+                            22.1190004
+                        ],
+                        [
+                            113.5697676,
+                            22.1190023
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "322642493",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "路環黑沙海灘公廁 Sanitário Público da Praia de Hác-Sá"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5444144,
+                    22.2157034,
+                    113.5445277,
+                    22.2158652
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5444144,
+                            22.2158459
+                        ],
+                        [
+                            113.5444725,
+                            22.2158652
+                        ],
+                        [
+                            113.5445277,
+                            22.2157226
+                        ],
+                        [
+                            113.5444696,
+                            22.2157034
+                        ],
+                        [
+                            113.5444144,
+                            22.2158459
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "324146746",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.553628,
+                    22.1959166,
+                    113.553742,
+                    22.1960207
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.553628,
+                            22.1959611
+                        ],
+                        [
+                            113.5536725,
+                            22.1960207
+                        ],
+                        [
+                            113.553742,
+                            22.1959762
+                        ],
+                        [
+                            113.5536975,
+                            22.1959166
+                        ],
+                        [
+                            113.553628,
+                            22.1959611
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "330914494",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "馬六甲街公廁 Sanitário Público da Rua de Malaca"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5617156,
+                    22.1557077,
+                    113.5618977,
+                    22.1558807
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5617156,
+                            22.1557437
+                        ],
+                        [
+                            113.5617448,
+                            22.1558423
+                        ],
+                        [
+                            113.5617562,
+                            22.1558807
+                        ],
+                        [
+                            113.5618977,
+                            22.1558447
+                        ],
+                        [
+                            113.561857,
+                            22.1557077
+                        ],
+                        [
+                            113.5617156,
+                            22.1557437
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "332707342",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "氹仔大潭山環山徑入口(湖畔公園上面)公廁"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.558445,
+                    22.1988032,
+                    113.5585763,
+                    22.1988932
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.558445,
+                            22.1988407
+                        ],
+                        [
+                            113.5584465,
+                            22.1988527
+                        ],
+                        [
+                            113.5584521,
+                            22.1988635
+                        ],
+                        [
+                            113.5584614,
+                            22.198872
+                        ],
+                        [
+                            113.5584794,
+                            22.1988852
+                        ],
+                        [
+                            113.5585082,
+                            22.1988932
+                        ],
+                        [
+                            113.5585381,
+                            22.1988917
+                        ],
+                        [
+                            113.5585502,
+                            22.1988877
+                        ],
+                        [
+                            113.558561,
+                            22.1988824
+                        ],
+                        [
+                            113.5585695,
+                            22.1988743
+                        ],
+                        [
+                            113.5585748,
+                            22.1988641
+                        ],
+                        [
+                            113.5585763,
+                            22.1988528
+                        ],
+                        [
+                            113.558574,
+                            22.1988417
+                        ],
+                        [
+                            113.558568,
+                            22.1988318
+                        ],
+                        [
+                            113.5585506,
+                            22.1988171
+                        ],
+                        [
+                            113.5585256,
+                            22.1988063
+                        ],
+                        [
+                            113.5584983,
+                            22.1988032
+                        ],
+                        [
+                            113.5584777,
+                            22.1988076
+                        ],
+                        [
+                            113.5584654,
+                            22.1988114
+                        ],
+                        [
+                            113.5584551,
+                            22.1988188
+                        ],
+                        [
+                            113.558448,
+                            22.1988289
+                        ],
+                        [
+                            113.558445,
+                            22.1988407
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "383300106",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M26 水塘步行徑公廁 M26 Sanitário Público no Passeio do Reservatório"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5603235,
+                    22.2044007,
+                    113.5604245,
+                    22.2045194
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5603235,
+                            22.204457
+                        ],
+                        [
+                            113.5603328,
+                            22.2044835
+                        ],
+                        [
+                            113.5603511,
+                            22.2045054
+                        ],
+                        [
+                            113.5603615,
+                            22.2045123
+                        ],
+                        [
+                            113.5603724,
+                            22.2045176
+                        ],
+                        [
+                            113.5603844,
+                            22.2045194
+                        ],
+                        [
+                            113.5603965,
+                            22.2045176
+                        ],
+                        [
+                            113.5604074,
+                            22.2045124
+                        ],
+                        [
+                            113.56041590000001,
+                            22.2045043
+                        ],
+                        [
+                            113.5604213,
+                            22.2044941
+                        ],
+                        [
+                            113.5604245,
+                            22.2044725
+                        ],
+                        [
+                            113.5604199,
+                            22.2044473
+                        ],
+                        [
+                            113.560407,
+                            22.2044247
+                        ],
+                        [
+                            113.5603915,
+                            22.2044116
+                        ],
+                        [
+                            113.5603811,
+                            22.2044043
+                        ],
+                        [
+                            113.5603687,
+                            22.2044007
+                        ],
+                        [
+                            113.5603557,
+                            22.2044011
+                        ],
+                        [
+                            113.5603435,
+                            22.2044055
+                        ],
+                        [
+                            113.5603337,
+                            22.2044134
+                        ],
+                        [
+                            113.5603273,
+                            22.2044239
+                        ],
+                        [
+                            113.560325,
+                            22.2044358
+                        ],
+                        [
+                            113.5603235,
+                            22.204457
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "383300108",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M40 水塘步行徑(近白雲花園)公廁 M40 Sanitário Público do Passeio do Reservatório (pert"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5483569,
+                    22.2106769,
+                    113.5484502,
+                    22.2108341
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5483569,
+                            22.2106769
+                        ],
+                        [
+                            113.5483787,
+                            22.2108341
+                        ],
+                        [
+                            113.5484502,
+                            22.2107009
+                        ],
+                        [
+                            113.5483569,
+                            22.2106769
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "402296686",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5571584,
+                    22.1875969,
+                    113.5572795,
+                    22.187687
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5571584,
+                            22.18765
+                        ],
+                        [
+                            113.5572559,
+                            22.187687
+                        ],
+                        [
+                            113.5572795,
+                            22.1876339
+                        ],
+                        [
+                            113.5571819,
+                            22.1875969
+                        ],
+                        [
+                            113.5571584,
+                            22.18765
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "404194489",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "科學館前地廣場公廁 Sanitário Público do Largo do Centro de Ciências de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5452579,
+                    22.1891483,
+                    113.5454497,
+                    22.1892625
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5452579,
+                            22.1891818
+                        ],
+                        [
+                            113.5452606,
+                            22.1891979
+                        ],
+                        [
+                            113.5452687,
+                            22.1892116
+                        ],
+                        [
+                            113.5452807,
+                            22.189222200000003
+                        ],
+                        [
+                            113.5453029,
+                            22.1892364
+                        ],
+                        [
+                            113.545331,
+                            22.1892482
+                        ],
+                        [
+                            113.5453491,
+                            22.1892551
+                        ],
+                        [
+                            113.5453746,
+                            22.18926
+                        ],
+                        [
+                            113.5454055,
+                            22.1892625
+                        ],
+                        [
+                            113.5454263,
+                            22.1892569
+                        ],
+                        [
+                            113.5454457,
+                            22.189243300000005
+                        ],
+                        [
+                            113.5454497,
+                            22.1892327
+                        ],
+                        [
+                            113.545447,
+                            22.1892203
+                        ],
+                        [
+                            113.545441,
+                            22.1892073
+                        ],
+                        [
+                            113.5454296,
+                            22.1891924
+                        ],
+                        [
+                            113.5454149,
+                            22.1891774
+                        ],
+                        [
+                            113.5453927,
+                            22.1891669
+                        ],
+                        [
+                            113.5453693,
+                            22.189157
+                        ],
+                        [
+                            113.5453364,
+                            22.1891501
+                        ],
+                        [
+                            113.5453149,
+                            22.1891483
+                        ],
+                        [
+                            113.5452948,
+                            22.1891483
+                        ],
+                        [
+                            113.5452781,
+                            22.1891526
+                        ],
+                        [
+                            113.545264,
+                            22.1891644
+                        ],
+                        [
+                            113.5452579,
+                            22.1891818
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "405596040",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5394493,
+                    22.2002831,
+                    113.5395182,
+                    22.2003882
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5394493,
+                            22.2003795
+                        ],
+                        [
+                            113.5394947,
+                            22.2003882
+                        ],
+                        [
+                            113.5395182,
+                            22.200288
+                        ],
+                        [
+                            113.5394964,
+                            22.2002861
+                        ],
+                        [
+                            113.5394701,
+                            22.2002831
+                        ],
+                        [
+                            113.5394493,
+                            22.2003795
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "406123261",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.53905170000002,
+                    22.2004698,
+                    113.5390813,
+                    22.2004995
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.53905170000002,
+                            22.2004948
+                        ],
+                        [
+                            113.5390757,
+                            22.2004995
+                        ],
+                        [
+                            113.5390813,
+                            22.2004745
+                        ],
+                        [
+                            113.5390574,
+                            22.2004698
+                        ],
+                        [
+                            113.53905170000002,
+                            22.2004948
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "406123264",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5525189,
+                    22.1560086,
+                    113.5526128,
+                    22.1561117
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5525189,
+                            22.1560186
+                        ],
+                        [
+                            113.5525364,
+                            22.1560676
+                        ],
+                        [
+                            113.5525813,
+                            22.1561117
+                        ],
+                        [
+                            113.5526128,
+                            22.1560844
+                        ],
+                        [
+                            113.5525344,
+                            22.1560086
+                        ],
+                        [
+                            113.5525189,
+                            22.1560186
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "408892469",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5575569,
+                    22.1564353,
+                    113.557617,
+                    22.1564814
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5575569,
+                            22.1564601
+                        ],
+                        [
+                            113.5576039,
+                            22.1564814
+                        ],
+                        [
+                            113.557617,
+                            22.1564565
+                        ],
+                        [
+                            113.55757,
+                            22.1564353
+                        ],
+                        [
+                            113.5575569,
+                            22.1564601
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "411209670",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5502105,
+                    22.2094587,
+                    113.5503282,
+                    22.2095757
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5502105,
+                            22.2094868
+                        ],
+                        [
+                            113.550246,
+                            22.2095757
+                        ],
+                        [
+                            113.5503282,
+                            22.2095477
+                        ],
+                        [
+                            113.5502927,
+                            22.2094587
+                        ],
+                        [
+                            113.5502105,
+                            22.2094868
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "429365334",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "黑沙環第四街休憩區公廁 Sanitário Público da Zona de Lazer da Rua Quatro do Bairro da Ar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5451752,
+                    22.2082089,
+                    113.5452834,
+                    22.2083952
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5451752,
+                            22.2083807
+                        ],
+                        [
+                            113.5452341,
+                            22.2083952
+                        ],
+                        [
+                            113.5452834,
+                            22.2082234
+                        ],
+                        [
+                            113.5452245,
+                            22.2082089
+                        ],
+                        [
+                            113.5451752,
+                            22.2083807
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "460960173",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "筷子基小販區公廁 (M11) Sanitário Público da Zona de Vendilhões de Fai Chi Kei (M11)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5700376,
+                    22.120336,
+                    113.5701621,
+                    22.1204527
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5700376,
+                            22.120359200000003
+                        ],
+                        [
+                            113.5700632,
+                            22.1204527
+                        ],
+                        [
+                            113.5701621,
+                            22.1204295
+                        ],
+                        [
+                            113.5701366,
+                            22.120336
+                        ],
+                        [
+                            113.5700376,
+                            22.120359200000003
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "471810111",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C9 路環黑沙海灘公園公廁 C9 Sanitário público do Parque da Praia de Hac Sá, Coloane"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5475132,
+                    22.1998664,
+                    113.5476997,
+                    22.1999831
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5475132,
+                            22.1999483
+                        ],
+                        [
+                            113.5475535,
+                            22.1999831
+                        ],
+                        [
+                            113.5476997,
+                            22.1999285
+                        ],
+                        [
+                            113.5476822,
+                            22.1998875
+                        ],
+                        [
+                            113.547595,
+                            22.1998664
+                        ],
+                        [
+                            113.5475132,
+                            22.1999483
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "541359490",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5592627,
+                    22.212012,
+                    113.5594246,
+                    22.2121582
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5592627,
+                            22.2121066
+                        ],
+                        [
+                            113.5592886,
+                            22.2121582
+                        ],
+                        [
+                            113.5594246,
+                            22.2120444
+                        ],
+                        [
+                            113.5593732,
+                            22.212012
+                        ],
+                        [
+                            113.5592627,
+                            22.2121066
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "562505175",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.55392960000002,
+                    22.194505500000005,
+                    113.5541419,
+                    22.1946717
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.55392960000002,
+                            22.1946108
+                        ],
+                        [
+                            113.5539742,
+                            22.1946717
+                        ],
+                        [
+                            113.5541419,
+                            22.1945664
+                        ],
+                        [
+                            113.5540973,
+                            22.194505500000005
+                        ],
+                        [
+                            113.55392960000002,
+                            22.1946108
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "563530300",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5502649,
+                    22.2155038,
+                    113.5503869,
+                    22.2155707
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5502649,
+                            22.215547
+                        ],
+                        [
+                            113.5502772,
+                            22.2155707
+                        ],
+                        [
+                            113.5503869,
+                            22.2155275
+                        ],
+                        [
+                            113.550377,
+                            22.2155038
+                        ],
+                        [
+                            113.5502649,
+                            22.215547
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "655135295",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M1 關閘廣場旅遊巴停泊區公廁 M1 Sanitário público da zona de estacionamento de autocarr"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5521186,
+                    22.135630300000003,
+                    113.5522116,
+                    22.135758200000005
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5521186,
+                            22.1356328
+                        ],
+                        [
+                            113.5521226,
+                            22.135758200000005
+                        ],
+                        [
+                            113.55216180000001,
+                            22.1357571
+                        ],
+                        [
+                            113.5521594,
+                            22.135682
+                        ],
+                        [
+                            113.5522116,
+                            22.1356806
+                        ],
+                        [
+                            113.55221,
+                            22.135630300000003
+                        ],
+                        [
+                            113.5521186,
+                            22.1356328
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "666225602",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5406335,
+                    22.2050201,
+                    113.5407546,
+                    22.2051053
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5406335,
+                            22.2050774
+                        ],
+                        [
+                            113.5407364,
+                            22.2051053
+                        ],
+                        [
+                            113.5407546,
+                            22.205048
+                        ],
+                        [
+                            113.5406516,
+                            22.2050201
+                        ],
+                        [
+                            113.5406335,
+                            22.2050774
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "679967549",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "林茂塘公廁 Sanitário Público da Doca do Lam Mau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5549026,
+                    22.1983951,
+                    113.5549991,
+                    22.1984861
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5549026,
+                            22.1984225
+                        ],
+                        [
+                            113.5549336,
+                            22.1984861
+                        ],
+                        [
+                            113.5549991,
+                            22.1984587
+                        ],
+                        [
+                            113.5549822,
+                            22.198424
+                        ],
+                        [
+                            113.5549681,
+                            22.1983951
+                        ],
+                        [
+                            113.5549026,
+                            22.1984225
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "696302673",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5734044,
+                    22.1157582,
+                    113.5734997,
+                    22.1158068
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5734044,
+                            22.1158004
+                        ],
+                        [
+                            113.5734962,
+                            22.1158068
+                        ],
+                        [
+                            113.5734997,
+                            22.1157647
+                        ],
+                        [
+                            113.57340790000002,
+                            22.1157582
+                        ],
+                        [
+                            113.5734044,
+                            22.1158004
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "734881375",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C11 路環黑沙龍爪角公廁 C11 Sanitário público da Rua de Hac Sá Long Chao Kok"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5704919,
+                    22.1227808,
+                    113.57073150000001,
+                    22.1229295
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5704919,
+                            22.1228574
+                        ],
+                        [
+                            113.5705245,
+                            22.1229295
+                        ],
+                        [
+                            113.57061460000001,
+                            22.1228944
+                        ],
+                        [
+                            113.5706008,
+                            22.122864
+                        ],
+                        [
+                            113.5706862,
+                            22.1228309
+                        ],
+                        [
+                            113.57069420000002,
+                            22.122848600000005
+                        ],
+                        [
+                            113.57073150000001,
+                            22.1228341
+                        ],
+                        [
+                            113.5707219,
+                            22.1228129
+                        ],
+                        [
+                            113.5707064,
+                            22.1228189
+                        ],
+                        [
+                            113.5706892,
+                            22.1227808
+                        ],
+                        [
+                            113.5704919,
+                            22.1228574
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "777711501",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5581118,
+                    22.1267201,
+                    113.558332,
+                    22.1269769
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5581118,
+                            22.1267701
+                        ],
+                        [
+                            113.5582301,
+                            22.1269769
+                        ],
+                        [
+                            113.558332,
+                            22.1269268
+                        ],
+                        [
+                            113.5582138,
+                            22.1267201
+                        ],
+                        [
+                            113.5581948,
+                            22.1267294
+                        ],
+                        [
+                            113.5581118,
+                            22.1267701
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "781561214",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JC1 石排灣郊野公園公廁 JC1 Sanitários públicos do Parque de Seac Pai Van"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5386463,
+                    22.1957924,
+                    113.5387553,
+                    22.195892
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5386463,
+                            22.1958359
+                        ],
+                        [
+                            113.5386675,
+                            22.1958662
+                        ],
+                        [
+                            113.53868520000002,
+                            22.195892
+                        ],
+                        [
+                            113.5387186,
+                            22.195874
+                        ],
+                        [
+                            113.5387553,
+                            22.1958528
+                        ],
+                        [
+                            113.5387279,
+                            22.195808800000002
+                        ],
+                        [
+                            113.5387176,
+                            22.1957924
+                        ],
+                        [
+                            113.5386568,
+                            22.1958286
+                        ],
+                        [
+                            113.5386463,
+                            22.1958359
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "789358364",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "公廁"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5567122,
+                    22.1256097,
+                    113.5568152,
+                    22.1257101
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5567122,
+                            22.1256761
+                        ],
+                        [
+                            113.55676830000002,
+                            22.1257101
+                        ],
+                        [
+                            113.5568152,
+                            22.1256437
+                        ],
+                        [
+                            113.5567591,
+                            22.1256097
+                        ],
+                        [
+                            113.5567122,
+                            22.1256761
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "799382590",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JC2 石排灣郊野公園公廁 JC2 Sanitários públicos do Parque de Seac Pai Van"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5506114,
+                    22.2005211,
+                    113.5506988,
+                    22.2006036
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5506114,
+                            22.2005787
+                        ],
+                        [
+                            113.5506397,
+                            22.2006036
+                        ],
+                        [
+                            113.5506988,
+                            22.200546
+                        ],
+                        [
+                            113.5506706,
+                            22.2005211
+                        ],
+                        [
+                            113.5506114,
+                            22.2005787
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "836460465",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.56710200000002,
+                    22.1351631,
+                    113.567234,
+                    22.135288
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.56710200000002,
+                            22.1352559
+                        ],
+                        [
+                            113.5671976,
+                            22.135288
+                        ],
+                        [
+                            113.567234,
+                            22.1351953
+                        ],
+                        [
+                            113.5671384,
+                            22.1351631
+                        ],
+                        [
+                            113.56710200000002,
+                            22.1352559
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "945543067",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C16 路環石排灣市區公園公廁(北) C16 Sanitários públicos do Parque Urbano Seac Pai Van d"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5656558,
+                    22.1322053,
+                    113.5657911,
+                    22.1323073
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5656558,
+                            22.1322208
+                        ],
+                        [
+                            113.5656686,
+                            22.1323073
+                        ],
+                        [
+                            113.5657911,
+                            22.1322918
+                        ],
+                        [
+                            113.56577830000002,
+                            22.1322053
+                        ],
+                        [
+                            113.5656558,
+                            22.1322208
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "945543068",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C17 路環石排灣市區公園公廁(南) C17 Sanitários públicos do Parque Urbano Seac Pai Van d"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5536191,
+                    22.1871288,
+                    113.5537615,
+                    22.1872153
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5536191,
+                            22.1871686
+                        ],
+                        [
+                            113.5537442,
+                            22.1872153
+                        ],
+                        [
+                            113.5537615,
+                            22.1871756
+                        ],
+                        [
+                            113.5536365,
+                            22.1871288
+                        ],
+                        [
+                            113.5536191,
+                            22.1871686
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1024726900",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5496069,
+                    22.195786,
+                    113.5496732,
+                    22.1958362
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5496069,
+                            22.195828
+                        ],
+                        [
+                            113.5496665,
+                            22.1958362
+                        ],
+                        [
+                            113.5496732,
+                            22.1957941
+                        ],
+                        [
+                            113.5496136,
+                            22.195786
+                        ],
+                        [
+                            113.5496069,
+                            22.195828
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1046208154",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5756553,
+                    22.1290622,
+                    113.57576,
+                    22.1291488
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5756553,
+                            22.1291008
+                        ],
+                        [
+                            113.5756828,
+                            22.1291488
+                        ],
+                        [
+                            113.57576,
+                            22.129114
+                        ],
+                        [
+                            113.5757366,
+                            22.1290622
+                        ],
+                        [
+                            113.5756553,
+                            22.1291008
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1058309322",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "C1 路環九澳高頂燒烤公園公廁 C1 Sanitário Público do Parque de Merendas do Altinho de K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5447195,
+                    22.1981155,
+                    113.5448164,
+                    22.1982117
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5447195,
+                            22.198122
+                        ],
+                        [
+                            113.5447301,
+                            22.1982117
+                        ],
+                        [
+                            113.5448164,
+                            22.1982052
+                        ],
+                        [
+                            113.5448106,
+                            22.1981155
+                        ],
+                        [
+                            113.5447195,
+                            22.198122
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1058612709",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5369818,
+                    22.1866156,
+                    113.537022,
+                    22.1866973
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5369818,
+                            22.1866265
+                        ],
+                        [
+                            113.5369876,
+                            22.1866351
+                        ],
+                        [
+                            113.5369899,
+                            22.1866605
+                        ],
+                        [
+                            113.5369841,
+                            22.1866686
+                        ],
+                        [
+                            113.5370092,
+                            22.1866973
+                        ],
+                        [
+                            113.537022,
+                            22.1866875
+                        ],
+                        [
+                            113.5370074,
+                            22.1866675
+                        ],
+                        [
+                            113.53701910000001,
+                            22.1866497
+                        ],
+                        [
+                            113.5370063,
+                            22.1866475
+                        ],
+                        [
+                            113.5370121,
+                            22.1866329
+                        ],
+                        [
+                            113.5370039,
+                            22.1866156
+                        ],
+                        [
+                            113.5369818,
+                            22.1866265
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1062389268",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5469969,
+                    22.1359636,
+                    113.5471206,
+                    22.1360495
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5469969,
+                            22.1360488
+                        ],
+                        [
+                            113.54709000000001,
+                            22.1360495
+                        ],
+                        [
+                            113.5470903,
+                            22.1360126
+                        ],
+                        [
+                            113.5471202,
+                            22.1360128
+                        ],
+                        [
+                            113.5471206,
+                            22.1359641
+                        ],
+                        [
+                            113.547067,
+                            22.1359638
+                        ],
+                        [
+                            113.5470403,
+                            22.1359636
+                        ],
+                        [
+                            113.54704,
+                            22.1360056
+                        ],
+                        [
+                            113.5470188,
+                            22.1360055
+                        ],
+                        [
+                            113.54699720000002,
+                            22.1360053
+                        ],
+                        [
+                            113.5469969,
+                            22.1360488
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1213759110",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T13 橫琴澳大校區大學北(近旅遊巴站)公廁"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5587838,
+                    22.1502072,
+                    113.5588434,
+                    22.1503473
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5587838,
+                            22.150207900000005
+                        ],
+                        [
+                            113.558787,
+                            22.1503227
+                        ],
+                        [
+                            113.55878760000002,
+                            22.1503473
+                        ],
+                        [
+                            113.5588434,
+                            22.1503455
+                        ],
+                        [
+                            113.5588407,
+                            22.1502072
+                        ],
+                        [
+                            113.5587838,
+                            22.150207900000005
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1232812573",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T20 氹仔望德聖母灣大馬路公廁 T20 Sanitário público da Estrada da Baía de Nossa Senhor"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.56214590000002,
+                    22.138433,
+                    113.5622426,
+                    22.1385701
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.56214590000002,
+                            22.1384397
+                        ],
+                        [
+                            113.5621568,
+                            22.1385592
+                        ],
+                        [
+                            113.5621578,
+                            22.1385701
+                        ],
+                        [
+                            113.5622073,
+                            22.1385662
+                        ],
+                        [
+                            113.5622426,
+                            22.1385635
+                        ],
+                        [
+                            113.5622306,
+                            22.138433
+                        ],
+                        [
+                            113.56214590000002,
+                            22.1384397
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1240028249",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5551736,
+                    22.1335362,
+                    113.5553021,
+                    22.1336542
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5551736,
+                            22.1335801
+                        ],
+                        [
+                            113.5552196,
+                            22.1336542
+                        ],
+                        [
+                            113.5553021,
+                            22.1336103
+                        ],
+                        [
+                            113.5552561,
+                            22.1335362
+                        ],
+                        [
+                            113.5551736,
+                            22.1335801
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1242682565",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5323506,
+                    22.1795413,
+                    113.53245000000001,
+                    22.179625500000004
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5323506,
+                            22.1795873
+                        ],
+                        [
+                            113.5323947,
+                            22.179625500000004
+                        ],
+                        [
+                            113.53245000000001,
+                            22.179581200000005
+                        ],
+                        [
+                            113.5324097,
+                            22.1795413
+                        ],
+                        [
+                            113.5323506,
+                            22.1795873
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1291979895",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "M37 西灣大橋休憩區公廁"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5399333,
+                    22.1617782,
+                    113.5400012,
+                    22.1619221
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5399333,
+                            22.1619161
+                        ],
+                        [
+                            113.5399811,
+                            22.1619221
+                        ],
+                        [
+                            113.5400012,
+                            22.1617842
+                        ],
+                        [
+                            113.5399535,
+                            22.1617782
+                        ],
+                        [
+                            113.5399333,
+                            22.1619161
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1291979896",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T10 氹仔海濱休憩區(近東亞運圓形地)公廁"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5641317,
+                    22.1225299,
+                    113.5642036,
+                    22.1225725
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5641317,
+                            22.1225716
+                        ],
+                        [
+                            113.56420300000002,
+                            22.1225725
+                        ],
+                        [
+                            113.5642036,
+                            22.1225304
+                        ],
+                        [
+                            113.5641673,
+                            22.1225299
+                        ],
+                        [
+                            113.5641671,
+                            22.1225397
+                        ],
+                        [
+                            113.5641322,
+                            22.1225392
+                        ],
+                        [
+                            113.5641317,
+                            22.1225716
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1306069402",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JC6 路環山頂公園公廁 JC6 Sanitários públicos do Parque de Merendas do Alto de Coloane"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5740768,
+                    22.1641061,
+                    113.5743075,
+                    22.1642192
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5740768,
+                            22.1641918
+                        ],
+                        [
+                            113.5740795,
+                            22.1642192
+                        ],
+                        [
+                            113.5743075,
+                            22.164167
+                        ],
+                        [
+                            113.5742874,
+                            22.1641061
+                        ],
+                        [
+                            113.5740942,
+                            22.1641484
+                        ],
+                        [
+                            113.5740768,
+                            22.1641918
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1319772839",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "T17 氹仔客運碼頭旅遊巴停泊區公廁 T17 Sanitário público da zona de estacionamento de"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5395247,
+                    22.191106000000005,
+                    113.5395746,
+                    22.1911526
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5395247,
+                            22.1911227
+                        ],
+                        [
+                            113.5395561,
+                            22.1911526
+                        ],
+                        [
+                            113.5395746,
+                            22.1911359
+                        ],
+                        [
+                            113.5395432,
+                            22.191106000000005
+                        ],
+                        [
+                            113.5395247,
+                            22.1911227
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1328732256",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5562332,
+                    22.1191238,
+                    113.5563422,
+                    22.1192199
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5562332,
+                            22.1191721
+                        ],
+                        [
+                            113.5562724,
+                            22.1192199
+                        ],
+                        [
+                            113.5563422,
+                            22.1191642
+                        ],
+                        [
+                            113.5563035,
+                            22.1191238
+                        ],
+                        [
+                            113.5562332,
+                            22.1191721
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1363006927",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5497192,
+                    22.1142122,
+                    113.5497954,
+                    22.1142883
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5497192,
+                            22.1142792
+                        ],
+                        [
+                            113.5497479,
+                            22.1142883
+                        ],
+                        [
+                            113.5497629,
+                            22.1142478
+                        ],
+                        [
+                            113.5497848,
+                            22.1142548
+                        ],
+                        [
+                            113.5497954,
+                            22.1142262
+                        ],
+                        [
+                            113.5497517,
+                            22.1142122
+                        ],
+                        [
+                            113.5497417,
+                            22.1142388
+                        ],
+                        [
+                            113.5497348,
+                            22.1142371
+                        ],
+                        [
+                            113.5497192,
+                            22.1142792
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1371604846",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5565881,
+                    22.1153683,
+                    113.55674260000002,
+                    22.1154658
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5565881,
+                            22.1154038
+                        ],
+                        [
+                            113.55672370000002,
+                            22.1154658
+                        ],
+                        [
+                            113.55674260000002,
+                            22.1154303
+                        ],
+                        [
+                            113.556607,
+                            22.1153683
+                        ],
+                        [
+                            113.5565881,
+                            22.1154038
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1382938828",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": "JC11 金像農場公廁 JC11 Sanitários públicos da Granja Óscar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5428792,
+                    22.2084622,
+                    113.5429358,
+                    22.2085593
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5428792,
+                            22.2085517
+                        ],
+                        [
+                            113.542908,
+                            22.2085593
+                        ],
+                        [
+                            113.5429358,
+                            22.2084698
+                        ],
+                        [
+                            113.5429069,
+                            22.2084622
+                        ],
+                        [
+                            113.5428792,
+                            22.2085517
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1388196784",
+                "code": 2901,
+                "fclass": "toilet",
+                "name": ""
+            }
+        }
+    ]
+}

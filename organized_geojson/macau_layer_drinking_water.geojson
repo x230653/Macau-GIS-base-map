@@ -1,0 +1,485 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5454186,
+                    22.1283748
+                ]
+            },
+            "properties": {
+                "osm_id": "2931448402",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.57399340000002,
+                    22.1572337
+                ]
+            },
+            "properties": {
+                "osm_id": "2992378851",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.574952,
+                    22.1584175
+                ]
+            },
+            "properties": {
+                "osm_id": "2992379018",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5582584,
+                    22.126771100000003
+                ]
+            },
+            "properties": {
+                "osm_id": "6468791485",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.542124,
+                    22.1971863
+                ]
+            },
+            "properties": {
+                "osm_id": "11368292870",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5408935,
+                    22.1631374
+                ]
+            },
+            "properties": {
+                "osm_id": "11700019997",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5521187,
+                    22.1353464
+                ]
+            },
+            "properties": {
+                "osm_id": "11700019998",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5568016,
+                    22.1256903
+                ]
+            },
+            "properties": {
+                "osm_id": "11700019999",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5616855,
+                    22.1553072
+                ]
+            },
+            "properties": {
+                "osm_id": "11700020000",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5713943,
+                    22.1586644
+                ]
+            },
+            "properties": {
+                "osm_id": "11700020001",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5628679,
+                    22.1143048
+                ]
+            },
+            "properties": {
+                "osm_id": "11700020002",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5713177,
+                    22.1240114
+                ]
+            },
+            "properties": {
+                "osm_id": "11700020003",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53244200000002,
+                    22.1795947
+                ]
+            },
+            "properties": {
+                "osm_id": "11977464630",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5399178,
+                    22.1622604
+                ]
+            },
+            "properties": {
+                "osm_id": "11977464635",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5691928,
+                    22.1184475
+                ]
+            },
+            "properties": {
+                "osm_id": "11977464636",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56706460000001,
+                    22.1351142
+                ]
+            },
+            "properties": {
+                "osm_id": "12056455934",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.565711,
+                    22.1321703
+                ]
+            },
+            "properties": {
+                "osm_id": "12056455935",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.575623,
+                    22.129087500000004
+                ]
+            },
+            "properties": {
+                "osm_id": "12073280268",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5371188,
+                    22.186817800000004
+                ]
+            },
+            "properties": {
+                "osm_id": "12084974975",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5480265,
+                    22.2073132
+                ]
+            },
+            "properties": {
+                "osm_id": "12084974976",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5358638,
+                    22.1873286
+                ]
+            },
+            "properties": {
+                "osm_id": "12084974977",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55313590000002,
+                    22.1975942
+                ]
+            },
+            "properties": {
+                "osm_id": "12084974979",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5525856,
+                    22.1993496
+                ]
+            },
+            "properties": {
+                "osm_id": "12084974980",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53665140000001,
+                    22.1809893
+                ]
+            },
+            "properties": {
+                "osm_id": "12084974981",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5509712,
+                    22.1883612
+                ]
+            },
+            "properties": {
+                "osm_id": "12084974982",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.556784,
+                    22.2033652
+                ]
+            },
+            "properties": {
+                "osm_id": "12084974983",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5550791,
+                    22.1988236
+                ]
+            },
+            "properties": {
+                "osm_id": "12528894253",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5616923,
+                    22.1285282
+                ]
+            },
+            "properties": {
+                "osm_id": "12546248131",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5572237,
+                    22.1151643
+                ]
+            },
+            "properties": {
+                "osm_id": "12803764415",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5706972,
+                    22.1222302
+                ]
+            },
+            "properties": {
+                "osm_id": "13100051622",
+                "code": 2903,
+                "fclass": "drinking_water",
+                "name": ""
+            }
+        }
+    ]
+}

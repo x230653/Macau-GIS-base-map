@@ -1,0 +1,37 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.554998,
+                    22.1584889
+                ]
+            },
+            "properties": {
+                "osm_id": "5553658869",
+                "code": 2590,
+                "fclass": "vending_machine",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5542336,
+                    22.1597557
+                ]
+            },
+            "properties": {
+                "osm_id": "5553658870",
+                "code": 2590,
+                "fclass": "vending_machine",
+                "name": ""
+            }
+        }
+    ]
+}

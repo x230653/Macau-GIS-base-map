@@ -1,0 +1,855 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54427180000002,
+                    22.1242756
+                ]
+            },
+            "properties": {
+                "osm_id": "2931447451",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "東望洋餅店 Padaria da Guia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5501685,
+                    22.211664400000004
+                ]
+            },
+            "properties": {
+                "osm_id": "4217578415",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "聖安娜餅屋 Saint Honore Cake Shop"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5374481,
+                    22.190822
+                ]
+            },
+            "properties": {
+                "osm_id": "4235272098",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "占西餅店"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55133320000002,
+                    22.1182036
+                ]
+            },
+            "properties": {
+                "osm_id": "4284350689",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "安德魯餅店 Padaria de Lord Stow"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5406874,
+                    22.1998475
+                ]
+            },
+            "properties": {
+                "osm_id": "4421853995",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "Padaria IES"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5406049,
+                    22.1968498
+                ]
+            },
+            "properties": {
+                "osm_id": "4426408089",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5405773,
+                    22.1968142
+                ]
+            },
+            "properties": {
+                "osm_id": "4449998591",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "大利來豬扒包"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5406878,
+                    22.1964911
+                ]
+            },
+            "properties": {
+                "osm_id": "4641864489",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5554824,
+                    22.1532143
+                ]
+            },
+            "properties": {
+                "osm_id": "4733650021",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "新好利美食餅店 (豬扒包)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5400568,
+                    22.1955379
+                ]
+            },
+            "properties": {
+                "osm_id": "4734380821",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "明記碟仔糕"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.542155,
+                    22.1942142
+                ]
+            },
+            "properties": {
+                "osm_id": "4734380921",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "香蕉糕，雞蛋仔"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54512090000001,
+                    22.200428
+                ]
+            },
+            "properties": {
+                "osm_id": "4816701724",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "三本家作"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5430195,
+                    22.2014405
+                ]
+            },
+            "properties": {
+                "osm_id": "4820741996",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5510243,
+                    22.2011121
+                ]
+            },
+            "properties": {
+                "osm_id": "4829676785",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "Maxim's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5499959,
+                    22.1893013
+                ]
+            },
+            "properties": {
+                "osm_id": "4831638597",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "Padaria da Guia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5377825,
+                    22.1951096
+                ]
+            },
+            "properties": {
+                "osm_id": "5034972021",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "不是葡撻"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54829920000002,
+                    22.2031395
+                ]
+            },
+            "properties": {
+                "osm_id": "5532446863",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "Ēlysée"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.557116,
+                    22.1534557
+                ]
+            },
+            "properties": {
+                "osm_id": "5606474821",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "Lord Stow’s Bakery"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5426892,
+                    22.1920304
+                ]
+            },
+            "properties": {
+                "osm_id": "5804248957",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "Élysée Bakery"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5477312,
+                    22.2035438
+                ]
+            },
+            "properties": {
+                "osm_id": "6379420284",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "Happiness"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5383889,
+                    22.1941981
+                ]
+            },
+            "properties": {
+                "osm_id": "6964145185",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "The Factory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5342596,
+                    22.1903731
+                ]
+            },
+            "properties": {
+                "osm_id": "6965320685",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.547579,
+                    22.202249
+                ]
+            },
+            "properties": {
+                "osm_id": "8794947343",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "馬里奧餅店 Padaria New Mario"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.547634,
+                    22.202217900000004
+                ]
+            },
+            "properties": {
+                "osm_id": "8794947344",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "聖安娜餅屋 Saint Honore Cake Shop"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5542253,
+                    22.2088811
+                ]
+            },
+            "properties": {
+                "osm_id": "8795014598",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "東望洋餅店 Padaria da Guia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.555183,
+                    22.2078026
+                ]
+            },
+            "properties": {
+                "osm_id": "8795014599",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "聖安娜餅屋 Saint Honore Cake Shop"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55380420000002,
+                    22.2089009
+                ]
+            },
+            "properties": {
+                "osm_id": "8795014600",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "Cafe Free 自由咖啡"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.557106,
+                    22.2097204
+                ]
+            },
+            "properties": {
+                "osm_id": "8795014601",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "聖安娜餅屋 Saint Honore Cake Shop"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5590129,
+                    22.1288452
+                ]
+            },
+            "properties": {
+                "osm_id": "11081191548",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "Trigo D'ouro"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5370256,
+                    22.1937627
+                ]
+            },
+            "properties": {
+                "osm_id": "11129526002",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "最香餅家"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5508441,
+                    22.2083712
+                ]
+            },
+            "properties": {
+                "osm_id": "11617832174",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "聖安娜餅屋 Saint Honore Cake Shop"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5448062,
+                    22.2047058
+                ]
+            },
+            "properties": {
+                "osm_id": "11641368245",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "聖安娜餅屋 Saint Honore Cake Shop"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5344717,
+                    22.1911125
+                ]
+            },
+            "properties": {
+                "osm_id": "11644419399",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "聖安娜餅屋 Saint Honore Cake Shop"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5350446,
+                    22.1904098
+                ]
+            },
+            "properties": {
+                "osm_id": "11821964050",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "馬里奧餅店 Padaria New Mário"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5408068,
+                    22.1963608
+                ]
+            },
+            "properties": {
+                "osm_id": "12595064201",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "Koi Kei Bakery"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54166820000002,
+                    22.2063907
+                ]
+            },
+            "properties": {
+                "osm_id": "13167367890",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "馬里奧"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5660273,
+                    22.145962600000004
+                ]
+            },
+            "properties": {
+                "osm_id": "13482113222",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "安德魯餅店及咖啡店 倫敦人店"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5503957,
+                    22.2118103
+                ]
+            },
+            "properties": {
+                "osm_id": "13564439649",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "馬里奧餅店 Padaria New Mario"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5506916,
+                    22.2117669
+                ]
+            },
+            "properties": {
+                "osm_id": "13564439650",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "美心餅店 Maxim's Cake Shop"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5418366,
+                    22.2051673,
+                    113.5434914,
+                    22.2064478
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5418366,
+                            22.205556400000003
+                        ],
+                        [
+                            113.54204630000001,
+                            22.2056137
+                        ],
+                        [
+                            113.5420381,
+                            22.2056407
+                        ],
+                        [
+                            113.5420354,
+                            22.2056537
+                        ],
+                        [
+                            113.54203390000002,
+                            22.2056669
+                        ],
+                        [
+                            113.5420334,
+                            22.2056802
+                        ],
+                        [
+                            113.5420341,
+                            22.2056934
+                        ],
+                        [
+                            113.5420359,
+                            22.2057066
+                        ],
+                        [
+                            113.5420389,
+                            22.2057196
+                        ],
+                        [
+                            113.5420429,
+                            22.2057323
+                        ],
+                        [
+                            113.542048,
+                            22.2057447
+                        ],
+                        [
+                            113.5420542,
+                            22.2057567
+                        ],
+                        [
+                            113.5420613,
+                            22.2057682
+                        ],
+                        [
+                            113.5420695,
+                            22.2057791
+                        ],
+                        [
+                            113.5420785,
+                            22.2057894
+                        ],
+                        [
+                            113.5427562,
+                            22.2064478
+                        ],
+                        [
+                            113.5428124,
+                            22.2063982
+                        ],
+                        [
+                            113.5428253,
+                            22.2064107
+                        ],
+                        [
+                            113.5434393,
+                            22.20587
+                        ],
+                        [
+                            113.5434507,
+                            22.2058599
+                        ],
+                        [
+                            113.5434601,
+                            22.2058482
+                        ],
+                        [
+                            113.5434677,
+                            22.2058369
+                        ],
+                        [
+                            113.5434743,
+                            22.205825
+                        ],
+                        [
+                            113.5434799,
+                            22.2058127
+                        ],
+                        [
+                            113.5434844,
+                            22.2058001
+                        ],
+                        [
+                            113.5434878,
+                            22.2057872
+                        ],
+                        [
+                            113.5434901,
+                            22.205774
+                        ],
+                        [
+                            113.5434913,
+                            22.2057607
+                        ],
+                        [
+                            113.5434914,
+                            22.2057474
+                        ],
+                        [
+                            113.5434903,
+                            22.2057341
+                        ],
+                        [
+                            113.5434881,
+                            22.205721
+                        ],
+                        [
+                            113.5434847,
+                            22.205708
+                        ],
+                        [
+                            113.5434803,
+                            22.2056953
+                        ],
+                        [
+                            113.5434749,
+                            22.205683
+                        ],
+                        [
+                            113.5434684,
+                            22.2056711
+                        ],
+                        [
+                            113.5434609,
+                            22.2056598
+                        ],
+                        [
+                            113.5434524,
+                            22.205649
+                        ],
+                        [
+                            113.5434431,
+                            22.2056388
+                        ],
+                        [
+                            113.5434329,
+                            22.2056294
+                        ],
+                        [
+                            113.5432419,
+                            22.2054797
+                        ],
+                        [
+                            113.5432303,
+                            22.2054719
+                        ],
+                        [
+                            113.543218,
+                            22.2054649
+                        ],
+                        [
+                            113.5432052,
+                            22.2054589
+                        ],
+                        [
+                            113.5431919,
+                            22.2054538
+                        ],
+                        [
+                            113.5431782,
+                            22.2054497
+                        ],
+                        [
+                            113.5419862,
+                            22.2051673
+                        ],
+                        [
+                            113.54197840000002,
+                            22.2051917
+                        ],
+                        [
+                            113.54194340000001,
+                            22.205301
+                        ],
+                        [
+                            113.541927,
+                            22.2053523
+                        ],
+                        [
+                            113.5419039,
+                            22.205346
+                        ],
+                        [
+                            113.5418366,
+                            22.205556400000003
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "206823734",
+                "code": 2502,
+                "fclass": "bakery",
+                "name": "馬里奧"
+            }
+        }
+    ]
+}

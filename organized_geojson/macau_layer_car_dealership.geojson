@@ -1,0 +1,181 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5513055,
+                    22.2146438
+                ]
+            },
+            "properties": {
+                "osm_id": "4204636389",
+                "code": 2541,
+                "fclass": "car_dealership",
+                "name": "無名車行"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5480987,
+                    22.2042857
+                ]
+            },
+            "properties": {
+                "osm_id": "4818508465",
+                "code": 2541,
+                "fclass": "car_dealership",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5481888,
+                    22.2045148
+                ]
+            },
+            "properties": {
+                "osm_id": "4818508466",
+                "code": 2541,
+                "fclass": "car_dealership",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5464492,
+                    22.1921656
+                ]
+            },
+            "properties": {
+                "osm_id": "4831313068",
+                "code": 2541,
+                "fclass": "car_dealership",
+                "name": "Lexus"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5421181,
+                    22.1896067
+                ]
+            },
+            "properties": {
+                "osm_id": "4831551099",
+                "code": 2541,
+                "fclass": "car_dealership",
+                "name": "Porsche"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5360531,
+                    22.2097287
+                ]
+            },
+            "properties": {
+                "osm_id": "4834914148",
+                "code": 2541,
+                "fclass": "car_dealership",
+                "name": "Hoiken Motors Limited"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5583936,
+                    22.159025600000003
+                ]
+            },
+            "properties": {
+                "osm_id": "4835191842",
+                "code": 2541,
+                "fclass": "car_dealership",
+                "name": "Mercedes-Benz"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5585005,
+                    22.1589137
+                ]
+            },
+            "properties": {
+                "osm_id": "4835191843",
+                "code": 2541,
+                "fclass": "car_dealership",
+                "name": "Audi Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5613134,
+                    22.1622807
+                ]
+            },
+            "properties": {
+                "osm_id": "4835223173",
+                "code": 2541,
+                "fclass": "car_dealership",
+                "name": "Infiniti"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5729701,
+                    22.1393231
+                ]
+            },
+            "properties": {
+                "osm_id": "9817756147",
+                "code": 2541,
+                "fclass": "car_dealership",
+                "name": "特斯拉"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5745437,
+                    22.1392418
+                ]
+            },
+            "properties": {
+                "osm_id": "9976143981",
+                "code": 2541,
+                "fclass": "car_dealership",
+                "name": "蔚來空間 Nio Space"
+            }
+        }
+    ]
+}

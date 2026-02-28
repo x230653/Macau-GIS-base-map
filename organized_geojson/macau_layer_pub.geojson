@@ -1,0 +1,69 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5516772,
+                    22.1472652
+                ]
+            },
+            "properties": {
+                "osm_id": "4194855490",
+                "code": 2304,
+                "fclass": "pub",
+                "name": "The Roadhouse Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5439287,
+                    22.1969228
+                ]
+            },
+            "properties": {
+                "osm_id": "4194907790",
+                "code": 2304,
+                "fclass": "pub",
+                "name": "Beer Temple"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5508961,
+                    22.1866211
+                ]
+            },
+            "properties": {
+                "osm_id": "4831638593",
+                "code": 2304,
+                "fclass": "pub",
+                "name": "Chivas"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54035730000001,
+                    22.1899906
+                ]
+            },
+            "properties": {
+                "osm_id": "6178563986",
+                "code": 2304,
+                "fclass": "pub",
+                "name": "SKY 21"
+            }
+        }
+    ]
+}

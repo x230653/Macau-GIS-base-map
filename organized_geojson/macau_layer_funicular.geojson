@@ -1,0 +1,36 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5615089,
+                    22.1548675,
+                    113.56165080000001,
+                    22.155124
+                ],
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        113.5615089,
+                        22.1548675
+                    ],
+                    [
+                        113.56165080000001,
+                        22.155124
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "529864443",
+                "code": 6108,
+                "fclass": "funicular",
+                "name": "斜行電梯",
+                "layer": 1,
+                "bridge": "T",
+                "tunnel": "F"
+            }
+        }
+    ]
+}

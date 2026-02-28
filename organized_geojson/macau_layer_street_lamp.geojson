@@ -1,0 +1,165 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5470494,
+                    22.1634725
+                ]
+            },
+            "properties": {
+                "osm_id": "6076613360",
+                "code": 5209,
+                "fclass": "street_lamp",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54692970000002,
+                    22.1633287
+                ]
+            },
+            "properties": {
+                "osm_id": "6076613361",
+                "code": 5209,
+                "fclass": "street_lamp",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54676730000001,
+                    22.1632826
+                ]
+            },
+            "properties": {
+                "osm_id": "6076613362",
+                "code": 5209,
+                "fclass": "street_lamp",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5467993,
+                    22.1631432
+                ]
+            },
+            "properties": {
+                "osm_id": "6076613363",
+                "code": 5209,
+                "fclass": "street_lamp",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5470814,
+                    22.1633682
+                ]
+            },
+            "properties": {
+                "osm_id": "6076613364",
+                "code": 5209,
+                "fclass": "street_lamp",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5465776,
+                    22.1633463
+                ]
+            },
+            "properties": {
+                "osm_id": "6076613365",
+                "code": 5209,
+                "fclass": "street_lamp",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5469723,
+                    22.163186
+                ]
+            },
+            "properties": {
+                "osm_id": "6076613366",
+                "code": 5209,
+                "fclass": "street_lamp",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.546644,
+                    22.1631025
+                ]
+            },
+            "properties": {
+                "osm_id": "6076613367",
+                "code": 5209,
+                "fclass": "street_lamp",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5471312,
+                    22.1632255
+                ]
+            },
+            "properties": {
+                "osm_id": "6076613368",
+                "code": 5209,
+                "fclass": "street_lamp",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5465977,
+                    22.1632442
+                ]
+            },
+            "properties": {
+                "osm_id": "6076613369",
+                "code": 5209,
+                "fclass": "street_lamp",
+                "name": ""
+            }
+        }
+    ]
+}

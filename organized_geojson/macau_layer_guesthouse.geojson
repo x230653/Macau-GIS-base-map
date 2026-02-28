@@ -1,0 +1,37 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.539391,
+                    22.1972996
+                ]
+            },
+            "properties": {
+                "osm_id": "4416074797",
+                "code": 2404,
+                "fclass": "guesthouse",
+                "name": "BF House"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5452465,
+                    22.1936588
+                ]
+            },
+            "properties": {
+                "osm_id": "5036267434",
+                "code": 2404,
+                "fclass": "guesthouse",
+                "name": ""
+            }
+        }
+    ]
+}

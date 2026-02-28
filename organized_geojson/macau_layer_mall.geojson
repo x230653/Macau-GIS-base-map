@@ -1,0 +1,2233 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5506383,
+                    22.207778
+                ]
+            },
+            "properties": {
+                "osm_id": "3536417639",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "龍園購物中心 Centro Comercial do Jardim de Dragões"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54228340000002,
+                    22.194658600000004
+                ]
+            },
+            "properties": {
+                "osm_id": "4237168589",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "銀座廣場 Praça Ginza"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5537952,
+                    22.1484831
+                ]
+            },
+            "properties": {
+                "osm_id": "4528934698",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "銀河時尚匯 Galaxy Promenade"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5401901,
+                    22.1927036
+                ]
+            },
+            "properties": {
+                "osm_id": "4828853098",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "Circle Square"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5468764,
+                    22.1851459
+                ]
+            },
+            "properties": {
+                "osm_id": "6226351384",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "澳門壹號廣塲 One Central"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5432232,
+                    22.2039591
+                ]
+            },
+            "properties": {
+                "osm_id": "6250896930",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "中星銀座商場"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5491233,
+                    22.21421
+                ]
+            },
+            "properties": {
+                "osm_id": "6258149543",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "彩虹苑商場 Edifício Arco Íris Compras"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.550175,
+                    22.2129089
+                ]
+            },
+            "properties": {
+                "osm_id": "6258149544",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "泉碧商塲 Centro Comercial Chun Pek"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5492922,
+                    22.209857
+                ]
+            },
+            "properties": {
+                "osm_id": "6258149545",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "錦繡商場 Centro Comercial Kam Sau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5499923,
+                    22.2082554
+                ]
+            },
+            "properties": {
+                "osm_id": "6258149549",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "百佳購物中心 Centro Comercial Parknshop"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5493029,
+                    22.2086998
+                ]
+            },
+            "properties": {
+                "osm_id": "6258149550",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "南藝閣商場"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5455454,
+                    22.2024983
+                ]
+            },
+            "properties": {
+                "osm_id": "6285377175",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "置富商場 Chi Fu Plaza"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5564997,
+                    22.1570161
+                ]
+            },
+            "properties": {
+                "osm_id": "6285381939",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "花城百佳購物廣場 Centro Comercial Park'nShop da  Cidade das Flores"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5580098,
+                    22.1569614
+                ]
+            },
+            "properties": {
+                "osm_id": "6285381940",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "新苗花城購物商場"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.553079,
+                    22.2111411
+                ]
+            },
+            "properties": {
+                "osm_id": "6285382417",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "美蓮電腦廣場 iSquare"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55283650000001,
+                    22.2058798
+                ]
+            },
+            "properties": {
+                "osm_id": "6286077638",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "發達商塲購物中心 Centro Comercial Fat Tat"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5508465,
+                    22.2029291
+                ]
+            },
+            "properties": {
+                "osm_id": "6300556359",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "栢蕙廣場 Pak Vai Plaza"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5614846,
+                    22.1439711
+                ]
+            },
+            "properties": {
+                "osm_id": "6994221853",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "巴黎人購物中心 Shoppes of Parisian"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5615168,
+                    22.1480206
+                ]
+            },
+            "properties": {
+                "osm_id": "6994221854",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "威尼斯人購物中心 Shoppes at Venetian"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5658888,
+                    22.1457897
+                ]
+            },
+            "properties": {
+                "osm_id": "6994221861",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "倫敦人購物中心 Shoppes at Londoner"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5666452,
+                    22.1487907
+                ]
+            },
+            "properties": {
+                "osm_id": "6994221887",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "新濠大道 The Boulevard"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5666183,
+                    22.1495459
+                ]
+            },
+            "properties": {
+                "osm_id": "6994221888",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "摩珀斯購物廊 Morpheus Boutique"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5612646,
+                    22.1414172
+                ]
+            },
+            "properties": {
+                "osm_id": "6994221890",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "新濠影滙購物大道 The Boulevard at Studio City"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.57187880000001,
+                    22.147676
+                ]
+            },
+            "properties": {
+                "osm_id": "6994270400",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "永利名店街 Wynn Esplanade"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5464069,
+                    22.1886792
+                ]
+            },
+            "properties": {
+                "osm_id": "6994383444",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "永利名店街 Wynn Esplanade"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5530818,
+                    22.1605016
+                ]
+            },
+            "properties": {
+                "osm_id": "7447963050",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "星皓廣場 Nova Mall"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54238630000002,
+                    22.1905193
+                ]
+            },
+            "properties": {
+                "osm_id": "7459202342",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "信達坊 Sun Star Square"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5426224,
+                    22.190283300000004
+                ]
+            },
+            "properties": {
+                "osm_id": "7459202343",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "群發廣場"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5488174,
+                    22.191950500000004
+                ]
+            },
+            "properties": {
+                "osm_id": "8246463042",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "大信．新都匯澳門店 Metro-Mall"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5441907,
+                    22.160952200000004
+                ]
+            },
+            "properties": {
+                "osm_id": "8794616965",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "海洋廣場 Plaza Oceano"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5425377,
+                    22.2104965
+                ]
+            },
+            "properties": {
+                "osm_id": "8843766392",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "美居商塲 Mayfair Garden Centro Comercial"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5627043,
+                    22.1464415
+                ]
+            },
+            "properties": {
+                "osm_id": "8999210067",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "四季名店 The Shoppes at Four Seasons"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5733134,
+                    22.1403258
+                ]
+            },
+            "properties": {
+                "osm_id": "9210214272",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "H853娛樂小鎮"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5738701,
+                    22.1445166
+                ]
+            },
+            "properties": {
+                "osm_id": "9210214281",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "尚品匯 The Bazar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5581499,
+                    22.1594522
+                ]
+            },
+            "properties": {
+                "osm_id": "9244968077",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "泉亮廣場 Taipa Plaza"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54862590000002,
+                    22.2035808
+                ]
+            },
+            "properties": {
+                "osm_id": "9244981655",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "東方花園商場"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5454303,
+                    22.2061651
+                ]
+            },
+            "properties": {
+                "osm_id": "9255025734",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "賈梅士購物中心 Centro Comercial Camões"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5425473,
+                    22.1874405
+                ]
+            },
+            "properties": {
+                "osm_id": "11612554764",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "金銀島商場 Yoho Treasure Island Shopping Mall"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5502182,
+                    22.2109615,
+                    113.5508608,
+                    22.2116696
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5502182,
+                            22.2110319
+                        ],
+                        [
+                            113.5503141,
+                            22.2116696
+                        ],
+                        [
+                            113.5508218,
+                            22.2116042
+                        ],
+                        [
+                            113.5508608,
+                            22.2115991
+                        ],
+                        [
+                            113.5507649,
+                            22.2109615
+                        ],
+                        [
+                            113.5507287,
+                            22.2109661
+                        ],
+                        [
+                            113.5502182,
+                            22.2110319
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "206823801",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "黃金商塲 Centro Comercial Vong Kam"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5441937,
+                    22.1240392,
+                    113.5447589,
+                    22.1245979
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5441937,
+                            22.124039400000004
+                        ],
+                        [
+                            113.544194,
+                            22.1245239
+                        ],
+                        [
+                            113.5442093,
+                            22.1245239
+                        ],
+                        [
+                            113.5442093,
+                            22.1245979
+                        ],
+                        [
+                            113.544276,
+                            22.1245979
+                        ],
+                        [
+                            113.5442759,
+                            22.1245229
+                        ],
+                        [
+                            113.5443489,
+                            22.1245228
+                        ],
+                        [
+                            113.5445004,
+                            22.1245227
+                        ],
+                        [
+                            113.5446471,
+                            22.1245227
+                        ],
+                        [
+                            113.5447589,
+                            22.1245226
+                        ],
+                        [
+                            113.5447587,
+                            22.1241964
+                        ],
+                        [
+                            113.544549,
+                            22.1241966
+                        ],
+                        [
+                            113.5445484,
+                            22.1241114
+                        ],
+                        [
+                            113.5445489,
+                            22.1240392
+                        ],
+                        [
+                            113.5444341,
+                            22.1240392
+                        ],
+                        [
+                            113.5443914,
+                            22.1240392
+                        ],
+                        [
+                            113.5441937,
+                            22.124039400000004
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "289598419",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "薈萃坊 Centro Comercial da Universidade de Macau (S8)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5420862,
+                    22.1940759,
+                    113.5422695,
+                    22.1944606
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5420862,
+                            22.1944479
+                        ],
+                        [
+                            113.5421535,
+                            22.1944557
+                        ],
+                        [
+                            113.5421642,
+                            22.1944565
+                        ],
+                        [
+                            113.5422248,
+                            22.1944606
+                        ],
+                        [
+                            113.5422297,
+                            22.1944149
+                        ],
+                        [
+                            113.5422695,
+                            22.1940817
+                        ],
+                        [
+                            113.542118,
+                            22.1940759
+                        ],
+                        [
+                            113.5421117,
+                            22.1941466
+                        ],
+                        [
+                            113.54211060000002,
+                            22.1941714
+                        ],
+                        [
+                            113.5420862,
+                            22.1944479
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "330368589",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "國華戲院商場 Centro Comercial Teatro Capitol"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5628027,
+                    22.1642273,
+                    113.5639363,
+                    22.164998
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5628027,
+                            22.1643462
+                        ],
+                        [
+                            113.562809,
+                            22.1643953
+                        ],
+                        [
+                            113.5628404,
+                            22.16447
+                        ],
+                        [
+                            113.56292270000002,
+                            22.164582
+                        ],
+                        [
+                            113.5630233,
+                            22.1646825
+                        ],
+                        [
+                            113.5631305,
+                            22.1647663
+                        ],
+                        [
+                            113.56323010000001,
+                            22.1648323
+                        ],
+                        [
+                            113.5633351,
+                            22.1648814
+                        ],
+                        [
+                            113.5634986,
+                            22.1649407
+                        ],
+                        [
+                            113.5636153,
+                            22.1649705
+                        ],
+                        [
+                            113.5637302,
+                            22.1649876
+                        ],
+                        [
+                            113.5638456,
+                            22.164998
+                        ],
+                        [
+                            113.5639363,
+                            22.1649888
+                        ],
+                        [
+                            113.5638216,
+                            22.164534
+                        ],
+                        [
+                            113.56372680000001,
+                            22.1645249
+                        ],
+                        [
+                            113.5636442,
+                            22.1645071
+                        ],
+                        [
+                            113.5635995,
+                            22.1644918
+                        ],
+                        [
+                            113.5635593,
+                            22.164478
+                        ],
+                        [
+                            113.56353110000002,
+                            22.1644684
+                        ],
+                        [
+                            113.5634169,
+                            22.1644195
+                        ],
+                        [
+                            113.5630925,
+                            22.164267
+                        ],
+                        [
+                            113.5630198,
+                            22.1642379
+                        ],
+                        [
+                            113.5629514,
+                            22.1642273
+                        ],
+                        [
+                            113.5628937,
+                            22.1642358
+                        ],
+                        [
+                            113.5628528,
+                            22.1642562
+                        ],
+                        [
+                            113.5628181,
+                            22.1642959
+                        ],
+                        [
+                            113.5628027,
+                            22.1643462
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "334639331",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "居然家之尊 Easy Home Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5469793,
+                    22.2121867,
+                    113.5475254,
+                    22.2130836
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5469793,
+                            22.2128867
+                        ],
+                        [
+                            113.5475254,
+                            22.2130836
+                        ],
+                        [
+                            113.5474756,
+                            22.2121867
+                        ],
+                        [
+                            113.54722060000002,
+                            22.2121988
+                        ],
+                        [
+                            113.54715270000001,
+                            22.2123584
+                        ],
+                        [
+                            113.5470864,
+                            22.2125142
+                        ],
+                        [
+                            113.5470862,
+                            22.2125912
+                        ],
+                        [
+                            113.5470776,
+                            22.2126572
+                        ],
+                        [
+                            113.5470692,
+                            22.2127233
+                        ],
+                        [
+                            113.5470653,
+                            22.2127537
+                        ],
+                        [
+                            113.54705340000001,
+                            22.2127861
+                        ],
+                        [
+                            113.54704500000001,
+                            22.2128089
+                        ],
+                        [
+                            113.5470076,
+                            22.2128219
+                        ],
+                        [
+                            113.5469793,
+                            22.2128867
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "351622832",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "新城市商業中心 Centro Comercial Jardim da Cidade"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5397486,
+                    22.1939093,
+                    113.54011140000001,
+                    22.1942285
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5397486,
+                            22.1941257
+                        ],
+                        [
+                            113.5397802,
+                            22.1941495
+                        ],
+                        [
+                            113.5398038,
+                            22.1941246
+                        ],
+                        [
+                            113.5398477,
+                            22.1941658
+                        ],
+                        [
+                            113.5399188,
+                            22.1942285
+                        ],
+                        [
+                            113.5399917,
+                            22.1941563
+                        ],
+                        [
+                            113.54011140000001,
+                            22.1940377
+                        ],
+                        [
+                            113.5399637,
+                            22.1939093
+                        ],
+                        [
+                            113.5397713,
+                            22.1941029
+                        ],
+                        [
+                            113.5397486,
+                            22.1941257
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "391321519",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "信德堡 Shun Tak House Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5422711,
+                    22.194106,
+                    113.5425589,
+                    22.1945015
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5422711,
+                            22.1944663
+                        ],
+                        [
+                            113.5425589,
+                            22.1945015
+                        ],
+                        [
+                            113.5425589,
+                            22.1944575
+                        ],
+                        [
+                            113.5425589,
+                            22.1943507
+                        ],
+                        [
+                            113.542552,
+                            22.1942527
+                        ],
+                        [
+                            113.54253740000001,
+                            22.1941739
+                        ],
+                        [
+                            113.5425249,
+                            22.194106
+                        ],
+                        [
+                            113.5423274,
+                            22.1941114
+                        ],
+                        [
+                            113.5423081,
+                            22.1941119
+                        ],
+                        [
+                            113.5422711,
+                            22.1944663
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "405411411",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "信達城 Sun Star City"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5453061,
+                    22.1866582,
+                    113.5481282,
+                    22.1894002
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5453061,
+                            22.1877046
+                        ],
+                        [
+                            113.5453756,
+                            22.1878584
+                        ],
+                        [
+                            113.5457385,
+                            22.187995
+                        ],
+                        [
+                            113.5457639,
+                            22.188031900000002
+                        ],
+                        [
+                            113.5458475,
+                            22.1882063
+                        ],
+                        [
+                            113.5457765,
+                            22.1882407
+                        ],
+                        [
+                            113.5457397,
+                            22.188183000000002
+                        ],
+                        [
+                            113.5457135,
+                            22.1881737
+                        ],
+                        [
+                            113.5456907,
+                            22.1881755
+                        ],
+                        [
+                            113.5456216,
+                            22.188214
+                        ],
+                        [
+                            113.5456143,
+                            22.1882258
+                        ],
+                        [
+                            113.5456122,
+                            22.1882382
+                        ],
+                        [
+                            113.5457517,
+                            22.1885443
+                        ],
+                        [
+                            113.5457718,
+                            22.1885636
+                        ],
+                        [
+                            113.5457853,
+                            22.1885673
+                        ],
+                        [
+                            113.5458738,
+                            22.1885437
+                        ],
+                        [
+                            113.5458785,
+                            22.1885332
+                        ],
+                        [
+                            113.5458805,
+                            22.1885207
+                        ],
+                        [
+                            113.5458577,
+                            22.1884437
+                        ],
+                        [
+                            113.5459408,
+                            22.1884163
+                        ],
+                        [
+                            113.5460246,
+                            22.1886686
+                        ],
+                        [
+                            113.54605360000001,
+                            22.1889316
+                        ],
+                        [
+                            113.5472879,
+                            22.1894002
+                        ],
+                        [
+                            113.5473691,
+                            22.1893322
+                        ],
+                        [
+                            113.5474367,
+                            22.1893108
+                        ],
+                        [
+                            113.5474985,
+                            22.1893125
+                        ],
+                        [
+                            113.5478354,
+                            22.1884359
+                        ],
+                        [
+                            113.5481282,
+                            22.1876742
+                        ],
+                        [
+                            113.5480316,
+                            22.1875937
+                        ],
+                        [
+                            113.54797170000002,
+                            22.1875168
+                        ],
+                        [
+                            113.5479737,
+                            22.1874488
+                        ],
+                        [
+                            113.5477592,
+                            22.1873722
+                        ],
+                        [
+                            113.54576,
+                            22.1866582
+                        ],
+                        [
+                            113.5453061,
+                            22.1877046
+                        ]
+                    ],
+                    [
+                        [
+                            113.5460155,
+                            22.1880394
+                        ],
+                        [
+                            113.5465694,
+                            22.1878191
+                        ],
+                        [
+                            113.5467973,
+                            22.1879156
+                        ],
+                        [
+                            113.5468456,
+                            22.1880247
+                        ],
+                        [
+                            113.5467471,
+                            22.1882412
+                        ],
+                        [
+                            113.54618380000001,
+                            22.1884478
+                        ],
+                        [
+                            113.5461116,
+                            22.1882447
+                        ],
+                        [
+                            113.5460155,
+                            22.1880394
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "6279959",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "永利澳門渡假村 Wynn Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5476328,
+                    22.1892379,
+                    113.5484705,
+                    22.1902464
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5476328,
+                            22.1900826
+                        ],
+                        [
+                            113.5478448,
+                            22.1901475
+                        ],
+                        [
+                            113.547991,
+                            22.1901919
+                        ],
+                        [
+                            113.5481701,
+                            22.1902464
+                        ],
+                        [
+                            113.5482367,
+                            22.1900614
+                        ],
+                        [
+                            113.5482442,
+                            22.19004
+                        ],
+                        [
+                            113.5482618,
+                            22.1899885
+                        ],
+                        [
+                            113.5482737,
+                            22.1899549
+                        ],
+                        [
+                            113.5484373,
+                            22.189495
+                        ],
+                        [
+                            113.5484705,
+                            22.1894018
+                        ],
+                        [
+                            113.5483942,
+                            22.1893785
+                        ],
+                        [
+                            113.5481032,
+                            22.1892898
+                        ],
+                        [
+                            113.5479333,
+                            22.1892379
+                        ],
+                        [
+                            113.5479001,
+                            22.1893312
+                        ],
+                        [
+                            113.5477288,
+                            22.1898127
+                        ],
+                        [
+                            113.5477099,
+                            22.1898626
+                        ],
+                        [
+                            113.5476513,
+                            22.1900306
+                        ],
+                        [
+                            113.5476328,
+                            22.1900826
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "422413329",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "星際酒店 Starworld Hotel"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5611912,
+                    22.1450229,
+                    113.563221,
+                    22.1467848
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5611912,
+                            22.146158000000003
+                        ],
+                        [
+                            113.5612237,
+                            22.1466095
+                        ],
+                        [
+                            113.5621509,
+                            22.1465526
+                        ],
+                        [
+                            113.5622466,
+                            22.146764200000003
+                        ],
+                        [
+                            113.5623292,
+                            22.1467617
+                        ],
+                        [
+                            113.5623302,
+                            22.1467797
+                        ],
+                        [
+                            113.5624921,
+                            22.1467716
+                        ],
+                        [
+                            113.5624912,
+                            22.1467559
+                        ],
+                        [
+                            113.5626462,
+                            22.1467482
+                        ],
+                        [
+                            113.5626483,
+                            22.1467848
+                        ],
+                        [
+                            113.5627672,
+                            22.1467789
+                        ],
+                        [
+                            113.5627653,
+                            22.1467452
+                        ],
+                        [
+                            113.56285760000002,
+                            22.1467408
+                        ],
+                        [
+                            113.56294,
+                            22.1467369
+                        ],
+                        [
+                            113.5631027,
+                            22.1467285
+                        ],
+                        [
+                            113.563105,
+                            22.1467673
+                        ],
+                        [
+                            113.563221,
+                            22.1467616
+                        ],
+                        [
+                            113.5632146,
+                            22.1466502
+                        ],
+                        [
+                            113.5631452,
+                            22.1466537
+                        ],
+                        [
+                            113.5631434,
+                            22.1466224
+                        ],
+                        [
+                            113.563113,
+                            22.1460966
+                        ],
+                        [
+                            113.5631888,
+                            22.146092900000003
+                        ],
+                        [
+                            113.56318270000001,
+                            22.145987
+                        ],
+                        [
+                            113.5630656,
+                            22.1459928
+                        ],
+                        [
+                            113.563068,
+                            22.1460355
+                        ],
+                        [
+                            113.56297330000001,
+                            22.1460402
+                        ],
+                        [
+                            113.5629715,
+                            22.1460098
+                        ],
+                        [
+                            113.5628282,
+                            22.1460169
+                        ],
+                        [
+                            113.5628296,
+                            22.1460419
+                        ],
+                        [
+                            113.5627206,
+                            22.1460473
+                        ],
+                        [
+                            113.5627186,
+                            22.1460116
+                        ],
+                        [
+                            113.5626123,
+                            22.1460169
+                        ],
+                        [
+                            113.5626144,
+                            22.1460531
+                        ],
+                        [
+                            113.5624549,
+                            22.146061
+                        ],
+                        [
+                            113.5624533,
+                            22.1460335
+                        ],
+                        [
+                            113.5622921,
+                            22.1460415
+                        ],
+                        [
+                            113.5622932,
+                            22.1460599
+                        ],
+                        [
+                            113.5619786,
+                            22.1460755
+                        ],
+                        [
+                            113.5619234,
+                            22.1460285
+                        ],
+                        [
+                            113.5619603,
+                            22.1459886
+                        ],
+                        [
+                            113.5619983,
+                            22.1459532
+                        ],
+                        [
+                            113.5618793,
+                            22.1458516
+                        ],
+                        [
+                            113.5618411,
+                            22.1458929
+                        ],
+                        [
+                            113.5618078,
+                            22.1459234
+                        ],
+                        [
+                            113.56179,
+                            22.1459082
+                        ],
+                        [
+                            113.5617735,
+                            22.1459198
+                        ],
+                        [
+                            113.5617661,
+                            22.1457639
+                        ],
+                        [
+                            113.5617916,
+                            22.1457615
+                        ],
+                        [
+                            113.561787,
+                            22.1456303
+                        ],
+                        [
+                            113.5618671,
+                            22.145703500000003
+                        ],
+                        [
+                            113.5619203,
+                            22.1457485
+                        ],
+                        [
+                            113.5620584,
+                            22.1456148
+                        ],
+                        [
+                            113.5620041,
+                            22.1455669
+                        ],
+                        [
+                            113.561906,
+                            22.1454797
+                        ],
+                        [
+                            113.5619113,
+                            22.1454587
+                        ],
+                        [
+                            113.56212180000001,
+                            22.1454487
+                        ],
+                        [
+                            113.5621253,
+                            22.145524
+                        ],
+                        [
+                            113.5621299,
+                            22.1455903
+                        ],
+                        [
+                            113.5622572,
+                            22.1456974
+                        ],
+                        [
+                            113.5623539,
+                            22.1456948
+                        ],
+                        [
+                            113.5624002,
+                            22.1456908
+                        ],
+                        [
+                            113.5624029,
+                            22.1457427
+                        ],
+                        [
+                            113.5627048,
+                            22.1457292
+                        ],
+                        [
+                            113.56316420000002,
+                            22.145708
+                        ],
+                        [
+                            113.5631586,
+                            22.1456039
+                        ],
+                        [
+                            113.5631106,
+                            22.1456061
+                        ],
+                        [
+                            113.5630936,
+                            22.1452855
+                        ],
+                        [
+                            113.5630796,
+                            22.1450229
+                        ],
+                        [
+                            113.5627932,
+                            22.1450334
+                        ],
+                        [
+                            113.5627466,
+                            22.1450347
+                        ],
+                        [
+                            113.5626385,
+                            22.145039
+                        ],
+                        [
+                            113.5624999,
+                            22.145046
+                        ],
+                        [
+                            113.5621516,
+                            22.1450652
+                        ],
+                        [
+                            113.5621543,
+                            22.1451144
+                        ],
+                        [
+                            113.56173640000002,
+                            22.1451334
+                        ],
+                        [
+                            113.5616474,
+                            22.1452463
+                        ],
+                        [
+                            113.5616354,
+                            22.1452388
+                        ],
+                        [
+                            113.5615978,
+                            22.1452264
+                        ],
+                        [
+                            113.5615562,
+                            22.1452289
+                        ],
+                        [
+                            113.561508,
+                            22.14525
+                        ],
+                        [
+                            113.5614798,
+                            22.1452736
+                        ],
+                        [
+                            113.561453,
+                            22.145312100000005
+                        ],
+                        [
+                            113.5614463,
+                            22.1453606
+                        ],
+                        [
+                            113.5614489,
+                            22.1453991
+                        ],
+                        [
+                            113.56147040000002,
+                            22.1454314
+                        ],
+                        [
+                            113.5613753,
+                            22.1455134
+                        ],
+                        [
+                            113.5613927,
+                            22.1457548
+                        ],
+                        [
+                            113.5613523,
+                            22.1457573
+                        ],
+                        [
+                            113.5613697,
+                            22.1459989
+                        ],
+                        [
+                            113.5613427,
+                            22.1460005
+                        ],
+                        [
+                            113.5613487,
+                            22.1460838
+                        ],
+                        [
+                            113.5614398,
+                            22.1460782
+                        ],
+                        [
+                            113.5614381,
+                            22.146055
+                        ],
+                        [
+                            113.5616005,
+                            22.146045
+                        ],
+                        [
+                            113.5616085,
+                            22.1461568
+                        ],
+                        [
+                            113.5613082,
+                            22.1461754
+                        ],
+                        [
+                            113.5613064,
+                            22.1461508
+                        ],
+                        [
+                            113.5611912,
+                            22.146158000000003
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "424248230",
+                "code": 2504,
+                "fclass": "mall",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.548671,
+                    22.2124287,
+                    113.5490509,
+                    22.2127957
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.548671,
+                            22.2124688
+                        ],
+                        [
+                            113.5487234,
+                            22.2127957
+                        ],
+                        [
+                            113.5490315,
+                            22.2127519
+                        ],
+                        [
+                            113.5490509,
+                            22.2127492
+                        ],
+                        [
+                            113.5489951,
+                            22.2124421
+                        ],
+                        [
+                            113.5489621,
+                            22.212449
+                        ],
+                        [
+                            113.5489605,
+                            22.2124287
+                        ],
+                        [
+                            113.548671,
+                            22.2124688
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "457435619",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "關閘天地 City Plaza"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5466076,
+                    22.2025149,
+                    113.54679540000001,
+                    22.2027118
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5466076,
+                            22.2025469
+                        ],
+                        [
+                            113.5467413,
+                            22.2027118
+                        ],
+                        [
+                            113.54679540000001,
+                            22.2026746
+                        ],
+                        [
+                            113.5466653,
+                            22.2025149
+                        ],
+                        [
+                            113.5466076,
+                            22.2025469
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "466962014",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "俾利喇廣場 Pereira Plaza"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5574574,
+                    22.1287909,
+                    113.5579214,
+                    22.1294319
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5574574,
+                            22.129347400000004
+                        ],
+                        [
+                            113.5574916,
+                            22.1293527
+                        ],
+                        [
+                            113.5576022,
+                            22.1293697
+                        ],
+                        [
+                            113.5576478,
+                            22.1292207
+                        ],
+                        [
+                            113.5576666,
+                            22.1291387
+                        ],
+                        [
+                            113.557747,
+                            22.1291412
+                        ],
+                        [
+                            113.5577551,
+                            22.1292207
+                        ],
+                        [
+                            113.5577792,
+                            22.1293201
+                        ],
+                        [
+                            113.5578221,
+                            22.1294319
+                        ],
+                        [
+                            113.5579214,
+                            22.1293673
+                        ],
+                        [
+                            113.5578811,
+                            22.1292431
+                        ],
+                        [
+                            113.5578516,
+                            22.1291238
+                        ],
+                        [
+                            113.5578382,
+                            22.1290319
+                        ],
+                        [
+                            113.5578436,
+                            22.1288033
+                        ],
+                        [
+                            113.5577551,
+                            22.1287992
+                        ],
+                        [
+                            113.557755,
+                            22.1289075
+                        ],
+                        [
+                            113.5576797,
+                            22.1289014
+                        ],
+                        [
+                            113.5576827,
+                            22.1287951
+                        ],
+                        [
+                            113.5576076,
+                            22.1287909
+                        ],
+                        [
+                            113.5575888,
+                            22.128935
+                        ],
+                        [
+                            113.5575566,
+                            22.1290766
+                        ],
+                        [
+                            113.557519,
+                            22.1291909
+                        ],
+                        [
+                            113.5574574,
+                            22.129347400000004
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "692621645",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "南岸都匯 The Veranda"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5413651,
+                    22.1944895,
+                    113.5416958,
+                    22.1947407
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5413651,
+                            22.1945265
+                        ],
+                        [
+                            113.5414824,
+                            22.1947126
+                        ],
+                        [
+                            113.5415189,
+                            22.1946962
+                        ],
+                        [
+                            113.5415265,
+                            22.1947081
+                        ],
+                        [
+                            113.5415495,
+                            22.1947407
+                        ],
+                        [
+                            113.541647,
+                            22.1947069
+                        ],
+                        [
+                            113.5416958,
+                            22.1946867
+                        ],
+                        [
+                            113.5416455,
+                            22.19456
+                        ],
+                        [
+                            113.5416744,
+                            22.1945461
+                        ],
+                        [
+                            113.5416657,
+                            22.1944971
+                        ],
+                        [
+                            113.54154240000001,
+                            22.1944895
+                        ],
+                        [
+                            113.5415762,
+                            22.1945785
+                        ],
+                        [
+                            113.5415519,
+                            22.1945826
+                        ],
+                        [
+                            113.5415606,
+                            22.1946017
+                        ],
+                        [
+                            113.5415326,
+                            22.1946089
+                        ],
+                        [
+                            113.5415268,
+                            22.1945899
+                        ],
+                        [
+                            113.541488,
+                            22.1946006
+                        ],
+                        [
+                            113.5414788,
+                            22.1944924
+                        ],
+                        [
+                            113.5413651,
+                            22.1945265
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "797553834",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "信達堡 Sun Star Castle"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5404122,
+                    22.1932413,
+                    113.54085520000001,
+                    22.1936248
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5404122,
+                            22.1934163
+                        ],
+                        [
+                            113.54060930000001,
+                            22.1935706
+                        ],
+                        [
+                            113.5406315,
+                            22.1935897
+                        ],
+                        [
+                            113.5406752,
+                            22.1936179
+                        ],
+                        [
+                            113.5406859,
+                            22.1936248
+                        ],
+                        [
+                            113.5407205,
+                            22.1935785
+                        ],
+                        [
+                            113.54085520000001,
+                            22.1933968
+                        ],
+                        [
+                            113.5406189,
+                            22.1932463
+                        ],
+                        [
+                            113.5406008,
+                            22.1932413
+                        ],
+                        [
+                            113.540578,
+                            22.1932413
+                        ],
+                        [
+                            113.5405578,
+                            22.1932425
+                        ],
+                        [
+                            113.5405377,
+                            22.1932494
+                        ],
+                        [
+                            113.5405203,
+                            22.1932643
+                        ],
+                        [
+                            113.5404122,
+                            22.1934163
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1249788069",
+                "code": 2504,
+                "fclass": "mall",
+                "name": "澳門八號"
+            }
+        }
+    ]
+}

@@ -1,0 +1,69 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54784910000001,
+                    22.2018045
+                ]
+            },
+            "properties": {
+                "osm_id": "4213487801",
+                "code": 2518,
+                "fclass": "beverages",
+                "name": "KOI Cafe"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5373307,
+                    22.1947112
+                ]
+            },
+            "properties": {
+                "osm_id": "4230470191",
+                "code": 2518,
+                "fclass": "beverages",
+                "name": "保健牛奶公司"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5379318,
+                    22.1959581
+                ]
+            },
+            "properties": {
+                "osm_id": "4235357191",
+                "code": 2518,
+                "fclass": "beverages",
+                "name": "頤德行李康記豆花"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5562176,
+                    22.156629
+                ]
+            },
+            "properties": {
+                "osm_id": "6646099471",
+                "code": 2518,
+                "fclass": "beverages",
+                "name": ""
+            }
+        }
+    ]
+}

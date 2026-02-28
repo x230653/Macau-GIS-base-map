@@ -1,0 +1,1061 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5434919,
+                    22.1893484
+                ]
+            },
+            "properties": {
+                "osm_id": "2165427430",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "亞馬喇前地 Praça Ferreira Amaral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5576638,
+                    22.1974709
+                ]
+            },
+            "properties": {
+                "osm_id": "2165427501",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "外港碼頭 Terminal Marítimo de Passageiros do Porto Exterior"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5503155,
+                    22.1885789
+                ]
+            },
+            "properties": {
+                "osm_id": "2165427703",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "新口岸/科英布拉街 NAPE / Rua de Coimbra"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5570156,
+                    22.2104196
+                ]
+            },
+            "properties": {
+                "osm_id": "2165427823",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "東方明珠總站 Pérola Oriental / Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5609836,
+                    22.1589616
+                ]
+            },
+            "properties": {
+                "osm_id": "2165428110",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "湖畔大廈 Edifício do Lago"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5393926,
+                    22.1992253
+                ]
+            },
+            "properties": {
+                "osm_id": "2165428136",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "白鴿巢總站 Jardim Camões / Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5434402,
+                    22.2084002
+                ]
+            },
+            "properties": {
+                "osm_id": "2165428199",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "筷子基總站 Fai Chi Kei / Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5523538,
+                    22.2131682
+                ]
+            },
+            "properties": {
+                "osm_id": "2165428790",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "永寧廣場總站 Al. Tranquilidade / Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5329886,
+                    22.1907634
+                ]
+            },
+            "properties": {
+                "osm_id": "2561573392",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "凱泉灣總站 Riviera Macau / Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5463036,
+                    22.1941643
+                ]
+            },
+            "properties": {
+                "osm_id": "2561573411",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "山頂醫院總站 Hospital S. Januário / Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5429724,
+                    22.161644500000005
+                ]
+            },
+            "properties": {
+                "osm_id": "2562632952",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "海洋花園瞭望台 Terraço Panorâmico dos Jardins do Oceano"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.550203,
+                    22.2115551
+                ]
+            },
+            "properties": {
+                "osm_id": "2562632955",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "祐漢第二街 Rua 2 Iao Hon"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5478595,
+                    22.1872509
+                ]
+            },
+            "properties": {
+                "osm_id": "2737583084",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "城市日前地 Praceta 24 de Junho"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5431149,
+                    22.1889444
+                ]
+            },
+            "properties": {
+                "osm_id": "2914195639",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "亞馬喇前地 Praça Ferreira Amaral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5431247,
+                    22.189482400000003
+                ]
+            },
+            "properties": {
+                "osm_id": "2914195640",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "亞馬喇前地 Praça Ferreira Amaral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5432461,
+                    22.1893348
+                ]
+            },
+            "properties": {
+                "osm_id": "2914195641",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "亞馬喇前地 Praça Ferreira Amaral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5435281,
+                    22.189408
+                ]
+            },
+            "properties": {
+                "osm_id": "2914195642",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "亞馬喇前地 Praça Ferreira Amaral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.543271,
+                    22.1894731
+                ]
+            },
+            "properties": {
+                "osm_id": "2914195643",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "亞馬喇前地 Praça Ferreira Amaral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5350763,
+                    22.1933476
+                ]
+            },
+            "properties": {
+                "osm_id": "2948029923",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "司打口總站 Praça Ponte Horta / Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5433163,
+                    22.1893322
+                ]
+            },
+            "properties": {
+                "osm_id": "3007408037",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "亞馬喇前地 Praça Ferreira Amaral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5416833,
+                    22.2088266
+                ]
+            },
+            "properties": {
+                "osm_id": "4169895494",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "沙梨頭北街/筷子基北灣 Rua Norte do Patane / Bacia Norte do Patane"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5758222,
+                    22.1627825
+                ]
+            },
+            "properties": {
+                "osm_id": "4169895503",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "氹仔客運碼頭 Terminal Marítimo de Passageiros da Taipa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5414585,
+                    22.2059908
+                ]
+            },
+            "properties": {
+                "osm_id": "4371647399",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "海擎天總站 The Praia / Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5572893,
+                    22.1545585
+                ]
+            },
+            "properties": {
+                "osm_id": "4824423710",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "松樹尾總站 Chun Su Mei / Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.57624420000002,
+                    22.1626847
+                ]
+            },
+            "properties": {
+                "osm_id": "4897929707",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "氹仔客運碼頭 Terminal Marítimo de Passageiros da Taipa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5613939,
+                    22.1588413
+                ]
+            },
+            "properties": {
+                "osm_id": "5938615084",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "湖畔大廈 Edifício do Lago"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5612234,
+                    22.1587103
+                ]
+            },
+            "properties": {
+                "osm_id": "5938615985",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "湖畔大廈 Edifício do Lago"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5610685,
+                    22.1586624
+                ]
+            },
+            "properties": {
+                "osm_id": "5938615986",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "湖畔大廈 Edifício do Lago"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5612777,
+                    22.1589661
+                ]
+            },
+            "properties": {
+                "osm_id": "5938615987",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "湖畔大廈 Edifício do Lago"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5611013,
+                    22.158830100000003
+                ]
+            },
+            "properties": {
+                "osm_id": "5938615988",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "湖畔大廈 Edifício do Lago"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.561163,
+                    22.1590984
+                ]
+            },
+            "properties": {
+                "osm_id": "5938615989",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "湖畔大廈 Edifício do Lago"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5574995,
+                    22.197409100000005
+                ]
+            },
+            "properties": {
+                "osm_id": "5949397451",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "外港碼頭 Terminal Marítimo de Passageiros do Porto Exterior"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5576613,
+                    22.1974117
+                ]
+            },
+            "properties": {
+                "osm_id": "5949397452",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "外港碼頭 Terminal Marítimo de Passageiros do Porto Exterior"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5574774,
+                    22.1974632
+                ]
+            },
+            "properties": {
+                "osm_id": "5949397453",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "外港碼頭 Terminal Marítimo de Passageiros do Porto Exterior"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5431781,
+                    22.209249
+                ]
+            },
+            "properties": {
+                "osm_id": "5949439077",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "筷子基總站 Fai Chi Kei / Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54333630000002,
+                    22.2087648
+                ]
+            },
+            "properties": {
+                "osm_id": "5949439078",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "筷子基總站 Fai Chi Kei / Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5743722,
+                    22.2014273
+                ]
+            },
+            "properties": {
+                "osm_id": "6080468173",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "港珠澳大橋邊檢大樓 Posto Fronteiriço da Ponte Hong Kong-Zhuhai-Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.574203,
+                    22.2014289
+                ]
+            },
+            "properties": {
+                "osm_id": "6080468174",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "港珠澳大橋邊檢大樓 Posto Fronteiriço da Ponte Hong Kong-Zhuhai-Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.553335,
+                    22.2133879
+                ]
+            },
+            "properties": {
+                "osm_id": "6093588730",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "永寧廣場總站 Al. Tranquilidade / Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55354420000002,
+                    22.2127261
+                ]
+            },
+            "properties": {
+                "osm_id": "6093588731",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "永寧廣場總站 Al. Tranquilidade / Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5486319,
+                    22.2150073
+                ]
+            },
+            "properties": {
+                "osm_id": "6145549146",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "關閘總站 Portas do Cerco/ Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5487222,
+                    22.214977600000005
+                ]
+            },
+            "properties": {
+                "osm_id": "6145549147",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "關閘總站 Portas do Cerco/ Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.548748,
+                    22.2152593
+                ]
+            },
+            "properties": {
+                "osm_id": "6145549148",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "關閘總站 Portas do Cerco/ Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5488381,
+                    22.21487
+                ]
+            },
+            "properties": {
+                "osm_id": "6145549149",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "關閘總站 Portas do Cerco/ Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5489236,
+                    22.2152185
+                ]
+            },
+            "properties": {
+                "osm_id": "6145549151",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "關閘總站 Portas do Cerco/ Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54901850000002,
+                    22.2149314
+                ]
+            },
+            "properties": {
+                "osm_id": "6145549152",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "關閘總站 Portas do Cerco/ Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54911900000002,
+                    22.2154888
+                ]
+            },
+            "properties": {
+                "osm_id": "6145549154",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "關閘總站 Portas do Cerco/ Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5492155,
+                    22.2151739
+                ]
+            },
+            "properties": {
+                "osm_id": "6145549155",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "關閘總站 Portas do Cerco/ Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5491629,
+                    22.2148968
+                ]
+            },
+            "properties": {
+                "osm_id": "6145549156",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "關閘總站 Portas do Cerco/ Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5500415,
+                    22.2157729
+                ]
+            },
+            "properties": {
+                "osm_id": "6707153385",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "免費接駁巴士前往娛樂場 Free Shuttle Buses To The Casino"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.543663,
+                    22.1890471
+                ]
+            },
+            "properties": {
+                "osm_id": "7474858433",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "亞馬喇前地 Praça Ferreira Amaral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5433133,
+                    22.1894551
+                ]
+            },
+            "properties": {
+                "osm_id": "7474858434",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "亞馬喇前地 Praça Ferreira Amaral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.543318,
+                    22.1892383
+                ]
+            },
+            "properties": {
+                "osm_id": "7474858435",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "亞馬喇前地 Praça Ferreira Amaral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5431577,
+                    22.1892754
+                ]
+            },
+            "properties": {
+                "osm_id": "7474858436",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "亞馬喇前地 Praça Ferreira Amaral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54327480000002,
+                    22.1891455
+                ]
+            },
+            "properties": {
+                "osm_id": "7474858437",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "亞馬喇前地 Praça Ferreira Amaral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5431362,
+                    22.1891384
+                ]
+            },
+            "properties": {
+                "osm_id": "7474858438",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "亞馬喇前地 Praça Ferreira Amaral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5434545,
+                    22.1894584
+                ]
+            },
+            "properties": {
+                "osm_id": "7644921490",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "亞馬喇前地 Praça Ferreira Amaral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5435093,
+                    22.1892558
+                ]
+            },
+            "properties": {
+                "osm_id": "7644921491",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "亞馬喇前地 Praça Ferreira Amaral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5435104,
+                    22.1894993
+                ]
+            },
+            "properties": {
+                "osm_id": "7644921492",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "亞馬喇前地 Praça Ferreira Amaral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5435596,
+                    22.1893055
+                ]
+            },
+            "properties": {
+                "osm_id": "7644921493",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "亞馬喇前地 Praça Ferreira Amaral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53905490000001,
+                    22.2059412
+                ]
+            },
+            "properties": {
+                "osm_id": "8185910237",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "筷子基街 / 廣大中學 Rua de Fái Chi Kei / Escola Kwong Tai"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.538972,
+                    22.2069786
+                ]
+            },
+            "properties": {
+                "osm_id": "9754962265",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "俾若翰街 / 快富樓 Rua do Comandante João Belo/Edifício Fai Fu"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5422326,
+                    22.1291059
+                ]
+            },
+            "properties": {
+                "osm_id": "11530180131",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "人文社科樓 Humanities and Social Sciences Building"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5297668,
+                    22.1837562
+                ]
+            },
+            "properties": {
+                "osm_id": "13242764172",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "媽閣交通樞紐 Centro Modal de Transportes da Barra"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5486641,
+                    22.2152057
+                ]
+            },
+            "properties": {
+                "osm_id": "13481762843",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "關閘總站 Portas do Cerco/ Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5491819,
+                    22.2150144
+                ]
+            },
+            "properties": {
+                "osm_id": "13503248452",
+                "code": 5622,
+                "fclass": "bus_station",
+                "name": "關閘總站 Portas do Cerco/ Terminal"
+            }
+        }
+    ]
+}

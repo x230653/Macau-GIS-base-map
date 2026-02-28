@@ -1,0 +1,37 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5880871,
+                    22.1278212
+                ]
+            },
+            "properties": {
+                "osm_id": "7503609200",
+                "code": 4132,
+                "fclass": "cave_entrance",
+                "name": "蝙蝠洞 Caverna do Morcego"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5902596,
+                    22.1283778
+                ]
+            },
+            "properties": {
+                "osm_id": "7503609201",
+                "code": 4132,
+                "fclass": "cave_entrance",
+                "name": "麻鷹洞 Caverna do Milhafre-preto"
+            }
+        }
+    ]
+}

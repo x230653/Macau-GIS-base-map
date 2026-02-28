@@ -1,0 +1,149 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56396670000001,
+                    22.130225
+                ]
+            },
+            "properties": {
+                "osm_id": "4029667693",
+                "code": 2561,
+                "fclass": "hairdresser",
+                "name": "南新髮廊 Nam Sang Salon"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5468904,
+                    22.203931
+                ]
+            },
+            "properties": {
+                "osm_id": "4816663662",
+                "code": 2561,
+                "fclass": "hairdresser",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5500229,
+                    22.2065849
+                ]
+            },
+            "properties": {
+                "osm_id": "4818508467",
+                "code": 2561,
+                "fclass": "hairdresser",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.549034,
+                    22.2096452
+                ]
+            },
+            "properties": {
+                "osm_id": "4818526737",
+                "code": 2561,
+                "fclass": "hairdresser",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5496576,
+                    22.202448
+                ]
+            },
+            "properties": {
+                "osm_id": "4818810099",
+                "code": 2561,
+                "fclass": "hairdresser",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5418138,
+                    22.1993643
+                ]
+            },
+            "properties": {
+                "osm_id": "4829120067",
+                "code": 2561,
+                "fclass": "hairdresser",
+                "name": "T.O.P"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54765220000002,
+                    22.1993429
+                ]
+            },
+            "properties": {
+                "osm_id": "4831451094",
+                "code": 2561,
+                "fclass": "hairdresser",
+                "name": "Studio"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5428664,
+                    22.1872164
+                ]
+            },
+            "properties": {
+                "osm_id": "12645375307",
+                "code": 2561,
+                "fclass": "hairdresser",
+                "name": "慕斯韓國髮型美容屋 Salon de Mousse"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.544368,
+                    22.1241582
+                ]
+            },
+            "properties": {
+                "osm_id": "12714946418",
+                "code": 2561,
+                "fclass": "hairdresser",
+                "name": "上手屋 The K Style"
+            }
+        }
+    ]
+}

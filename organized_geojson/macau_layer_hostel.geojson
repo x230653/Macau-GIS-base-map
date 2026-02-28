@@ -1,0 +1,293 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5436442,
+                    22.1976069
+                ]
+            },
+            "properties": {
+                "osm_id": "4258605392",
+                "code": 2405,
+                "fclass": "hostel",
+                "name": "假期酒店 Hotel Holiday"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55309010000002,
+                    22.1906429
+                ]
+            },
+            "properties": {
+                "osm_id": "10083939677",
+                "code": 2405,
+                "fclass": "hostel",
+                "name": "澳門理工大學南岸宿舍 Residência Nam Ngon de Universidade Politécnica de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5526126,
+                    22.1930568
+                ]
+            },
+            "properties": {
+                "osm_id": "10083939678",
+                "code": 2405,
+                "fclass": "hostel",
+                "name": "澳門理工大學南方宿舍 Residência Nam Fong de Universidade Politécnica de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5521379,
+                    22.1942129
+                ]
+            },
+            "properties": {
+                "osm_id": "10083939679",
+                "code": 2405,
+                "fclass": "hostel",
+                "name": "明德樓宿舍 Residência Edifício Meng Tak"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5387209,
+                    22.1966766
+                ]
+            },
+            "properties": {
+                "osm_id": "11268400166",
+                "code": 2405,
+                "fclass": "hostel",
+                "name": "澳門城市大學懷情樓宿舍"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5370117,
+                    22.1953759
+                ]
+            },
+            "properties": {
+                "osm_id": "11268400167",
+                "code": 2405,
+                "fclass": "hostel",
+                "name": "澳門城市大學廣成宿舍"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5481601,
+                    22.192665800000004
+                ]
+            },
+            "properties": {
+                "osm_id": "11268419250",
+                "code": 2405,
+                "fclass": "hostel",
+                "name": "澳門理工大學南成宿舍 Residência Nam Seng de Universidade Politécnica de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5502438,
+                    22.1924697
+                ]
+            },
+            "properties": {
+                "osm_id": "11268432180",
+                "code": 2405,
+                "fclass": "hostel",
+                "name": "澳門城市大學南園宿舍"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5507118,
+                    22.1921319
+                ]
+            },
+            "properties": {
+                "osm_id": "11268432181",
+                "code": 2405,
+                "fclass": "hostel",
+                "name": "澳門城市大學新華邨宿舍"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.562741,
+                    22.1124619,
+                    113.562936,
+                    22.112580300000005
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.562741,
+                            22.1125801
+                        ],
+                        [
+                            113.5629359,
+                            22.112580300000005
+                        ],
+                        [
+                            113.562936,
+                            22.1124621
+                        ],
+                        [
+                            113.5627412,
+                            22.1124619
+                        ],
+                        [
+                            113.562741,
+                            22.1125801
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "229205162",
+                "code": 2405,
+                "fclass": "hostel",
+                "name": "竹灣青年旅舍 Pousada de Juventude de Cheoc Van"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5694971,
+                    22.115783,
+                    113.5698392,
+                    22.1160993
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5694971,
+                            22.115924
+                        ],
+                        [
+                            113.5695006,
+                            22.1159763
+                        ],
+                        [
+                            113.5695223,
+                            22.116024700000004
+                        ],
+                        [
+                            113.5695597,
+                            22.1160639
+                        ],
+                        [
+                            113.5696089,
+                            22.1160897
+                        ],
+                        [
+                            113.5696645,
+                            22.1160993
+                        ],
+                        [
+                            113.5697204,
+                            22.116091700000002
+                        ],
+                        [
+                            113.5697706,
+                            22.1160677
+                        ],
+                        [
+                            113.5698097,
+                            22.1160299
+                        ],
+                        [
+                            113.5698334,
+                            22.115982400000004
+                        ],
+                        [
+                            113.5698392,
+                            22.1159303
+                        ],
+                        [
+                            113.5698264,
+                            22.1158793
+                        ],
+                        [
+                            113.5697964,
+                            22.1158349
+                        ],
+                        [
+                            113.5697525,
+                            22.115802
+                        ],
+                        [
+                            113.5696995,
+                            22.115784
+                        ],
+                        [
+                            113.569643,
+                            22.115783
+                        ],
+                        [
+                            113.5695892,
+                            22.115799
+                        ],
+                        [
+                            113.5695439,
+                            22.1158303
+                        ],
+                        [
+                            113.569512,
+                            22.115873600000004
+                        ],
+                        [
+                            113.5694971,
+                            22.115924
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "305387795",
+                "code": 2405,
+                "fclass": "hostel",
+                "name": "黑沙青年旅舍 Pousada de Juventude de Hác-Sá"
+            }
+        }
+    ]
+}

@@ -1,0 +1,149 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5740287,
+                    22.157339
+                ]
+            },
+            "properties": {
+                "osm_id": "2992378865",
+                "code": 2006,
+                "fclass": "telephone",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5748243,
+                    22.158337
+                ]
+            },
+            "properties": {
+                "osm_id": "2992379007",
+                "code": 2006,
+                "fclass": "telephone",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5609904,
+                    22.1138564
+                ]
+            },
+            "properties": {
+                "osm_id": "3100105815",
+                "code": 2006,
+                "fclass": "telephone",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5315361,
+                    22.1816678
+                ]
+            },
+            "properties": {
+                "osm_id": "8835712370",
+                "code": 2006,
+                "fclass": "telephone",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5384471,
+                    22.1900528
+                ]
+            },
+            "properties": {
+                "osm_id": "9964528479",
+                "code": 2006,
+                "fclass": "telephone",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.537594,
+                    22.1885134
+                ]
+            },
+            "properties": {
+                "osm_id": "9964528480",
+                "code": 2006,
+                "fclass": "telephone",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5367192,
+                    22.1902669
+                ]
+            },
+            "properties": {
+                "osm_id": "9964528481",
+                "code": 2006,
+                "fclass": "telephone",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5563382,
+                    22.1929501
+                ]
+            },
+            "properties": {
+                "osm_id": "12147571419",
+                "code": 2006,
+                "fclass": "telephone",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5514924,
+                    22.1179945
+                ]
+            },
+            "properties": {
+                "osm_id": "12584683733",
+                "code": 2006,
+                "fclass": "telephone",
+                "name": ""
+            }
+        }
+    ]
+}

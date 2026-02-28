@@ -1,0 +1,243 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5412195,
+                    22.1975378
+                ]
+            },
+            "properties": {
+                "osm_id": "3997302804",
+                "code": 2521,
+                "fclass": "gift_shop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5554836,
+                    22.2045403
+                ]
+            },
+            "properties": {
+                "osm_id": "4414152567",
+                "code": 2521,
+                "fclass": "gift_shop",
+                "name": "澳門魔術派對 Macau Magic Party"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5567338,
+                    22.1540804
+                ]
+            },
+            "properties": {
+                "osm_id": "4537981489",
+                "code": 2521,
+                "fclass": "gift_shop",
+                "name": "官也墟"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5421226,
+                    22.1981934
+                ]
+            },
+            "properties": {
+                "osm_id": "5350692629",
+                "code": 2521,
+                "fclass": "gift_shop",
+                "name": "Beautiful Souvenir of Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.570772,
+                    22.1477013
+                ]
+            },
+            "properties": {
+                "osm_id": "6596899785",
+                "code": 2521,
+                "fclass": "gift_shop",
+                "name": "傳票禮品兌換處"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5519515,
+                    22.1165416
+                ]
+            },
+            "properties": {
+                "osm_id": "8285799517",
+                "code": 2521,
+                "fclass": "gift_shop",
+                "name": "Casa do Povo Gallery"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5578132,
+                    22.1264076,
+                    113.5580444,
+                    22.126574500000004
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5578132,
+                            22.1264877
+                        ],
+                        [
+                            113.5580014,
+                            22.126574500000004
+                        ],
+                        [
+                            113.5580444,
+                            22.1264945
+                        ],
+                        [
+                            113.5578563,
+                            22.1264076
+                        ],
+                        [
+                            113.5578132,
+                            22.1264877
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "229293750",
+                "code": 2521,
+                "fclass": "gift_shop",
+                "name": "澳門大熊貓禮品館 Loja de Lembranças do Panda Gigante de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5564063,
+                    22.1527179,
+                    113.5565374,
+                    22.1528855
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5564063,
+                            22.152865
+                        ],
+                        [
+                            113.5564421,
+                            22.1528855
+                        ],
+                        [
+                            113.5565113,
+                            22.152784700000005
+                        ],
+                        [
+                            113.5565069,
+                            22.1527822
+                        ],
+                        [
+                            113.5565374,
+                            22.1527339
+                        ],
+                        [
+                            113.5565045,
+                            22.1527179
+                        ],
+                        [
+                            113.5564063,
+                            22.152865
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "781834400",
+                "code": 2521,
+                "fclass": "gift_shop",
+                "name": "O-Moon"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5565772,
+                    22.1526389,
+                    113.5566752,
+                    22.1527141
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5565772,
+                            22.1526843
+                        ],
+                        [
+                            113.5566355,
+                            22.1527141
+                        ],
+                        [
+                            113.5566478,
+                            22.1526897
+                        ],
+                        [
+                            113.556657,
+                            22.152693
+                        ],
+                        [
+                            113.5566752,
+                            22.152667
+                        ],
+                        [
+                            113.5566046,
+                            22.1526389
+                        ],
+                        [
+                            113.5565772,
+                            22.1526843
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "781834420",
+                "code": 2521,
+                "fclass": "gift_shop",
+                "name": "小熊貓 Panda House"
+            }
+        }
+    ]
+}

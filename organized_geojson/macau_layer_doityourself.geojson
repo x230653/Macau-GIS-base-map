@@ -1,0 +1,85 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5633875,
+                    22.1299669
+                ]
+            },
+            "properties": {
+                "osm_id": "2950694040",
+                "code": 2543,
+                "fclass": "doityourself",
+                "name": "黃光記五金 Wonglory Hardware Shop"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5498882,
+                    22.2059402
+                ]
+            },
+            "properties": {
+                "osm_id": "5042935323",
+                "code": 2543,
+                "fclass": "doityourself",
+                "name": "EE"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55389740000001,
+                    22.1568671
+                ]
+            },
+            "properties": {
+                "osm_id": "9685345217",
+                "code": 2543,
+                "fclass": "doityourself",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5529842,
+                    22.2079004
+                ]
+            },
+            "properties": {
+                "osm_id": "9685345417",
+                "code": 2543,
+                "fclass": "doityourself",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5536341,
+                    22.207255
+                ]
+            },
+            "properties": {
+                "osm_id": "9685345517",
+                "code": 2543,
+                "fclass": "doityourself",
+                "name": ""
+            }
+        }
+    ]
+}

@@ -1,0 +1,92 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5343671,
+                    22.179410100000002,
+                    113.5343997,
+                    22.1799363
+                ],
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        113.5343997,
+                        22.1799363
+                    ],
+                    [
+                        113.5343671,
+                        22.179410100000002
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "640036845",
+                "code": 8104,
+                "fclass": "drain",
+                "width": 0,
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5434089,
+                    22.1825542,
+                    113.5434781,
+                    22.1829019
+                ],
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        113.5434089,
+                        22.1829019
+                    ],
+                    [
+                        113.5434781,
+                        22.1825542
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1207763107",
+                "code": 8104,
+                "fclass": "drain",
+                "width": 0,
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5459292,
+                    22.1830799,
+                    113.5460371,
+                    22.1833992
+                ],
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        113.5459292,
+                        22.1833992
+                    ],
+                    [
+                        113.5460371,
+                        22.1830799
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1272213521",
+                "code": 8104,
+                "fclass": "drain",
+                "width": 0,
+                "name": ""
+            }
+        }
+    ]
+}

@@ -1,0 +1,277 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5443718,
+                    22.1241139
+                ]
+            },
+            "properties": {
+                "osm_id": "2931447429",
+                "code": 2567,
+                "fclass": "travel_agent",
+                "name": "澳門中國國際旅行社 CITS (Macao) Travel Agency"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5739184,
+                    22.1574847
+                ]
+            },
+            "properties": {
+                "osm_id": "2992376897",
+                "code": 2567,
+                "fclass": "travel_agent",
+                "name": "澳門中國旅行社 China Travel Service (Macao) Ltd."
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55133520000001,
+                    22.2080162
+                ]
+            },
+            "properties": {
+                "osm_id": "4413688492",
+                "code": 2567,
+                "fclass": "travel_agent",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5498946,
+                    22.2095213
+                ]
+            },
+            "properties": {
+                "osm_id": "4416137789",
+                "code": 2567,
+                "fclass": "travel_agent",
+                "name": "Agencia Amarello"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5563356,
+                    22.1557649
+                ]
+            },
+            "properties": {
+                "osm_id": "4424808799",
+                "code": 2567,
+                "fclass": "travel_agent",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5498154,
+                    22.1576743
+                ]
+            },
+            "properties": {
+                "osm_id": "4430518290",
+                "code": 2567,
+                "fclass": "travel_agent",
+                "name": "Yifa Agency"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5388938,
+                    22.1933965
+                ]
+            },
+            "properties": {
+                "osm_id": "4443950190",
+                "code": 2567,
+                "fclass": "travel_agent",
+                "name": "澳門拱北旅遊發展有限公司 Companhia de Desenvolvimento Turístico Kong Pak Macau, Lda"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.551836,
+                    22.2121079
+                ]
+            },
+            "properties": {
+                "osm_id": "4489714391",
+                "code": 2567,
+                "fclass": "travel_agent",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5469179,
+                    22.2000206
+                ]
+            },
+            "properties": {
+                "osm_id": "4496954494",
+                "code": 2567,
+                "fclass": "travel_agent",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5437262,
+                    22.2046522
+                ]
+            },
+            "properties": {
+                "osm_id": "4520705292",
+                "code": 2567,
+                "fclass": "travel_agent",
+                "name": "Agência Cheok Gong"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5440169,
+                    22.201562
+                ]
+            },
+            "properties": {
+                "osm_id": "4520705795",
+                "code": 2567,
+                "fclass": "travel_agent",
+                "name": "No. 1 Agency"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.545167,
+                    22.2006277
+                ]
+            },
+            "properties": {
+                "osm_id": "4520705796",
+                "code": 2567,
+                "fclass": "travel_agent",
+                "name": "excellent agency"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5456395,
+                    22.2005883
+                ]
+            },
+            "properties": {
+                "osm_id": "4520758689",
+                "code": 2567,
+                "fclass": "travel_agent",
+                "name": "Sintra Agency"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5477946,
+                    22.2132584
+                ]
+            },
+            "properties": {
+                "osm_id": "4520789489",
+                "code": 2567,
+                "fclass": "travel_agent",
+                "name": "Agência Wason"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5488522,
+                    22.2011319
+                ]
+            },
+            "properties": {
+                "osm_id": "4831188201",
+                "code": 2567,
+                "fclass": "travel_agent",
+                "name": "Macau Direct Travel Ltd."
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5463822,
+                    22.1922016
+                ]
+            },
+            "properties": {
+                "osm_id": "12215363938",
+                "code": 2567,
+                "fclass": "travel_agent",
+                "name": "澳門中國旅行社 Agência de Viagens e de Turismo China (Macau)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.542785,
+                    22.1925996
+                ]
+            },
+            "properties": {
+                "osm_id": "13261536868",
+                "code": 2567,
+                "fclass": "travel_agent",
+                "name": "東瀛遊 egltours"
+            }
+        }
+    ]
+}

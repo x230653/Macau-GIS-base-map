@@ -1,0 +1,597 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53641270000001,
+                    22.196501
+                ]
+            },
+            "properties": {
+                "osm_id": "1846242570",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5348545,
+                    22.193251000000004
+                ]
+            },
+            "properties": {
+                "osm_id": "1846242584",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5322687,
+                    22.1898894
+                ]
+            },
+            "properties": {
+                "osm_id": "1846242591",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5330421,
+                    22.190997100000004
+                ]
+            },
+            "properties": {
+                "osm_id": "1846242592",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53697010000002,
+                    22.2001937
+                ]
+            },
+            "properties": {
+                "osm_id": "1941289223",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5532608,
+                    22.1966716
+                ]
+            },
+            "properties": {
+                "osm_id": "1942291927",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5367742,
+                    22.1991998
+                ]
+            },
+            "properties": {
+                "osm_id": "2168717858",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5335224,
+                    22.1907094
+                ]
+            },
+            "properties": {
+                "osm_id": "2392981114",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5325812,
+                    22.1904235
+                ]
+            },
+            "properties": {
+                "osm_id": "2392981216",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5459896,
+                    22.1357746
+                ]
+            },
+            "properties": {
+                "osm_id": "2492351409",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5372744,
+                    22.2017387
+                ]
+            },
+            "properties": {
+                "osm_id": "2629540340",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53400720000002,
+                    22.1921969
+                ]
+            },
+            "properties": {
+                "osm_id": "2803009933",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5461503,
+                    22.1347229
+                ]
+            },
+            "properties": {
+                "osm_id": "2943809930",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54115,
+                    22.1923855
+                ]
+            },
+            "properties": {
+                "osm_id": "3016309075",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53281330000002,
+                    22.1896147
+                ]
+            },
+            "properties": {
+                "osm_id": "3100110241",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5373964,
+                    22.2023596
+                ]
+            },
+            "properties": {
+                "osm_id": "3660397473",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5377002,
+                    22.2034015
+                ]
+            },
+            "properties": {
+                "osm_id": "4005738733",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5583478,
+                    22.1588129
+                ]
+            },
+            "properties": {
+                "osm_id": "4056322760",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5582121,
+                    22.1589557
+                ]
+            },
+            "properties": {
+                "osm_id": "4056322781",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5343812,
+                    22.1919754
+                ]
+            },
+            "properties": {
+                "osm_id": "4056323693",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53571510000002,
+                    22.1946751
+                ]
+            },
+            "properties": {
+                "osm_id": "4056323694",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5463024,
+                    22.1965155
+                ]
+            },
+            "properties": {
+                "osm_id": "4076186060",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5313135,
+                    22.1874495
+                ]
+            },
+            "properties": {
+                "osm_id": "4100191958",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5312313,
+                    22.1874944
+                ]
+            },
+            "properties": {
+                "osm_id": "4100191959",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.531991,
+                    22.1884141
+                ]
+            },
+            "properties": {
+                "osm_id": "4100191968",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5319093,
+                    22.1884598
+                ]
+            },
+            "properties": {
+                "osm_id": "4100191971",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5366588,
+                    22.197658
+                ]
+            },
+            "properties": {
+                "osm_id": "4100192290",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53726,
+                    22.2002121
+                ]
+            },
+            "properties": {
+                "osm_id": "4100192291",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53792650000001,
+                    22.2023188
+                ]
+            },
+            "properties": {
+                "osm_id": "4100192292",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5408164,
+                    22.1922952
+                ]
+            },
+            "properties": {
+                "osm_id": "4277845901",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5408579,
+                    22.1923329
+                ]
+            },
+            "properties": {
+                "osm_id": "4277845902",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5503068,
+                    22.2084391
+                ]
+            },
+            "properties": {
+                "osm_id": "4284895390",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5495895,
+                    22.2138659
+                ]
+            },
+            "properties": {
+                "osm_id": "4332539529",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5377416,
+                    22.2016424
+                ]
+            },
+            "properties": {
+                "osm_id": "5447611071",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5500319,
+                    22.2086348
+                ]
+            },
+            "properties": {
+                "osm_id": "6852434218",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5369308,
+                    22.1990835
+                ]
+            },
+            "properties": {
+                "osm_id": "7195542376",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5369137,
+                    22.1990583
+                ]
+            },
+            "properties": {
+                "osm_id": "10690436776",
+                "code": 2907,
+                "fclass": "camera_surveillance",
+                "name": ""
+            }
+        }
+    ]
+}

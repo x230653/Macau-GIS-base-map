@@ -1,0 +1,133 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5479503,
+                    22.201872700000003
+                ]
+            },
+            "properties": {
+                "osm_id": "4213474032",
+                "code": 2544,
+                "fclass": "furniture_shop",
+                "name": "Kitchen art"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5493064,
+                    22.2024713
+                ]
+            },
+            "properties": {
+                "osm_id": "4818508440",
+                "code": 2544,
+                "fclass": "furniture_shop",
+                "name": "Mobilia Art House"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5489274,
+                    22.2027747
+                ]
+            },
+            "properties": {
+                "osm_id": "4818508445",
+                "code": 2544,
+                "fclass": "furniture_shop",
+                "name": "Decor"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54308830000001,
+                    22.200898600000002
+                ]
+            },
+            "properties": {
+                "osm_id": "4820741983",
+                "code": 2544,
+                "fclass": "furniture_shop",
+                "name": "Mobilias de Rota Sei Kei"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5578931,
+                    22.1595171
+                ]
+            },
+            "properties": {
+                "osm_id": "4835191839",
+                "code": 2544,
+                "fclass": "furniture_shop",
+                "name": "Ou Mei"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5580459,
+                    22.1593391
+                ]
+            },
+            "properties": {
+                "osm_id": "4835191840",
+                "code": 2544,
+                "fclass": "furniture_shop",
+                "name": "Fashion Furniture Plaza"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5579391,
+                    22.156577600000002
+                ]
+            },
+            "properties": {
+                "osm_id": "4836928014",
+                "code": 2544,
+                "fclass": "furniture_shop",
+                "name": "Waheng"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5535137,
+                    22.1607364
+                ]
+            },
+            "properties": {
+                "osm_id": "7447963049",
+                "code": 2544,
+                "fclass": "furniture_shop",
+                "name": "宜家家居 IKEA"
+            }
+        }
+    ]
+}

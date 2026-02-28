@@ -1,0 +1,21 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5532096,
+                    22.1923672
+                ]
+            },
+            "properties": {
+                "osm_id": "4833006786",
+                "code": 2563,
+                "fclass": "car_rental",
+                "name": "Avis"
+            }
+        }
+    ]
+}

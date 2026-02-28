@@ -1,0 +1,213 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5458361,
+                    22.201725
+                ]
+            },
+            "properties": {
+                "osm_id": "4213658594",
+                "code": 2519,
+                "fclass": "optician",
+                "name": "優悅眼鏡"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5462749,
+                    22.2031664
+                ]
+            },
+            "properties": {
+                "osm_id": "4816701679",
+                "code": 2519,
+                "fclass": "optician",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5493193,
+                    22.2089849
+                ]
+            },
+            "properties": {
+                "osm_id": "4818526733",
+                "code": 2519,
+                "fclass": "optician",
+                "name": "Sight Optical"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5489163,
+                    22.2097966
+                ]
+            },
+            "properties": {
+                "osm_id": "4818526738",
+                "code": 2519,
+                "fclass": "optician",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.548883,
+                    22.2098464
+                ]
+            },
+            "properties": {
+                "osm_id": "4818526739",
+                "code": 2519,
+                "fclass": "optician",
+                "name": "Opticalab"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5488496,
+                    22.2099058
+                ]
+            },
+            "properties": {
+                "osm_id": "4818526740",
+                "code": 2519,
+                "fclass": "optician",
+                "name": "Trend Eyewear"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5462158,
+                    22.197752
+                ]
+            },
+            "properties": {
+                "osm_id": "4818945530",
+                "code": 2519,
+                "fclass": "optician",
+                "name": "New Image Optical"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5472008,
+                    22.2028885
+                ]
+            },
+            "properties": {
+                "osm_id": "4820543664",
+                "code": 2519,
+                "fclass": "optician",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5467718,
+                    22.2032475
+                ]
+            },
+            "properties": {
+                "osm_id": "4820606337",
+                "code": 2519,
+                "fclass": "optician",
+                "name": "玉福眼鏡"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5468086,
+                    22.2032141
+                ]
+            },
+            "properties": {
+                "osm_id": "4820606338",
+                "code": 2519,
+                "fclass": "optician",
+                "name": "明亮眼鏡"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5431377,
+                    22.2003969
+                ]
+            },
+            "properties": {
+                "osm_id": "4821507155",
+                "code": 2519,
+                "fclass": "optician",
+                "name": "High Definition Optical"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5400811,
+                    22.1929342
+                ]
+            },
+            "properties": {
+                "osm_id": "4828853100",
+                "code": 2519,
+                "fclass": "optician",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5392729,
+                    22.1937801
+                ]
+            },
+            "properties": {
+                "osm_id": "4828853112",
+                "code": 2519,
+                "fclass": "optician",
+                "name": "New Era Optical"
+            }
+        }
+    ]
+}

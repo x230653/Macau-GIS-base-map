@@ -1,0 +1,395 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5738822,
+                    22.1573329
+                ]
+            },
+            "properties": {
+                "osm_id": "2992378864",
+                "code": 2005,
+                "fclass": "post_office",
+                "name": "機場郵政分局 Estação de Aeroporto"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5637395,
+                    22.1292489
+                ]
+            },
+            "properties": {
+                "osm_id": "3204410146",
+                "code": 2005,
+                "fclass": "post_office",
+                "name": "石排灣郵政分局 Estação Postal de Seac Pai Van"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5526473,
+                    22.158886
+                ]
+            },
+            "properties": {
+                "osm_id": "3294159872",
+                "code": 2005,
+                "fclass": "post_office",
+                "name": "濠景郵政分局 Estação de Nova Taipa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55139,
+                    22.207428
+                ]
+            },
+            "properties": {
+                "osm_id": "3377691824",
+                "code": 2005,
+                "fclass": "post_office",
+                "name": "望廈郵政分局 Estação Postal de Mong Ha"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5431134,
+                    22.161117
+                ]
+            },
+            "properties": {
+                "osm_id": "4071460690",
+                "code": 2005,
+                "fclass": "post_office",
+                "name": "海洋花園郵政分局 Estação de Jardins do Oceano"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5445094,
+                    22.1241719
+                ]
+            },
+            "properties": {
+                "osm_id": "4071460691",
+                "code": 2005,
+                "fclass": "post_office",
+                "name": "澳門大學郵政分局 Postal Counter - University of Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54387920000002,
+                    22.1941699
+                ]
+            },
+            "properties": {
+                "osm_id": "4831451075",
+                "code": 2005,
+                "fclass": "post_office",
+                "name": "水坑尾郵政分局 Correios de Rua do Campo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5505514,
+                    22.2028989
+                ]
+            },
+            "properties": {
+                "osm_id": "7611119550",
+                "code": 2005,
+                "fclass": "post_office",
+                "name": "DHL"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.544196,
+                    22.205901500000003
+                ]
+            },
+            "properties": {
+                "osm_id": "11641368243",
+                "code": 2005,
+                "fclass": "post_office",
+                "name": "京東物流"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.57685220000002,
+                    22.1633725
+                ]
+            },
+            "properties": {
+                "osm_id": "11853295497",
+                "code": 2005,
+                "fclass": "post_office",
+                "name": "氹仔碼頭郵政分局 Correios de Terminal da Taipa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5759618,
+                    22.2016152
+                ]
+            },
+            "properties": {
+                "osm_id": "11853319187",
+                "code": 2005,
+                "fclass": "post_office",
+                "name": "港珠澳大橋自助郵務中心 Centro Postal de Auto-Atendimento da Ponte Hong Kong-Zhuhai-Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5587581,
+                    22.1975027
+                ]
+            },
+            "properties": {
+                "osm_id": "11853319192",
+                "code": 2005,
+                "fclass": "post_office",
+                "name": "碼頭郵政分局 Correios de Terminal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5547939,
+                    22.1882289
+                ]
+            },
+            "properties": {
+                "osm_id": "11919692706",
+                "code": 2005,
+                "fclass": "post_office",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5400011,
+                    22.1930067,
+                    113.5404838,
+                    22.1934879
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5400011,
+                            22.1932746
+                        ],
+                        [
+                            113.54001050000001,
+                            22.1933141
+                        ],
+                        [
+                            113.5402001,
+                            22.1934879
+                        ],
+                        [
+                            113.5403492,
+                            22.1933538
+                        ],
+                        [
+                            113.5404838,
+                            22.1931908
+                        ],
+                        [
+                            113.5404472,
+                            22.1931571
+                        ],
+                        [
+                            113.5404296,
+                            22.1931746
+                        ],
+                        [
+                            113.5402429,
+                            22.1930067
+                        ],
+                        [
+                            113.5400086,
+                            22.1932374
+                        ],
+                        [
+                            113.5400011,
+                            22.1932746
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "205784429",
+                "code": 2005,
+                "fclass": "post_office",
+                "name": "郵政局 Direcção dos Serviços de Correios"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5580581,
+                    22.1528747,
+                    113.5583013,
+                    22.1530725
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5580581,
+                            22.1529556
+                        ],
+                        [
+                            113.558241,
+                            22.1530725
+                        ],
+                        [
+                            113.5583013,
+                            22.1529915
+                        ],
+                        [
+                            113.5582116,
+                            22.1529342
+                        ],
+                        [
+                            113.5581185,
+                            22.1528747
+                        ],
+                        [
+                            113.5580581,
+                            22.1529556
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "206105222",
+                "code": 2005,
+                "fclass": "post_office",
+                "name": "嘉模郵政分局 Estação Postal do Carmo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5520764,
+                    22.1170743,
+                    113.55227550000001,
+                    22.1172721
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5520764,
+                            22.1172261
+                        ],
+                        [
+                            113.5521493,
+                            22.1172721
+                        ],
+                        [
+                            113.5521832,
+                            22.117226
+                        ],
+                        [
+                            113.55220040000002,
+                            22.1172368
+                        ],
+                        [
+                            113.5522635,
+                            22.117151
+                        ],
+                        [
+                            113.552249,
+                            22.1171418
+                        ],
+                        [
+                            113.55227550000001,
+                            22.1171057
+                        ],
+                        [
+                            113.5522358,
+                            22.1170807
+                        ],
+                        [
+                            113.5522198,
+                            22.1171024
+                        ],
+                        [
+                            113.5521754,
+                            22.1170743
+                        ],
+                        [
+                            113.5521024,
+                            22.117173500000003
+                        ],
+                        [
+                            113.552111,
+                            22.117179
+                        ],
+                        [
+                            113.5520764,
+                            22.1172261
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "424695939",
+                "code": 2005,
+                "fclass": "post_office",
+                "name": "路環郵政分局 Estação Postal de Coloane"
+            }
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5453769,
+                    22.1957797
+                ]
+            },
+            "properties": {
+                "osm_id": "5605643122",
+                "code": 2905,
+                "fclass": "hunting_stand",
+                "name": ""
+            }
+        }
+    ]
+}

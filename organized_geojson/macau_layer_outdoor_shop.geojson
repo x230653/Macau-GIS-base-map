@@ -1,0 +1,21 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5547029,
+                    22.1615804
+                ]
+            },
+            "properties": {
+                "osm_id": "5688157423",
+                "code": 2524,
+                "fclass": "outdoor_shop",
+                "name": "sound 17@12noon"
+            }
+        }
+    ]
+}

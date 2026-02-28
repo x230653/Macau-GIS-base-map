@@ -1,0 +1,2805 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56162550000002,
+                    22.129563300000004
+                ]
+            },
+            "properties": {
+                "osm_id": "2950690408",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung, S.A.R.L."
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5751097,
+                    22.1579167
+                ]
+            },
+            "properties": {
+                "osm_id": "2992376896",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "滙業銀行 Delta Asia Bank"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5442747,
+                    22.1241574
+                ]
+            },
+            "properties": {
+                "osm_id": "3290013561",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Bank of China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5582709,
+                    22.1577443
+                ]
+            },
+            "properties": {
+                "osm_id": "3290013562",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "BOC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5560628,
+                    22.1610646
+                ]
+            },
+            "properties": {
+                "osm_id": "3290013563",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5546752,
+                    22.1512295
+                ]
+            },
+            "properties": {
+                "osm_id": "3290013566",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大西洋銀行 Banco Nacional Ultramarino"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5569546,
+                    22.1569798
+                ]
+            },
+            "properties": {
+                "osm_id": "3290013567",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大西洋銀行 Banco Nacional Ultramarino"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5534821,
+                    22.1577071
+                ]
+            },
+            "properties": {
+                "osm_id": "3290013568",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大西洋銀行 Banco Nacional Ultramarino"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5487968,
+                    22.1579425
+                ]
+            },
+            "properties": {
+                "osm_id": "3290013576",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門商業銀行 Banco Comercial de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5580619,
+                    22.1574383
+                ]
+            },
+            "properties": {
+                "osm_id": "3294161008",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "華僑銀行 Banco OCBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5510034,
+                    22.2077608
+                ]
+            },
+            "properties": {
+                "osm_id": "3370473062",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5497858,
+                    22.2086206
+                ]
+            },
+            "properties": {
+                "osm_id": "3811303840",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.544909,
+                    22.2085105
+                ]
+            },
+            "properties": {
+                "osm_id": "3811303841",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5422931,
+                    22.2067936
+                ]
+            },
+            "properties": {
+                "osm_id": "3811303842",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5419671,
+                    22.189284
+                ]
+            },
+            "properties": {
+                "osm_id": "3811306369",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "華南商業銀行 Hua Nan Commercial Bank"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5481387,
+                    22.2107239
+                ]
+            },
+            "properties": {
+                "osm_id": "3811306370",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "CGB Macau, Lda - Filial de Areia Preta 廣發銀行股份有限公司澳門分行 - 黑沙灣支行"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5475667,
+                    22.2103675
+                ]
+            },
+            "properties": {
+                "osm_id": "3811306372",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5371791,
+                    22.2000861
+                ]
+            },
+            "properties": {
+                "osm_id": "4017519724",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門商業銀行 Banco Comercial de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.551511,
+                    22.2130375
+                ]
+            },
+            "properties": {
+                "osm_id": "4207248593",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5479939,
+                    22.2019072
+                ]
+            },
+            "properties": {
+                "osm_id": "4213422163",
+                "code": 2601,
+                "fclass": "bank",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.545939,
+                    22.2016785
+                ]
+            },
+            "properties": {
+                "osm_id": "4213658593",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5447401,
+                    22.2019726
+                ]
+            },
+            "properties": {
+                "osm_id": "4219560433",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5408191,
+                    22.1915252
+                ]
+            },
+            "properties": {
+                "osm_id": "4223812231",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門國際銀行 Banco Luso Internacional"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5411843,
+                    22.1922642
+                ]
+            },
+            "properties": {
+                "osm_id": "4277845899",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門商業銀行 Banco Comercial de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5415564,
+                    22.2051298
+                ]
+            },
+            "properties": {
+                "osm_id": "4530395865",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5415181,
+                    22.1945051
+                ]
+            },
+            "properties": {
+                "osm_id": "4539873446",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門國際銀行 Banco Luso Internacional"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5438029,
+                    22.1932096
+                ]
+            },
+            "properties": {
+                "osm_id": "4539931443",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "星展銀行 DBS"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5446787,
+                    22.2082697
+                ]
+            },
+            "properties": {
+                "osm_id": "4565324552",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大西洋銀行 Banco Nacional Ultramarino"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5470682,
+                    22.2027255
+                ]
+            },
+            "properties": {
+                "osm_id": "4568987292",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5498267,
+                    22.2023313
+                ]
+            },
+            "properties": {
+                "osm_id": "4818810094",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5446933,
+                    22.204815
+                ]
+            },
+            "properties": {
+                "osm_id": "4820741970",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5428296,
+                    22.2025175
+                ]
+            },
+            "properties": {
+                "osm_id": "4820742008",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "滙業銀行 Banco Delta Ásia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.543032,
+                    22.2027079
+                ]
+            },
+            "properties": {
+                "osm_id": "4820878905",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54388320000001,
+                    22.2049121
+                ]
+            },
+            "properties": {
+                "osm_id": "4821213662",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大西洋銀行 Banco Nacional Ultramarino"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54442210000002,
+                    22.1988422
+                ]
+            },
+            "properties": {
+                "osm_id": "4821507147",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "工銀澳門 ICBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.542375,
+                    22.1997484
+                ]
+            },
+            "properties": {
+                "osm_id": "4823280682",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53933100000002,
+                    22.1912524
+                ]
+            },
+            "properties": {
+                "osm_id": "4828764812",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "工銀澳門 ICBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53927350000001,
+                    22.1912105
+                ]
+            },
+            "properties": {
+                "osm_id": "4828764813",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國建設銀行 Banco de Construção da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5398269,
+                    22.1917302
+                ]
+            },
+            "properties": {
+                "osm_id": "4828764814",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5406074,
+                    22.1923309
+                ]
+            },
+            "properties": {
+                "osm_id": "4828853095",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53888050000002,
+                    22.1943581
+                ]
+            },
+            "properties": {
+                "osm_id": "4829052058",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5402917,
+                    22.1902141
+                ]
+            },
+            "properties": {
+                "osm_id": "4829288271",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "交通银行"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5415228,
+                    22.1927206
+                ]
+            },
+            "properties": {
+                "osm_id": "4829652490",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "滙豐銀行 HSBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5420283,
+                    22.1928251
+                ]
+            },
+            "properties": {
+                "osm_id": "4829652493",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "創興銀行 Chong Hing Bank"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5421547,
+                    22.1928395
+                ]
+            },
+            "properties": {
+                "osm_id": "4829652494",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "東亞銀行 Banco da East Asia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5426418,
+                    22.1928931
+                ]
+            },
+            "properties": {
+                "osm_id": "4829652506",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門華人銀行 The Macau Chinese Bank"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5508745,
+                    22.2009813
+                ]
+            },
+            "properties": {
+                "osm_id": "4829676787",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大西洋銀行 Banco Nacional Ultramarino"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5456761,
+                    22.1968991
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053738",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5442632,
+                    22.1947132
+                ]
+            },
+            "properties": {
+                "osm_id": "4831451076",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54477,
+                    22.1955036
+                ]
+            },
+            "properties": {
+                "osm_id": "4831451078",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.545653,
+                    22.1966478
+                ]
+            },
+            "properties": {
+                "osm_id": "4831451089",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5505959,
+                    22.1880808
+                ]
+            },
+            "properties": {
+                "osm_id": "4831638596",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "廣發銀行澳門分行 - 新口岸支行"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5498544,
+                    22.189669
+                ]
+            },
+            "properties": {
+                "osm_id": "4831638598",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門商業銀行 Banco Comercial de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5494068,
+                    22.1880281
+                ]
+            },
+            "properties": {
+                "osm_id": "4831638606",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大西洋銀行 Banco Nacional Ultramarino"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5491759,
+                    22.1911927
+                ]
+            },
+            "properties": {
+                "osm_id": "4831674477",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "工銀澳門 ICBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.548052,
+                    22.192608
+                ]
+            },
+            "properties": {
+                "osm_id": "4831678518",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5509614,
+                    22.1897343
+                ]
+            },
+            "properties": {
+                "osm_id": "4833567972",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "東亞銀行 Banco da East Asia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5512141,
+                    22.1890443
+                ]
+            },
+            "properties": {
+                "osm_id": "4833567976",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "國際銀行 Banco Luso Internacional"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5522013,
+                    22.190279
+                ]
+            },
+            "properties": {
+                "osm_id": "4833567999",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5523864,
+                    22.18991
+                ]
+            },
+            "properties": {
+                "osm_id": "4833568002",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "工銀澳門 ICBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5558487,
+                    22.1613162
+                ]
+            },
+            "properties": {
+                "osm_id": "4834815844",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "東亞銀行 Banco da East Asia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5574519,
+                    22.1593614
+                ]
+            },
+            "properties": {
+                "osm_id": "4834815845",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "工銀澳門 ICBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5573111,
+                    22.1601346
+                ]
+            },
+            "properties": {
+                "osm_id": "4835191836",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "BDO Remit (Macau)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.558715,
+                    22.1567169
+                ]
+            },
+            "properties": {
+                "osm_id": "4836928012",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5378347,
+                    22.2018333
+                ]
+            },
+            "properties": {
+                "osm_id": "5447611078",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5430274,
+                    22.2042032
+                ]
+            },
+            "properties": {
+                "osm_id": "5495291721",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門國際銀行 Banco Luso Internacional"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5438077,
+                    22.1896517
+                ]
+            },
+            "properties": {
+                "osm_id": "5911059790",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "工銀澳門 ICBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5390255,
+                    22.1939982
+                ]
+            },
+            "properties": {
+                "osm_id": "5911078087",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "工銀澳門 ICBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5350313,
+                    22.1909579
+                ]
+            },
+            "properties": {
+                "osm_id": "6164047585",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5343289,
+                    22.1911726
+                ]
+            },
+            "properties": {
+                "osm_id": "6218308784",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5350629,
+                    22.1908698
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311285",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大西洋銀行 Banco Nacional Ultramarino"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5501603,
+                    22.191538
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311286",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大西洋銀行 Banco Nacional Ultramarino"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.559027,
+                    22.1287635
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311288",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大西洋銀行 Banco Nacional Ultramarino"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5493007,
+                    22.2103057
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311289",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大西洋銀行 Banco Nacional Ultramarino"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55832750000002,
+                    22.2107685
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311290",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大西洋銀行 Banco Nacional Ultramarino"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5461909,
+                    22.2038182
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311291",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大西洋銀行 Banco Nacional Ultramarino"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5530679,
+                    22.2101249
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311293",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大西洋銀行 Banco Nacional Ultramarino"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55447130000002,
+                    22.1610172
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311294",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大西洋銀行 Banco Nacional Ultramarino"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5377906,
+                    22.1981066
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311295",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5480812,
+                    22.2133786
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311296",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5506305,
+                    22.190608200000003
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311297",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5551252,
+                    22.1574971
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311298",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5493476,
+                    22.1575622
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311299",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5549376,
+                    22.1514548
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311300",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5503446,
+                    22.2126418
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311301",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5450528,
+                    22.2048285
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311302",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5464594,
+                    22.2035771
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311303",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.549244,
+                    22.2102369
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311304",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5499319,
+                    22.1920131
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311305",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5487804,
+                    22.2129982
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311308",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "工銀澳門 ICBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5415621,
+                    22.191993400000005
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311309",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "工銀澳門 ICBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5577198,
+                    22.1588113
+                ]
+            },
+            "properties": {
+                "osm_id": "6218311311",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "工銀澳門 ICBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5548352,
+                    22.157790700000003
+                ]
+            },
+            "properties": {
+                "osm_id": "6218833924",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "工銀澳門 ICBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5378836,
+                    22.1977886
+                ]
+            },
+            "properties": {
+                "osm_id": "6218833925",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5413128,
+                    22.1945657
+                ]
+            },
+            "properties": {
+                "osm_id": "6218833926",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55610920000001,
+                    22.2078977
+                ]
+            },
+            "properties": {
+                "osm_id": "6218833927",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5493714,
+                    22.2108576
+                ]
+            },
+            "properties": {
+                "osm_id": "6218833928",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5446235,
+                    22.2094451
+                ]
+            },
+            "properties": {
+                "osm_id": "6218833929",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5403897,
+                    22.1928496
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106925",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國建設銀行 Banco de Construção da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5544902,
+                    22.1569315
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106926",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國建設銀行 Banco de Construção da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5481404,
+                    22.2020655
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106927",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國建設銀行 Banco de Construção da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5490772,
+                    22.2087667
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106928",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國建設銀行 Banco de Construção da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5449732,
+                    22.2025555
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106929",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國建設銀行 Banco de Construção da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5419855,
+                    22.2064898
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106930",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國建設銀行 Banco de Construção da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5475318,
+                    22.2132483
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106931",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門商業銀行 Banco Comercial de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5355036,
+                    22.193597100000005
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106932",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門商業銀行Banco Comercial de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.557251,
+                    22.1572205
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106933",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門商業銀行 Banco Comercial de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.553061,
+                    22.2081304
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106934",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門商業銀行 Banco Comercial de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5480846,
+                    22.2027411
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106935",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門商業銀行 Banco Comercial de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5423897,
+                    22.2040582
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106936",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門商業銀行 Banco Comercial de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5493766,
+                    22.21096
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106937",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門商業銀行 Banco Comercial de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55110250000001,
+                    22.1182947
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106938",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門商業銀行Banco Comercial de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5407065,
+                    22.1951529
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106939",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門商業銀行 Banco Comercial de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5398724,
+                    22.1950563
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106940",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門商業銀行 Banco Comercial de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.546169,
+                    22.2027822
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106941",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門國際銀行 Banco Luso Internacional"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54745770000001,
+                    22.2127312
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106942",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門國際銀行 Banco Luso Internacional"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5549126,
+                    22.1573296
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106943",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門國際銀行 Banco Luso Internacional"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5571302,
+                    22.209019900000005
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106944",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門國際銀行 Banco Luso Internacional"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5575588,
+                    22.1583082
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106945",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門國際銀行 Banco Luso Internacional"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5447695,
+                    22.2050352
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106948",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門國際銀行 Banco Luso Internacional"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5495006,
+                    22.2103373
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106950",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門國際銀行 Banco Luso Internacional"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5433305,
+                    22.2085153
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106952",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門國際銀行 Banco Luso Internacional"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54774540000001,
+                    22.2133796
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106953",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "華僑銀行 Banco OCBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5342821,
+                    22.1916984
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106954",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "華僑銀行 Banco OCBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5509798,
+                    22.2125039
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106955",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "華僑銀行 Banco OCBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5451779,
+                    22.2043918
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106956",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "華僑銀行 Banco OCBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5483238,
+                    22.202976100000004
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106957",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "華僑銀行 Banco OCBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55021520000001,
+                    22.2100112
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106959",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "華僑銀行 Banco OCBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.551073,
+                    22.1894402
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106960",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "華僑永亨銀行 Banco OCBC Weng Hang"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5452855,
+                    22.202185
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106961",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "華僑銀行 Banco OCBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5442576,
+                    22.2105751
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106962",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "華僑銀行 Banco OCBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5391044,
+                    22.1938849
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106963",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "華僑銀行 Banco OCBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5507932,
+                    22.2111838
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106965",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "滙業銀行 Banco Delta Ásia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5365869,
+                    22.1900381
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106966",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "滙業銀行 Banco Delta Ásia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5451736,
+                    22.2038484
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106967",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "滙業銀行 Banco Delta Ásia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5461941,
+                    22.1975641
+                ]
+            },
+            "properties": {
+                "osm_id": "6219106968",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "滙業銀行 Banco Delta Ásia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5538863,
+                    22.1607873
+                ]
+            },
+            "properties": {
+                "osm_id": "7654219755",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.557826,
+                    22.2112
+                ]
+            },
+            "properties": {
+                "osm_id": "7657990186",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54293720000001,
+                    22.1898594
+                ]
+            },
+            "properties": {
+                "osm_id": "7658892841",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5603583,
+                    22.1312735
+                ]
+            },
+            "properties": {
+                "osm_id": "8092872332",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55057850000001,
+                    22.2063309
+                ]
+            },
+            "properties": {
+                "osm_id": "8720352336",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5439191,
+                    22.1945667
+                ]
+            },
+            "properties": {
+                "osm_id": "8720392201",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "滙業銀行 Banco Delta Asia S.A"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.556583,
+                    22.2105498
+                ]
+            },
+            "properties": {
+                "osm_id": "8795014602",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國建設銀行 Banco de Construção da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5567144,
+                    22.2106292
+                ]
+            },
+            "properties": {
+                "osm_id": "8795014604",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "立橋銀行 Well Link Bank"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5459242,
+                    22.1335258
+                ]
+            },
+            "properties": {
+                "osm_id": "11162232236",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大西洋銀行服務中心 BNU Service Center"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.540064,
+                    22.1924725
+                ]
+            },
+            "properties": {
+                "osm_id": "11259031638",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "BDO Remittance Company"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5414122,
+                    22.193995
+                ]
+            },
+            "properties": {
+                "osm_id": "11259042537",
+                "code": 2601,
+                "fclass": "bank",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5445269,
+                    22.1243195
+                ]
+            },
+            "properties": {
+                "osm_id": "11365426820",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Tai Fung Bank"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5563507,
+                    22.2106826
+                ]
+            },
+            "properties": {
+                "osm_id": "11617795035",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "工銀澳門 ICBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5564954,
+                    22.2123727
+                ]
+            },
+            "properties": {
+                "osm_id": "11617795041",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5520383,
+                    22.1873744
+                ]
+            },
+            "properties": {
+                "osm_id": "11617795042",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5530937,
+                    22.1874701
+                ]
+            },
+            "properties": {
+                "osm_id": "11617795043",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5529381,
+                    22.1877904
+                ]
+            },
+            "properties": {
+                "osm_id": "11617795044",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國建設銀行 Banco de Construção da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54881960000002,
+                    22.1922497
+                ]
+            },
+            "properties": {
+                "osm_id": "11617795047",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門國際銀行 Banco Luso Internacional"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5578185,
+                    22.1572953
+                ]
+            },
+            "properties": {
+                "osm_id": "11617795064",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大西洋銀行 Banco Nacional Ultramarino"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5399289,
+                    22.1905578
+                ]
+            },
+            "properties": {
+                "osm_id": "11617815967",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "工銀澳門 ICBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5408502,
+                    22.1924577
+                ]
+            },
+            "properties": {
+                "osm_id": "11617815968",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "大西洋銀行 Banco Nacional Ultramarino"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5476174,
+                    22.2036766
+                ]
+            },
+            "properties": {
+                "osm_id": "11617832169",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "工銀澳門 ICBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5524588,
+                    22.206582
+                ]
+            },
+            "properties": {
+                "osm_id": "11617832171",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "工銀澳門 ICBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5419461,
+                    22.18943
+                ]
+            },
+            "properties": {
+                "osm_id": "11621187194",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "第一商業銀行 (澳門分行) Banco Comercial Primeiro, Sucursal de Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54031,
+                    22.1926239
+                ]
+            },
+            "properties": {
+                "osm_id": "11621187195",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "恒生銀行 Hang Seng Bank"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5438044,
+                    22.2060877
+                ]
+            },
+            "properties": {
+                "osm_id": "11641368240",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "工銀澳門 ICBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54310440000002,
+                    22.2067197
+                ]
+            },
+            "properties": {
+                "osm_id": "11641368241",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "立橋銀行 Well Link Bank"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5421643,
+                    22.1895389
+                ]
+            },
+            "properties": {
+                "osm_id": "11658498066",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "立橋銀行 Well Link Bank"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5421536,
+                    22.1893626
+                ]
+            },
+            "properties": {
+                "osm_id": "11658498067",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "永豐銀行 (澳門分行) Bank Sinopac, Macau Branch"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5490523,
+                    22.1914165
+                ]
+            },
+            "properties": {
+                "osm_id": "11658498068",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "渣打银行"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5499064,
+                    22.1895705
+                ]
+            },
+            "properties": {
+                "osm_id": "11663172449",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "立橋銀行 Well Link Bank"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54611630000001,
+                    22.2038762
+                ]
+            },
+            "properties": {
+                "osm_id": "11672479986",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "立橋銀行 Well Link Bank"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5439679,
+                    22.2061323
+                ]
+            },
+            "properties": {
+                "osm_id": "11672479988",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門華人銀行"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5477544,
+                    22.2024317
+                ]
+            },
+            "properties": {
+                "osm_id": "11741694633",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "工銀澳門 ICBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5486589,
+                    22.2015018
+                ]
+            },
+            "properties": {
+                "osm_id": "11775137072",
+                "code": 2601,
+                "fclass": "bank",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.566897,
+                    22.1520037
+                ]
+            },
+            "properties": {
+                "osm_id": "11822095651",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5698984,
+                    22.1520832
+                ]
+            },
+            "properties": {
+                "osm_id": "11822095652",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門發展銀行 Macao Development Bank"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5604691,
+                    22.1312701
+                ]
+            },
+            "properties": {
+                "osm_id": "11822102999",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門發展銀行 Macao Development Bank"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5521315,
+                    22.1871499
+                ]
+            },
+            "properties": {
+                "osm_id": "11822103000",
+                "code": 2601,
+                "fclass": "bank",
+                "name": "澳門發展銀行 Macao Development Bank"
+            }
+        }
+    ]
+}

@@ -1,0 +1,53 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55826,
+                    22.1587792
+                ]
+            },
+            "properties": {
+                "osm_id": "3390802786",
+                "code": 2525,
+                "fclass": "mobile_phone_shop",
+                "name": "中國電信 (澳門) China Telecom (Macau)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5511742,
+                    22.1891182
+                ]
+            },
+            "properties": {
+                "osm_id": "4833567975",
+                "code": 2525,
+                "fclass": "mobile_phone_shop",
+                "name": "Mong Tin Telecom"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5499288,
+                    22.201233
+                ]
+            },
+            "properties": {
+                "osm_id": "6365579353",
+                "code": 2525,
+                "fclass": "mobile_phone_shop",
+                "name": "Meng Ho"
+            }
+        }
+    ]
+}

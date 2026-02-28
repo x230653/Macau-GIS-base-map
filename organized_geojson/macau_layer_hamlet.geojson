@@ -1,0 +1,124 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5562624,
+                    22.1194447
+                ]
+            },
+            "properties": {
+                "osm_id": "3124432693",
+                "code": 1004,
+                "fclass": "hamlet",
+                "population": 0,
+                "name": "平民村 Bairro das Missões"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5521171,
+                    22.118336
+                ]
+            },
+            "properties": {
+                "osm_id": "3124432710",
+                "code": 1004,
+                "fclass": "hamlet",
+                "population": 0,
+                "name": "田畔村 Povoação de Campo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5526173,
+                    22.1213257
+                ]
+            },
+            "properties": {
+                "osm_id": "3124448548",
+                "code": 1004,
+                "fclass": "hamlet",
+                "population": 0,
+                "name": "荔枝碗村 Povoação de Lai Chi Vun"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.57484210000001,
+                    22.1254977
+                ]
+            },
+            "properties": {
+                "osm_id": "7626553080",
+                "code": 1004,
+                "fclass": "hamlet",
+                "population": 0,
+                "name": "阿婆秧 A Po Ioeng"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5893062,
+                    22.1315526
+                ]
+            },
+            "properties": {
+                "osm_id": "8720481650",
+                "code": 1004,
+                "fclass": "hamlet",
+                "population": 0,
+                "name": "聖母村  Vila Nossa Senhora"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5577407,
+                    22.154647400000005
+                ]
+            },
+            "properties": {
+                "osm_id": "8868174522",
+                "code": 1004,
+                "fclass": "hamlet",
+                "population": 0,
+                "name": "松樹尾 Chun Su Mei"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5564535,
+                    22.1570752
+                ]
+            },
+            "properties": {
+                "osm_id": "8868215500",
+                "code": 1004,
+                "fclass": "hamlet",
+                "population": 0,
+                "name": "花城 Cidade das Flores"
+            }
+        }
+    ]
+}

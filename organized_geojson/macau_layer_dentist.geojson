@@ -1,0 +1,53 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.551432,
+                    22.201415
+                ]
+            },
+            "properties": {
+                "osm_id": "4831313046",
+                "code": 2121,
+                "fclass": "dentist",
+                "name": "恒健（澳門）牙科醫療中心 Health & Care (Macau) Dental Centre"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5609923,
+                    22.1580568
+                ]
+            },
+            "properties": {
+                "osm_id": "4835191846",
+                "code": 2121,
+                "fclass": "dentist",
+                "name": "American Dental"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5531705,
+                    22.1603953
+                ]
+            },
+            "properties": {
+                "osm_id": "9246351534",
+                "code": 2121,
+                "fclass": "dentist",
+                "name": "齒康牙科中心 We Care Dental Center"
+            }
+        }
+    ]
+}

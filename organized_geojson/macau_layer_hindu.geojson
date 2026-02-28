@@ -1,0 +1,21 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.551096,
+                    22.1571505
+                ]
+            },
+            "properties": {
+                "osm_id": "3100104704",
+                "code": 3500,
+                "fclass": "hindu",
+                "name": "四面佛 O Buda de Quatro Faces"
+            }
+        }
+    ]
+}

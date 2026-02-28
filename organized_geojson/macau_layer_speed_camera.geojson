@@ -1,0 +1,581 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5337749,
+                    22.1769902
+                ]
+            },
+            "properties": {
+                "osm_id": "594810750",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5642773,
+                    22.1132399
+                ]
+            },
+            "properties": {
+                "osm_id": "1420802112",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5619811,
+                    22.1996526
+                ]
+            },
+            "properties": {
+                "osm_id": "1448258724",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5482972,
+                    22.1641308
+                ]
+            },
+            "properties": {
+                "osm_id": "1515996986",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5355402,
+                    22.1738178
+                ]
+            },
+            "properties": {
+                "osm_id": "1758263318",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5359001,
+                    22.1797676
+                ]
+            },
+            "properties": {
+                "osm_id": "1846250184",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5515555,
+                    22.1951246
+                ]
+            },
+            "properties": {
+                "osm_id": "1867311214",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5666232,
+                    22.120982
+                ]
+            },
+            "properties": {
+                "osm_id": "1941039471",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5686256,
+                    22.1219088
+                ]
+            },
+            "properties": {
+                "osm_id": "1941039475",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5465854,
+                    22.1276329
+                ]
+            },
+            "properties": {
+                "osm_id": "2683226275",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.538915,
+                    22.1671623
+                ]
+            },
+            "properties": {
+                "osm_id": "2926151005",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5343402,
+                    22.1841066
+                ]
+            },
+            "properties": {
+                "osm_id": "2926151006",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.544697,
+                    22.1532104
+                ]
+            },
+            "properties": {
+                "osm_id": "2927159312",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5447816,
+                    22.1532989
+                ]
+            },
+            "properties": {
+                "osm_id": "2927159313",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5468901,
+                    22.1734216
+                ]
+            },
+            "properties": {
+                "osm_id": "2932762615",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5447481,
+                    22.1830123
+                ]
+            },
+            "properties": {
+                "osm_id": "2932762617",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5494516,
+                    22.133182100000003
+                ]
+            },
+            "properties": {
+                "osm_id": "3005525998",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5494316,
+                    22.1333212
+                ]
+            },
+            "properties": {
+                "osm_id": "3007408038",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5514461,
+                    22.1951876
+                ]
+            },
+            "properties": {
+                "osm_id": "3016309203",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5629004,
+                    22.1506892
+                ]
+            },
+            "properties": {
+                "osm_id": "3296513989",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.57464160000002,
+                    22.1263963
+                ]
+            },
+            "properties": {
+                "osm_id": "3533787523",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5586521,
+                    22.1281028
+                ]
+            },
+            "properties": {
+                "osm_id": "3533787524",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5585576,
+                    22.128116
+                ]
+            },
+            "properties": {
+                "osm_id": "3533787525",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5523932,
+                    22.137098
+                ]
+            },
+            "properties": {
+                "osm_id": "3533787526",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5524832,
+                    22.1370983
+                ]
+            },
+            "properties": {
+                "osm_id": "3533787527",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.564657,
+                    22.1517866
+                ]
+            },
+            "properties": {
+                "osm_id": "3533787529",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5651038,
+                    22.1522159
+                ]
+            },
+            "properties": {
+                "osm_id": "3533787530",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5466923,
+                    22.1276309
+                ]
+            },
+            "properties": {
+                "osm_id": "4352709952",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5381999,
+                    22.1892558
+                ]
+            },
+            "properties": {
+                "osm_id": "6700084295",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5384426,
+                    22.1895575
+                ]
+            },
+            "properties": {
+                "osm_id": "6700084296",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5385572,
+                    22.1895285
+                ]
+            },
+            "properties": {
+                "osm_id": "6700084297",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5514998,
+                    22.1951557
+                ]
+            },
+            "properties": {
+                "osm_id": "9516563107",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56114690000001,
+                    22.2042917
+                ]
+            },
+            "properties": {
+                "osm_id": "10839721760",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5610194,
+                    22.1502799
+                ]
+            },
+            "properties": {
+                "osm_id": "10839787507",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5654993,
+                    22.1647307
+                ]
+            },
+            "properties": {
+                "osm_id": "11081106007",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5707005,
+                    22.1639939
+                ]
+            },
+            "properties": {
+                "osm_id": "11081106008",
+                "code": 5208,
+                "fclass": "speed_camera",
+                "name": ""
+            }
+        }
+    ]
+}

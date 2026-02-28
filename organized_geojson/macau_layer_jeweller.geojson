@@ -1,0 +1,755 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5461815,
+                    22.2013426
+                ]
+            },
+            "properties": {
+                "osm_id": "4213663596",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "純銀坊翡翠珠寶"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5463568,
+                    22.203257900000004
+                ]
+            },
+            "properties": {
+                "osm_id": "4816663681",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "Ouriveraria Kam Pou"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5455851,
+                    22.2020726
+                ]
+            },
+            "properties": {
+                "osm_id": "4816701709",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5492495,
+                    22.2091125
+                ]
+            },
+            "properties": {
+                "osm_id": "4818526735",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.549004,
+                    22.209698
+                ]
+            },
+            "properties": {
+                "osm_id": "4818550662",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "Sun Tai Va"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5465331,
+                    22.203457
+                ]
+            },
+            "properties": {
+                "osm_id": "4820606332",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "英皇珠寶金行"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5465637,
+                    22.2034297
+                ]
+            },
+            "properties": {
+                "osm_id": "4820606333",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "帝邦金鋪"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5466046,
+                    22.2033961
+                ]
+            },
+            "properties": {
+                "osm_id": "4820606334",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5468341,
+                    22.2031893
+                ]
+            },
+            "properties": {
+                "osm_id": "4820606339",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "Ring Master"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.545242,
+                    22.2046404
+                ]
+            },
+            "properties": {
+                "osm_id": "4820676131",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "Fu Yun Ourivesaria"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5405371,
+                    22.192491100000005
+                ]
+            },
+            "properties": {
+                "osm_id": "4828853096",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "六福珠寶 Lukfook Jewellery"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5401078,
+                    22.1929416
+                ]
+            },
+            "properties": {
+                "osm_id": "4828853099",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "Tai Fook"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5400473,
+                    22.1929725
+                ]
+            },
+            "properties": {
+                "osm_id": "4828853101",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "六福珠寶 Lukfook Jewellery"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5388834,
+                    22.1941328
+                ]
+            },
+            "properties": {
+                "osm_id": "4828853117",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.538568,
+                    22.1944378
+                ]
+            },
+            "properties": {
+                "osm_id": "4828861325",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53835610000002,
+                    22.1946241
+                ]
+            },
+            "properties": {
+                "osm_id": "4828861331",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "Outivesaria Tai Loi"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5381063,
+                    22.1948802
+                ]
+            },
+            "properties": {
+                "osm_id": "4828861333",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "Prosperity"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53857390000002,
+                    22.194569
+                ]
+            },
+            "properties": {
+                "osm_id": "4829052060",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "周大福 Chow Tai Fook"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.538257,
+                    22.1948561
+                ]
+            },
+            "properties": {
+                "osm_id": "4829052074",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "Princess Gold Jewellery"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5447679,
+                    22.1904155
+                ]
+            },
+            "properties": {
+                "osm_id": "4829288261",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5492187,
+                    22.1885127
+                ]
+            },
+            "properties": {
+                "osm_id": "4831638603",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "King One"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5482323,
+                    22.1912871
+                ]
+            },
+            "properties": {
+                "osm_id": "4831674474",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "周大福 Chow Tai Fook"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5482693,
+                    22.1911746
+                ]
+            },
+            "properties": {
+                "osm_id": "4831674475",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "Jaquet Droz"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54650490000002,
+                    22.188852700000005
+                ]
+            },
+            "properties": {
+                "osm_id": "11264930427",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "Tiffany & Company"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5459014,
+                    22.1877028
+                ]
+            },
+            "properties": {
+                "osm_id": "11264930431",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "Chaumet"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5464513,
+                    22.1889917
+                ]
+            },
+            "properties": {
+                "osm_id": "11264930433",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "Piaget"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5560153,
+                    22.190433
+                ]
+            },
+            "properties": {
+                "osm_id": "11658779769",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "周大福 Chow Tai Fook"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5420343,
+                    22.1913817
+                ]
+            },
+            "properties": {
+                "osm_id": "11658779770",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "六福珠寶 Lukfook Jewellery"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5418291,
+                    22.1912203
+                ]
+            },
+            "properties": {
+                "osm_id": "11658779771",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "六福珠寶 Lukfook Jewellery"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5413691,
+                    22.1919989
+                ]
+            },
+            "properties": {
+                "osm_id": "11658779772",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "六福珠寶 Lukfook Jewellery"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5414884,
+                    22.1918747
+                ]
+            },
+            "properties": {
+                "osm_id": "11658779773",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "周大福 Chow Tai Fook"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5405175,
+                    22.1927353
+                ]
+            },
+            "properties": {
+                "osm_id": "11658779774",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "六福珠寶 Lukfook Jewellery"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.541707,
+                    22.1916847
+                ]
+            },
+            "properties": {
+                "osm_id": "11658779775",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "周生生 Chow Sang Sang"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5399971,
+                    22.1930221
+                ]
+            },
+            "properties": {
+                "osm_id": "11658779776",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "周生生 Chow Sang Sang"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5404893,
+                    22.1927638
+                ]
+            },
+            "properties": {
+                "osm_id": "11658779777",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "周大福 Chow Tai Fook"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5412122,
+                    22.1918474
+                ]
+            },
+            "properties": {
+                "osm_id": "11658779778",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "周大福 Chow Tai Fook"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5419162,
+                    22.1914761
+                ]
+            },
+            "properties": {
+                "osm_id": "11658779779",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "周大福 Chow Tai Fook"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.541593,
+                    22.1917779
+                ]
+            },
+            "properties": {
+                "osm_id": "11658779780",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "周大福 Chow Tai Fook"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5421523,
+                    22.191491
+                ]
+            },
+            "properties": {
+                "osm_id": "11658779781",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "周大福 Chow Tai Fook"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5401205,
+                    22.1928905
+                ]
+            },
+            "properties": {
+                "osm_id": "11658779782",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "周大福 Chow Tai Fook"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5398711,
+                    22.1931301
+                ]
+            },
+            "properties": {
+                "osm_id": "11658779783",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "周大福 Chow Tai Fook"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5406341,
+                    22.195225
+                ]
+            },
+            "properties": {
+                "osm_id": "11658779784",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "六福珠寶 Lukfook Jewellery"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5434382,
+                    22.1906956
+                ]
+            },
+            "properties": {
+                "osm_id": "11663172448",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "六福珠寶 Lukfook Jewellery"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5468677,
+                    22.2027791
+                ]
+            },
+            "properties": {
+                "osm_id": "12703960271",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "謝利源金鋪（總店）"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5384511,
+                    22.1946265,
+                    113.5386009,
+                    22.1947503
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5384511,
+                            22.1946629
+                        ],
+                        [
+                            113.5385699,
+                            22.1947503
+                        ],
+                        [
+                            113.5386009,
+                            22.1947164
+                        ],
+                        [
+                            113.5385852,
+                            22.1947041
+                        ],
+                        [
+                            113.5384858,
+                            22.1946265
+                        ],
+                        [
+                            113.5384511,
+                            22.1946629
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "490717780",
+                "code": 2520,
+                "fclass": "jeweller",
+                "name": "勝昌商業大廈 Edifício Comercial Seng Cheong"
+            }
+        }
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55133680000002,
+                    22.1163641
+                ]
+            },
+            "properties": {
+                "osm_id": "247813834",
+                "code": 1003,
+                "fclass": "village",
+                "population": 0,
+                "name": "路環村 Vila de Coloane"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5813597,
+                    22.1325029
+                ]
+            },
+            "properties": {
+                "osm_id": "2379101669",
+                "code": 1003,
+                "fclass": "village",
+                "population": 0,
+                "name": "九澳村 Povoação Ká Hó"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5666915,
+                    22.1191522
+                ]
+            },
+            "properties": {
+                "osm_id": "2803009937",
+                "code": 1003,
+                "fclass": "village",
+                "population": 0,
+                "name": "黑沙村 Povoação Hác Sá"
+            }
+        }
+    ]
+}

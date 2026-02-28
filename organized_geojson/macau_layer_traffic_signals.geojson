@@ -1,0 +1,5237 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5631985,
+                    22.197843900000002
+                ]
+            },
+            "properties": {
+                "osm_id": "518263788",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5687618,
+                    22.1555239
+                ]
+            },
+            "properties": {
+                "osm_id": "594811096",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5698271,
+                    22.155662
+                ]
+            },
+            "properties": {
+                "osm_id": "594811128",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5557225,
+                    22.1257656
+                ]
+            },
+            "properties": {
+                "osm_id": "1242931223",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5463822,
+                    22.197692300000003
+                ]
+            },
+            "properties": {
+                "osm_id": "1449239318",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5473435,
+                    22.1989377
+                ]
+            },
+            "properties": {
+                "osm_id": "1523899367",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5488643,
+                    22.210059
+                ]
+            },
+            "properties": {
+                "osm_id": "1523899601",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54782620000002,
+                    22.1995631
+                ]
+            },
+            "properties": {
+                "osm_id": "1536439969",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5539146,
+                    22.2055219
+                ]
+            },
+            "properties": {
+                "osm_id": "1540314471",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5470578,
+                    22.2027972
+                ]
+            },
+            "properties": {
+                "osm_id": "1686120959",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54839280000002,
+                    22.1989536
+                ]
+            },
+            "properties": {
+                "osm_id": "1725757016",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5479702,
+                    22.1985242
+                ]
+            },
+            "properties": {
+                "osm_id": "1725757027",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54998620000002,
+                    22.2003437
+                ]
+            },
+            "properties": {
+                "osm_id": "1725757052",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5426633,
+                    22.2040875
+                ]
+            },
+            "properties": {
+                "osm_id": "1725757058",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5385165,
+                    22.189460600000004
+                ]
+            },
+            "properties": {
+                "osm_id": "1791209484",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53963520000002,
+                    22.193466900000004
+                ]
+            },
+            "properties": {
+                "osm_id": "1793358325",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5380814,
+                    22.2026216
+                ]
+            },
+            "properties": {
+                "osm_id": "1809540489",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5458511,
+                    22.2074368
+                ]
+            },
+            "properties": {
+                "osm_id": "1809540513",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5381798,
+                    22.202457900000002
+                ]
+            },
+            "properties": {
+                "osm_id": "1811547121",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5507517,
+                    22.2033583
+                ]
+            },
+            "properties": {
+                "osm_id": "1832026502",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5479473,
+                    22.2038567
+                ]
+            },
+            "properties": {
+                "osm_id": "1832146671",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53905530000002,
+                    22.190507
+                ]
+            },
+            "properties": {
+                "osm_id": "1844682737",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5539969,
+                    22.2054533
+                ]
+            },
+            "properties": {
+                "osm_id": "1846097123",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5517852,
+                    22.2072932
+                ]
+            },
+            "properties": {
+                "osm_id": "1846189965",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5384136,
+                    22.1895099
+                ]
+            },
+            "properties": {
+                "osm_id": "1846720623",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5394344,
+                    22.190991
+                ]
+            },
+            "properties": {
+                "osm_id": "1846784975",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5592123,
+                    22.2110923
+                ]
+            },
+            "properties": {
+                "osm_id": "1888022468",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5599409,
+                    22.210926300000004
+                ]
+            },
+            "properties": {
+                "osm_id": "1888022482",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5497023,
+                    22.2125963
+                ]
+            },
+            "properties": {
+                "osm_id": "1888279345",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5497948,
+                    22.2132057
+                ]
+            },
+            "properties": {
+                "osm_id": "1888339010",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.549682,
+                    22.2087164
+                ]
+            },
+            "properties": {
+                "osm_id": "1936887931",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5510956,
+                    22.2078692
+                ]
+            },
+            "properties": {
+                "osm_id": "1936887997",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5574703,
+                    22.2112659
+                ]
+            },
+            "properties": {
+                "osm_id": "1938030201",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5511043,
+                    22.2012525
+                ]
+            },
+            "properties": {
+                "osm_id": "1938088886",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5498983,
+                    22.2022476
+                ]
+            },
+            "properties": {
+                "osm_id": "1938088906",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5470009,
+                    22.2028476
+                ]
+            },
+            "properties": {
+                "osm_id": "1938088908",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5478891,
+                    22.2039055
+                ]
+            },
+            "properties": {
+                "osm_id": "1938088909",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5451547,
+                    22.206161700000003
+                ]
+            },
+            "properties": {
+                "osm_id": "1938088913",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5458984,
+                    22.2073889
+                ]
+            },
+            "properties": {
+                "osm_id": "1938088914",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5480971,
+                    22.2018763
+                ]
+            },
+            "properties": {
+                "osm_id": "1938179570",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54267440000001,
+                    22.2040139
+                ]
+            },
+            "properties": {
+                "osm_id": "1938179572",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54960120000001,
+                    22.2042969
+                ]
+            },
+            "properties": {
+                "osm_id": "1938179573",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55830740000002,
+                    22.1497942
+                ]
+            },
+            "properties": {
+                "osm_id": "1941536992",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5492489,
+                    22.186018
+                ]
+            },
+            "properties": {
+                "osm_id": "1942291748",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5513897,
+                    22.1865913
+                ]
+            },
+            "properties": {
+                "osm_id": "1942291750",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.547592,
+                    22.1992657
+                ]
+            },
+            "properties": {
+                "osm_id": "1942779519",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5498494,
+                    22.202184
+                ]
+            },
+            "properties": {
+                "osm_id": "1942810195",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5478963,
+                    22.2037959
+                ]
+            },
+            "properties": {
+                "osm_id": "1942810198",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5478376,
+                    22.203844300000004
+                ]
+            },
+            "properties": {
+                "osm_id": "1942810199",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54511290000002,
+                    22.2060929
+                ]
+            },
+            "properties": {
+                "osm_id": "1942810208",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5450555,
+                    22.2061263
+                ]
+            },
+            "properties": {
+                "osm_id": "1942810209",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5485477,
+                    22.2004976
+                ]
+            },
+            "properties": {
+                "osm_id": "1944086408",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5489965,
+                    22.201079
+                ]
+            },
+            "properties": {
+                "osm_id": "1944086424",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5490614,
+                    22.2011631
+                ]
+            },
+            "properties": {
+                "osm_id": "1944086425",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5481808,
+                    22.2019438
+                ]
+            },
+            "properties": {
+                "osm_id": "1944086446",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.547126,
+                    22.2028784
+                ]
+            },
+            "properties": {
+                "osm_id": "1944086454",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54706910000002,
+                    22.2029288
+                ]
+            },
+            "properties": {
+                "osm_id": "1944086459",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5483383,
+                    22.2111502
+                ]
+            },
+            "properties": {
+                "osm_id": "1944566041",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5639332,
+                    22.148345700000004
+                ]
+            },
+            "properties": {
+                "osm_id": "1948626166",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5406831,
+                    22.1924683
+                ]
+            },
+            "properties": {
+                "osm_id": "2027471668",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.541564,
+                    22.1926392
+                ]
+            },
+            "properties": {
+                "osm_id": "2027517144",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5623478,
+                    22.1592276
+                ]
+            },
+            "properties": {
+                "osm_id": "2071288176",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5379784,
+                    22.189351
+                ]
+            },
+            "properties": {
+                "osm_id": "2168772483",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5586848,
+                    22.129068
+                ]
+            },
+            "properties": {
+                "osm_id": "2271381998",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5637156,
+                    22.1471965
+                ]
+            },
+            "properties": {
+                "osm_id": "2484892220",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5638436,
+                    22.1478923
+                ]
+            },
+            "properties": {
+                "osm_id": "2484892226",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5621356,
+                    22.1593216
+                ]
+            },
+            "properties": {
+                "osm_id": "2514840816",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5493889,
+                    22.1857006
+                ]
+            },
+            "properties": {
+                "osm_id": "2917006396",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54715070000002,
+                    22.1901793
+                ]
+            },
+            "properties": {
+                "osm_id": "2917006405",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54128040000002,
+                    22.1906433
+                ]
+            },
+            "properties": {
+                "osm_id": "2917006406",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5631273,
+                    22.1289285
+                ]
+            },
+            "properties": {
+                "osm_id": "2943809633",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56277560000001,
+                    22.1290042
+                ]
+            },
+            "properties": {
+                "osm_id": "2943809645",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5629807,
+                    22.1291335
+                ]
+            },
+            "properties": {
+                "osm_id": "2943809665",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.558758,
+                    22.1293198
+                ]
+            },
+            "properties": {
+                "osm_id": "2943809677",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5628981,
+                    22.130365500000003
+                ]
+            },
+            "properties": {
+                "osm_id": "2943809725",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5631112,
+                    22.1304775
+                ]
+            },
+            "properties": {
+                "osm_id": "2943809853",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5627751,
+                    22.1305533
+                ]
+            },
+            "properties": {
+                "osm_id": "2943809872",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5629805,
+                    22.130706
+                ]
+            },
+            "properties": {
+                "osm_id": "2943809881",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5610007,
+                    22.130449
+                ]
+            },
+            "properties": {
+                "osm_id": "2950692678",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5611391,
+                    22.1304773
+                ]
+            },
+            "properties": {
+                "osm_id": "2950692682",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5609213,
+                    22.130553
+                ]
+            },
+            "properties": {
+                "osm_id": "2950692687",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5610837,
+                    22.1305939
+                ]
+            },
+            "properties": {
+                "osm_id": "2950692688",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5691641,
+                    22.1551014
+                ]
+            },
+            "properties": {
+                "osm_id": "2992378631",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5621848,
+                    22.1590988
+                ]
+            },
+            "properties": {
+                "osm_id": "2992379140",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5376622,
+                    22.1866454
+                ]
+            },
+            "properties": {
+                "osm_id": "2992379511",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5421394,
+                    22.1910143
+                ]
+            },
+            "properties": {
+                "osm_id": "3005526054",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5419416,
+                    22.191095
+                ]
+            },
+            "properties": {
+                "osm_id": "3005526056",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54221910000001,
+                    22.1912978
+                ]
+            },
+            "properties": {
+                "osm_id": "3005526060",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.541932,
+                    22.1913371
+                ]
+            },
+            "properties": {
+                "osm_id": "3005526061",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5433752,
+                    22.1924626
+                ]
+            },
+            "properties": {
+                "osm_id": "3005526080",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5434491,
+                    22.1897646
+                ]
+            },
+            "properties": {
+                "osm_id": "3007408120",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5435289,
+                    22.189979800000003
+                ]
+            },
+            "properties": {
+                "osm_id": "3007408121",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5432573,
+                    22.1901249
+                ]
+            },
+            "properties": {
+                "osm_id": "3007408122",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5556691,
+                    22.125828
+                ]
+            },
+            "properties": {
+                "osm_id": "3016306600",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5375906,
+                    22.1856815
+                ]
+            },
+            "properties": {
+                "osm_id": "3016308373",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5377262,
+                    22.1858734
+                ]
+            },
+            "properties": {
+                "osm_id": "3016308390",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53766090000002,
+                    22.1859209
+                ]
+            },
+            "properties": {
+                "osm_id": "3016308400",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5375894,
+                    22.1863794
+                ]
+            },
+            "properties": {
+                "osm_id": "3016308428",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53749130000001,
+                    22.1864316
+                ]
+            },
+            "properties": {
+                "osm_id": "3016308431",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5513144,
+                    22.186601300000003
+                ]
+            },
+            "properties": {
+                "osm_id": "3016308739",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5519154,
+                    22.1868282
+                ]
+            },
+            "properties": {
+                "osm_id": "3016308751",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5519888,
+                    22.1870015
+                ]
+            },
+            "properties": {
+                "osm_id": "3016308763",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53823310000001,
+                    22.1893185
+                ]
+            },
+            "properties": {
+                "osm_id": "3016308845",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5386115,
+                    22.1899567
+                ]
+            },
+            "properties": {
+                "osm_id": "3016308885",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5388494,
+                    22.189959100000003
+                ]
+            },
+            "properties": {
+                "osm_id": "3016308887",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5386303,
+                    22.190062
+                ]
+            },
+            "properties": {
+                "osm_id": "3016308901",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5392686,
+                    22.1905028
+                ]
+            },
+            "properties": {
+                "osm_id": "3016308926",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5390832,
+                    22.1906406
+                ]
+            },
+            "properties": {
+                "osm_id": "3016308932",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5391501,
+                    22.1906135
+                ]
+            },
+            "properties": {
+                "osm_id": "3016309037",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5413951,
+                    22.1907476
+                ]
+            },
+            "properties": {
+                "osm_id": "3016309043",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.539876,
+                    22.1907865
+                ]
+            },
+            "properties": {
+                "osm_id": "3016309044",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5390154,
+                    22.1908218
+                ]
+            },
+            "properties": {
+                "osm_id": "3016309047",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53998040000002,
+                    22.1908817
+                ]
+            },
+            "properties": {
+                "osm_id": "3016309049",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5389889,
+                    22.190891
+                ]
+            },
+            "properties": {
+                "osm_id": "3016309050",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54089420000001,
+                    22.1921938
+                ]
+            },
+            "properties": {
+                "osm_id": "3016309069",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5531886,
+                    22.196434
+                ]
+            },
+            "properties": {
+                "osm_id": "3016309232",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5531655,
+                    22.196545
+                ]
+            },
+            "properties": {
+                "osm_id": "3016309336",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5599713,
+                    22.2108177
+                ]
+            },
+            "properties": {
+                "osm_id": "3016309387",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56327950000001,
+                    22.1426084
+                ]
+            },
+            "properties": {
+                "osm_id": "3109977951",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.563662,
+                    22.1427038
+                ]
+            },
+            "properties": {
+                "osm_id": "3109977953",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5340965,
+                    22.1915152
+                ]
+            },
+            "properties": {
+                "osm_id": "3109978973",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5344322,
+                    22.1920579
+                ]
+            },
+            "properties": {
+                "osm_id": "3109978977",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5342778,
+                    22.1920367
+                ]
+            },
+            "properties": {
+                "osm_id": "3109978978",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53649550000002,
+                    22.1965799
+                ]
+            },
+            "properties": {
+                "osm_id": "3109978990",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5407377,
+                    22.2048161
+                ]
+            },
+            "properties": {
+                "osm_id": "3109979003",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5441599,
+                    22.2052557
+                ]
+            },
+            "properties": {
+                "osm_id": "3109979027",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54448600000002,
+                    22.2054283
+                ]
+            },
+            "properties": {
+                "osm_id": "3109979263",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.549889,
+                    22.2138266
+                ]
+            },
+            "properties": {
+                "osm_id": "3122224746",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5442323,
+                    22.2123442
+                ]
+            },
+            "properties": {
+                "osm_id": "3160949737",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5437355,
+                    22.2123144
+                ]
+            },
+            "properties": {
+                "osm_id": "3160949738",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5439808,
+                    22.2124966
+                ]
+            },
+            "properties": {
+                "osm_id": "3160949739",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5415479,
+                    22.210938
+                ]
+            },
+            "properties": {
+                "osm_id": "3231330619",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.541097,
+                    22.2109895
+                ]
+            },
+            "properties": {
+                "osm_id": "3231330621",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5415045,
+                    22.2110585
+                ]
+            },
+            "properties": {
+                "osm_id": "3231330622",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56369020000001,
+                    22.1482783
+                ]
+            },
+            "properties": {
+                "osm_id": "3265330701",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5537567,
+                    22.2110395
+                ]
+            },
+            "properties": {
+                "osm_id": "3265331008",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5427173,
+                    22.155776000000003
+                ]
+            },
+            "properties": {
+                "osm_id": "3283791214",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5547275,
+                    22.2063642
+                ]
+            },
+            "properties": {
+                "osm_id": "3355823786",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5549911,
+                    22.2064831
+                ]
+            },
+            "properties": {
+                "osm_id": "3355823787",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5547798,
+                    22.2065283
+                ]
+            },
+            "properties": {
+                "osm_id": "3355823789",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5557002,
+                    22.2073719
+                ]
+            },
+            "properties": {
+                "osm_id": "3355823794",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5559918,
+                    22.2074791
+                ]
+            },
+            "properties": {
+                "osm_id": "3355823797",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5538146,
+                    22.2090672
+                ]
+            },
+            "properties": {
+                "osm_id": "3355823810",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55281160000001,
+                    22.209147
+                ]
+            },
+            "properties": {
+                "osm_id": "3355823813",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5538423,
+                    22.2092039
+                ]
+            },
+            "properties": {
+                "osm_id": "3355823816",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5530012,
+                    22.2092046
+                ]
+            },
+            "properties": {
+                "osm_id": "3355823818",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55296150000001,
+                    22.209366800000005
+                ]
+            },
+            "properties": {
+                "osm_id": "3355823823",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5535297,
+                    22.2109686
+                ]
+            },
+            "properties": {
+                "osm_id": "3355823870",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5536653,
+                    22.2110731
+                ]
+            },
+            "properties": {
+                "osm_id": "3355823889",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5534784,
+                    22.2111053
+                ]
+            },
+            "properties": {
+                "osm_id": "3355823904",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5411233,
+                    22.2048229
+                ]
+            },
+            "properties": {
+                "osm_id": "3618707589",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5633983,
+                    22.1421807
+                ]
+            },
+            "properties": {
+                "osm_id": "3649975796",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5378785,
+                    22.2024732
+                ]
+            },
+            "properties": {
+                "osm_id": "3660397476",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.558925,
+                    22.1292428
+                ]
+            },
+            "properties": {
+                "osm_id": "3710947535",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5557822,
+                    22.1256988
+                ]
+            },
+            "properties": {
+                "osm_id": "3711624977",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5579503,
+                    22.1266441
+                ]
+            },
+            "properties": {
+                "osm_id": "3711625021",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5500968,
+                    22.1942231
+                ]
+            },
+            "properties": {
+                "osm_id": "3836977630",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5527628,
+                    22.1514338
+                ]
+            },
+            "properties": {
+                "osm_id": "3923359531",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5444503,
+                    22.2104518
+                ]
+            },
+            "properties": {
+                "osm_id": "3995136953",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54478860000002,
+                    22.210567
+                ]
+            },
+            "properties": {
+                "osm_id": "3995136955",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5442701,
+                    22.2106264
+                ]
+            },
+            "properties": {
+                "osm_id": "3995137157",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5444975,
+                    22.2107133
+                ]
+            },
+            "properties": {
+                "osm_id": "3995137158",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5365552,
+                    22.1963127
+                ]
+            },
+            "properties": {
+                "osm_id": "4005738725",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5363661,
+                    22.1962652
+                ]
+            },
+            "properties": {
+                "osm_id": "4015840708",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5379556,
+                    22.2023777
+                ]
+            },
+            "properties": {
+                "osm_id": "4019772919",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55666780000001,
+                    22.2084636
+                ]
+            },
+            "properties": {
+                "osm_id": "4045499983",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.539759,
+                    22.2029722
+                ]
+            },
+            "properties": {
+                "osm_id": "4081386310",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5320796,
+                    22.1885403
+                ]
+            },
+            "properties": {
+                "osm_id": "4100191974",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.544326,
+                    22.2052184
+                ]
+            },
+            "properties": {
+                "osm_id": "4100192295",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5412171,
+                    22.2032549
+                ]
+            },
+            "properties": {
+                "osm_id": "4114240983",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5409306,
+                    22.2049356
+                ]
+            },
+            "properties": {
+                "osm_id": "4141391572",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5455145,
+                    22.2041649
+                ]
+            },
+            "properties": {
+                "osm_id": "4208824292",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5454197,
+                    22.2042079
+                ]
+            },
+            "properties": {
+                "osm_id": "4208824293",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5454603,
+                    22.2043544
+                ]
+            },
+            "properties": {
+                "osm_id": "4208824294",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5636271,
+                    22.1470052
+                ]
+            },
+            "properties": {
+                "osm_id": "4237129593",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5638722,
+                    22.1470767
+                ]
+            },
+            "properties": {
+                "osm_id": "4237129605",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5513647,
+                    22.2097248
+                ]
+            },
+            "properties": {
+                "osm_id": "4284895430",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5513221,
+                    22.2098697
+                ]
+            },
+            "properties": {
+                "osm_id": "4284895434",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55053110000001,
+                    22.2098917
+                ]
+            },
+            "properties": {
+                "osm_id": "4284895435",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5506823,
+                    22.209952000000005
+                ]
+            },
+            "properties": {
+                "osm_id": "4284895437",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5494407,
+                    22.210192000000003
+                ]
+            },
+            "properties": {
+                "osm_id": "4284895447",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5493486,
+                    22.2102648
+                ]
+            },
+            "properties": {
+                "osm_id": "4284895458",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5399162,
+                    22.2029457
+                ]
+            },
+            "properties": {
+                "osm_id": "4336638153",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5410321,
+                    22.2032753
+                ]
+            },
+            "properties": {
+                "osm_id": "4336638175",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5530938,
+                    22.2144531
+                ]
+            },
+            "properties": {
+                "osm_id": "4343372999",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5527199,
+                    22.2145548
+                ]
+            },
+            "properties": {
+                "osm_id": "4343373000",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5526755,
+                    22.2146225
+                ]
+            },
+            "properties": {
+                "osm_id": "4343373002",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5529198,
+                    22.2146253
+                ]
+            },
+            "properties": {
+                "osm_id": "4598058752",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5487007,
+                    22.2048723
+                ]
+            },
+            "properties": {
+                "osm_id": "4680466142",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5487058,
+                    22.2050275
+                ]
+            },
+            "properties": {
+                "osm_id": "4680466143",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5489207,
+                    22.2050161
+                ]
+            },
+            "properties": {
+                "osm_id": "4680466147",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5698801,
+                    22.1556233
+                ]
+            },
+            "properties": {
+                "osm_id": "4868458083",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5685818,
+                    22.1554908
+                ]
+            },
+            "properties": {
+                "osm_id": "4868458084",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5495558,
+                    22.1999837
+                ]
+            },
+            "properties": {
+                "osm_id": "5104307033",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5403331,
+                    22.1919237
+                ]
+            },
+            "properties": {
+                "osm_id": "5113530496",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5530153,
+                    22.209129000000004
+                ]
+            },
+            "properties": {
+                "osm_id": "5113773842",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55352810000001,
+                    22.2112106
+                ]
+            },
+            "properties": {
+                "osm_id": "5113848566",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5497252,
+                    22.2001254
+                ]
+            },
+            "properties": {
+                "osm_id": "5117524805",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5518245,
+                    22.2070663
+                ]
+            },
+            "properties": {
+                "osm_id": "5219269243",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5519532,
+                    22.2071551
+                ]
+            },
+            "properties": {
+                "osm_id": "5219269258",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.559107,
+                    22.2110182
+                ]
+            },
+            "properties": {
+                "osm_id": "5422648613",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5718231,
+                    22.2021993
+                ]
+            },
+            "properties": {
+                "osm_id": "5548010380",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56296,
+                    22.1288396
+                ]
+            },
+            "properties": {
+                "osm_id": "5658471838",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5716631,
+                    22.1999764
+                ]
+            },
+            "properties": {
+                "osm_id": "6025989523",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5502379,
+                    22.2067034
+                ]
+            },
+            "properties": {
+                "osm_id": "6240052408",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5419002,
+                    22.1924822
+                ]
+            },
+            "properties": {
+                "osm_id": "6300547542",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5393841,
+                    22.1909356
+                ]
+            },
+            "properties": {
+                "osm_id": "6605718737",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5526675,
+                    22.2018236
+                ]
+            },
+            "properties": {
+                "osm_id": "6670379057",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5436589,
+                    22.1924422
+                ]
+            },
+            "properties": {
+                "osm_id": "6677277172",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55055560000001,
+                    22.2082621
+                ]
+            },
+            "properties": {
+                "osm_id": "6681651230",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5410723,
+                    22.1922964
+                ]
+            },
+            "properties": {
+                "osm_id": "6710502283",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5419397,
+                    22.192449900000003
+                ]
+            },
+            "properties": {
+                "osm_id": "6710512086",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5513017,
+                    22.207698400000005
+                ]
+            },
+            "properties": {
+                "osm_id": "6852411673",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54143430000002,
+                    22.1906371
+                ]
+            },
+            "properties": {
+                "osm_id": "7056499478",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55042580000001,
+                    22.2065792
+                ]
+            },
+            "properties": {
+                "osm_id": "7146873512",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5519466,
+                    22.2072454
+                ]
+            },
+            "properties": {
+                "osm_id": "7146873514",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5599037,
+                    22.2058102
+                ]
+            },
+            "properties": {
+                "osm_id": "7436056477",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54509640000002,
+                    22.2061941
+                ]
+            },
+            "properties": {
+                "osm_id": "7874287150",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5504096,
+                    22.2068615
+                ]
+            },
+            "properties": {
+                "osm_id": "7874298254",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5713843,
+                    22.16395
+                ]
+            },
+            "properties": {
+                "osm_id": "8204394149",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5709298,
+                    22.164396600000003
+                ]
+            },
+            "properties": {
+                "osm_id": "8204394167",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54968760000001,
+                    22.2088517
+                ]
+            },
+            "properties": {
+                "osm_id": "8728425112",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54900040000001,
+                    22.201099
+                ]
+            },
+            "properties": {
+                "osm_id": "9024344329",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5417951,
+                    22.2124595
+                ]
+            },
+            "properties": {
+                "osm_id": "9041342192",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5422378,
+                    22.2124157
+                ]
+            },
+            "properties": {
+                "osm_id": "9042274770",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54199850000002,
+                    22.2123203
+                ]
+            },
+            "properties": {
+                "osm_id": "9042274771",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5423288,
+                    22.2123917
+                ]
+            },
+            "properties": {
+                "osm_id": "9042274772",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5423495,
+                    22.2125159
+                ]
+            },
+            "properties": {
+                "osm_id": "9042274773",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5412013,
+                    22.2109225
+                ]
+            },
+            "properties": {
+                "osm_id": "9061486982",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.552608,
+                    22.2084011
+                ]
+            },
+            "properties": {
+                "osm_id": "9090130477",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5526704,
+                    22.2081146
+                ]
+            },
+            "properties": {
+                "osm_id": "9093380364",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5526957,
+                    22.208096
+                ]
+            },
+            "properties": {
+                "osm_id": "9093380365",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5528425,
+                    22.208263900000002
+                ]
+            },
+            "properties": {
+                "osm_id": "9093380366",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54395070000001,
+                    22.2121182
+                ]
+            },
+            "properties": {
+                "osm_id": "9120249322",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5392006,
+                    22.1905664
+                ]
+            },
+            "properties": {
+                "osm_id": "9136835479",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5559343,
+                    22.2073138
+                ]
+            },
+            "properties": {
+                "osm_id": "9187658579",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5484521,
+                    22.2118232
+                ]
+            },
+            "properties": {
+                "osm_id": "9373450777",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5579384,
+                    22.1496221
+                ]
+            },
+            "properties": {
+                "osm_id": "9379785999",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5563777,
+                    22.150278
+                ]
+            },
+            "properties": {
+                "osm_id": "9379786008",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5552779,
+                    22.2040887
+                ]
+            },
+            "properties": {
+                "osm_id": "9495696559",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5524342,
+                    22.2019429
+                ]
+            },
+            "properties": {
+                "osm_id": "9558442380",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5524645,
+                    22.2019891
+                ]
+            },
+            "properties": {
+                "osm_id": "9558442381",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5527475,
+                    22.202001500000005
+                ]
+            },
+            "properties": {
+                "osm_id": "9558442382",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5526786,
+                    22.2020267
+                ]
+            },
+            "properties": {
+                "osm_id": "9558442383",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5514217,
+                    22.2028116
+                ]
+            },
+            "properties": {
+                "osm_id": "9558442388",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5545384,
+                    22.2102251
+                ]
+            },
+            "properties": {
+                "osm_id": "9573012068",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55478470000001,
+                    22.2101852
+                ]
+            },
+            "properties": {
+                "osm_id": "9573012069",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.554498,
+                    22.2100068
+                ]
+            },
+            "properties": {
+                "osm_id": "9573012070",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53112430000002,
+                    22.1874973
+                ]
+            },
+            "properties": {
+                "osm_id": "9580846329",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5318494,
+                    22.1883744
+                ]
+            },
+            "properties": {
+                "osm_id": "9580846330",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5321658,
+                    22.1884524
+                ]
+            },
+            "properties": {
+                "osm_id": "9580846331",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5313648,
+                    22.1875227
+                ]
+            },
+            "properties": {
+                "osm_id": "9580846332",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5311107,
+                    22.187319
+                ]
+            },
+            "properties": {
+                "osm_id": "9580846333",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5313108,
+                    22.1872468
+                ]
+            },
+            "properties": {
+                "osm_id": "9580846335",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5410168,
+                    22.1923246
+                ]
+            },
+            "properties": {
+                "osm_id": "9594959988",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54331860000002,
+                    22.1927482
+                ]
+            },
+            "properties": {
+                "osm_id": "9594959993",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5418342,
+                    22.1926042
+                ]
+            },
+            "properties": {
+                "osm_id": "9594961789",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5418324,
+                    22.1923707
+                ]
+            },
+            "properties": {
+                "osm_id": "9594961790",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5409242,
+                    22.1921654
+                ]
+            },
+            "properties": {
+                "osm_id": "9594961791",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5406823,
+                    22.192274
+                ]
+            },
+            "properties": {
+                "osm_id": "9594961792",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5401055,
+                    22.1919007
+                ]
+            },
+            "properties": {
+                "osm_id": "9594961793",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5599999,
+                    22.2112915
+                ]
+            },
+            "properties": {
+                "osm_id": "9670524121",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5576462,
+                    22.211122900000003
+                ]
+            },
+            "properties": {
+                "osm_id": "10140330945",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5575831,
+                    22.2093228
+                ]
+            },
+            "properties": {
+                "osm_id": "10140330949",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55786130000001,
+                    22.2094159
+                ]
+            },
+            "properties": {
+                "osm_id": "10140330950",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55995660000002,
+                    22.211289
+                ]
+            },
+            "properties": {
+                "osm_id": "10140330951",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5597871,
+                    22.2059849
+                ]
+            },
+            "properties": {
+                "osm_id": "10143282735",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55679520000001,
+                    22.2064823
+                ]
+            },
+            "properties": {
+                "osm_id": "10312795291",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5569108,
+                    22.2065058
+                ]
+            },
+            "properties": {
+                "osm_id": "10312795292",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5578392,
+                    22.1459632
+                ]
+            },
+            "properties": {
+                "osm_id": "10574366139",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.553521,
+                    22.2107437
+                ]
+            },
+            "properties": {
+                "osm_id": "10673757208",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5691057,
+                    22.154934
+                ]
+            },
+            "properties": {
+                "osm_id": "11010605245",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5426028,
+                    22.1557867
+                ]
+            },
+            "properties": {
+                "osm_id": "11081106010",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5442202,
+                    22.2115875
+                ]
+            },
+            "properties": {
+                "osm_id": "11081115759",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.557769,
+                    22.145417
+                ]
+            },
+            "properties": {
+                "osm_id": "11245124876",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5404005,
+                    22.191499
+                ]
+            },
+            "properties": {
+                "osm_id": "11587048305",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5401698,
+                    22.1918161
+                ]
+            },
+            "properties": {
+                "osm_id": "11587048343",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.539846,
+                    22.1909435
+                ]
+            },
+            "properties": {
+                "osm_id": "11587048348",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.555683,
+                    22.1902309
+                ]
+            },
+            "properties": {
+                "osm_id": "11663172450",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5557271,
+                    22.1903749
+                ]
+            },
+            "properties": {
+                "osm_id": "11663172451",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5566822,
+                    22.2083894
+                ]
+            },
+            "properties": {
+                "osm_id": "11758733266",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5568626,
+                    22.2083812
+                ]
+            },
+            "properties": {
+                "osm_id": "11758733267",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55566840000002,
+                    22.209215700000005
+                ]
+            },
+            "properties": {
+                "osm_id": "11758733268",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5511203,
+                    22.2130323
+                ]
+            },
+            "properties": {
+                "osm_id": "11758735418",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5511663,
+                    22.2129814
+                ]
+            },
+            "properties": {
+                "osm_id": "11758735419",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5556373,
+                    22.209316
+                ]
+            },
+            "properties": {
+                "osm_id": "11758758069",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5548264,
+                    22.2082303
+                ]
+            },
+            "properties": {
+                "osm_id": "11758758070",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5547126,
+                    22.2082255
+                ]
+            },
+            "properties": {
+                "osm_id": "11758758071",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5548075,
+                    22.2083238
+                ]
+            },
+            "properties": {
+                "osm_id": "11758758072",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5524433,
+                    22.1430338
+                ]
+            },
+            "properties": {
+                "osm_id": "12040037099",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5521612,
+                    22.1429496
+                ]
+            },
+            "properties": {
+                "osm_id": "12040037119",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5527692,
+                    22.1430361
+                ]
+            },
+            "properties": {
+                "osm_id": "12040037120",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5526317,
+                    22.1432776
+                ]
+            },
+            "properties": {
+                "osm_id": "12040037121",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55075690000001,
+                    22.1512299
+                ]
+            },
+            "properties": {
+                "osm_id": "12040037122",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5509543,
+                    22.1514592
+                ]
+            },
+            "properties": {
+                "osm_id": "12040037123",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55775240000001,
+                    22.2075664
+                ]
+            },
+            "properties": {
+                "osm_id": "12040037160",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5577401,
+                    22.207426
+                ]
+            },
+            "properties": {
+                "osm_id": "12040037161",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5578584,
+                    22.2075391
+                ]
+            },
+            "properties": {
+                "osm_id": "12040037162",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5708781,
+                    22.164418300000005
+                ]
+            },
+            "properties": {
+                "osm_id": "12123604489",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5720642,
+                    22.1633909
+                ]
+            },
+            "properties": {
+                "osm_id": "12207099659",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.57207050000001,
+                    22.1633498
+                ]
+            },
+            "properties": {
+                "osm_id": "12214526346",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56693120000001,
+                    22.1645261
+                ]
+            },
+            "properties": {
+                "osm_id": "12307186007",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5675467,
+                    22.1646264
+                ]
+            },
+            "properties": {
+                "osm_id": "12307186008",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5712553,
+                    22.1634203
+                ]
+            },
+            "properties": {
+                "osm_id": "12307186009",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5712399,
+                    22.1633258
+                ]
+            },
+            "properties": {
+                "osm_id": "12307186010",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5705405,
+                    22.1640269
+                ]
+            },
+            "properties": {
+                "osm_id": "12307186011",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5599998,
+                    22.2058863
+                ]
+            },
+            "properties": {
+                "osm_id": "12324028798",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5599874,
+                    22.2059824
+                ]
+            },
+            "properties": {
+                "osm_id": "12324028800",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5717816,
+                    22.202289
+                ]
+            },
+            "properties": {
+                "osm_id": "12357029909",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5718558,
+                    22.19994
+                ]
+            },
+            "properties": {
+                "osm_id": "12365842273",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5726395,
+                    22.1449818
+                ]
+            },
+            "properties": {
+                "osm_id": "12430597484",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5644285,
+                    22.2058783
+                ]
+            },
+            "properties": {
+                "osm_id": "13146491622",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5645725,
+                    22.2057641
+                ]
+            },
+            "properties": {
+                "osm_id": "13146491623",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5647374,
+                    22.2058771
+                ]
+            },
+            "properties": {
+                "osm_id": "13146491624",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56679780000002,
+                    22.206421100000004
+                ]
+            },
+            "properties": {
+                "osm_id": "13146491625",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56658720000001,
+                    22.206443800000002
+                ]
+            },
+            "properties": {
+                "osm_id": "13146491626",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5666604,
+                    22.2065251
+                ]
+            },
+            "properties": {
+                "osm_id": "13146491627",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5667122,
+                    22.2063142
+                ]
+            },
+            "properties": {
+                "osm_id": "13146491628",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5683991,
+                    22.2069657
+                ]
+            },
+            "properties": {
+                "osm_id": "13146491631",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5682156,
+                    22.2068583
+                ]
+            },
+            "properties": {
+                "osm_id": "13146491632",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.57173940000001,
+                    22.2021556
+                ]
+            },
+            "properties": {
+                "osm_id": "13148730731",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5717271,
+                    22.1996983
+                ]
+            },
+            "properties": {
+                "osm_id": "13148730750",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5718103,
+                    22.1996957
+                ]
+            },
+            "properties": {
+                "osm_id": "13148730751",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5404818,
+                    22.1913738
+                ]
+            },
+            "properties": {
+                "osm_id": "13230604332",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5436062,
+                    22.1928016
+                ]
+            },
+            "properties": {
+                "osm_id": "13245113743",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5664302,
+                    22.2087516
+                ]
+            },
+            "properties": {
+                "osm_id": "13463430689",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56628500000001,
+                    22.2089727
+                ]
+            },
+            "properties": {
+                "osm_id": "13463430690",
+                "code": 5201,
+                "fclass": "traffic_signals",
+                "name": ""
+            }
+        }
+    ]
+}

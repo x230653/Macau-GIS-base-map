@@ -1,0 +1,37 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5450282,
+                    22.1960408
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053730",
+                "code": 2542,
+                "fclass": "bicycle_shop",
+                "name": "Vicio Cycle"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5513032,
+                    22.2056793
+                ]
+            },
+            "properties": {
+                "osm_id": "5114618270",
+                "code": 2542,
+                "fclass": "bicycle_shop",
+                "name": "偉圖單車 VictoSports"
+            }
+        }
+    ]
+}

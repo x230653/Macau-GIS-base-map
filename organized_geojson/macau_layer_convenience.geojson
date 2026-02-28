@@ -1,0 +1,1971 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5433046,
+                    22.2106325
+                ]
+            },
+            "properties": {
+                "osm_id": "1684887322",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "利和超級市場 Supermercado Lei Wo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5363504,
+                    22.1906351
+                ]
+            },
+            "properties": {
+                "osm_id": "2927159537",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5349326,
+                    22.19106
+                ]
+            },
+            "properties": {
+                "osm_id": "2927159538",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5340221,
+                    22.1912761
+                ]
+            },
+            "properties": {
+                "osm_id": "2927159540",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5410402,
+                    22.191324100000003
+                ]
+            },
+            "properties": {
+                "osm_id": "2927159541",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5480393,
+                    22.191951600000003
+                ]
+            },
+            "properties": {
+                "osm_id": "2927159542",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5353259,
+                    22.1935502
+                ]
+            },
+            "properties": {
+                "osm_id": "2927159543",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5436647,
+                    22.1937713
+                ]
+            },
+            "properties": {
+                "osm_id": "2927159544",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5738228,
+                    22.1575147
+                ]
+            },
+            "properties": {
+                "osm_id": "2992376893",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5469027,
+                    22.1958918
+                ]
+            },
+            "properties": {
+                "osm_id": "3029090108",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5575427,
+                    22.1580849
+                ]
+            },
+            "properties": {
+                "osm_id": "3294159864",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "OK便利店 Circle K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.543606,
+                    22.1610844
+                ]
+            },
+            "properties": {
+                "osm_id": "3294159865",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "Circle K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5559978,
+                    22.1611666
+                ]
+            },
+            "properties": {
+                "osm_id": "3294159866",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "OK便利店 Circle K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5551409,
+                    22.1528625
+                ]
+            },
+            "properties": {
+                "osm_id": "3294161013",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55649580000001,
+                    22.1566138
+                ]
+            },
+            "properties": {
+                "osm_id": "3294161014",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5536958,
+                    22.1568102
+                ]
+            },
+            "properties": {
+                "osm_id": "3294161015",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5530756,
+                    22.1572818
+                ]
+            },
+            "properties": {
+                "osm_id": "3294161016",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5515704,
+                    22.1574179
+                ]
+            },
+            "properties": {
+                "osm_id": "3294161017",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5494766,
+                    22.1575503
+                ]
+            },
+            "properties": {
+                "osm_id": "3294161018",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5582235,
+                    22.1578844
+                ]
+            },
+            "properties": {
+                "osm_id": "3294161019",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5552165,
+                    22.160832
+                ]
+            },
+            "properties": {
+                "osm_id": "3294161020",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5446039,
+                    22.1230747
+                ]
+            },
+            "properties": {
+                "osm_id": "3379489559",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "OK 便利店 Circle K Convenience Store"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.555709,
+                    22.1536231
+                ]
+            },
+            "properties": {
+                "osm_id": "3387972975",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "OK便利店 Circle K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5500216,
+                    22.1575481
+                ]
+            },
+            "properties": {
+                "osm_id": "3390802785",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "OK便利店 Circle K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5405308,
+                    22.195786400000003
+                ]
+            },
+            "properties": {
+                "osm_id": "4109201893",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "鉅記手信 Pastelaria Koi Kei"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5503364,
+                    22.214179
+                ]
+            },
+            "properties": {
+                "osm_id": "4200293197",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "OK便利店 Circle K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5502891,
+                    22.1887703
+                ]
+            },
+            "properties": {
+                "osm_id": "4221480345",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5461504,
+                    22.2051709
+                ]
+            },
+            "properties": {
+                "osm_id": "4816663632",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5470483,
+                    22.204113
+                ]
+            },
+            "properties": {
+                "osm_id": "4816663652",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5479132,
+                    22.20359
+                ]
+            },
+            "properties": {
+                "osm_id": "4818508454",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "Royal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5499866,
+                    22.2069985
+                ]
+            },
+            "properties": {
+                "osm_id": "4818508469",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.549482,
+                    22.2087013
+                ]
+            },
+            "properties": {
+                "osm_id": "4818526732",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "OK便利店 Circle K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5500326,
+                    22.2074667
+                ]
+            },
+            "properties": {
+                "osm_id": "4818913421",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5435881,
+                    22.1978745
+                ]
+            },
+            "properties": {
+                "osm_id": "4818945542",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5434723,
+                    22.1979025
+                ]
+            },
+            "properties": {
+                "osm_id": "4818972732",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "Lab Mercearia"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5454687,
+                    22.2044019
+                ]
+            },
+            "properties": {
+                "osm_id": "4820605713",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5466399,
+                    22.2033618
+                ]
+            },
+            "properties": {
+                "osm_id": "4820606335",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5432858,
+                    22.2047153
+                ]
+            },
+            "properties": {
+                "osm_id": "4820762898",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "Royal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5427708,
+                    22.2036866
+                ]
+            },
+            "properties": {
+                "osm_id": "4821213656",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "Snowball"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5459003,
+                    22.200030900000005
+                ]
+            },
+            "properties": {
+                "osm_id": "4821507121",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "Lee Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5439862,
+                    22.1986576
+                ]
+            },
+            "properties": {
+                "osm_id": "4823123111",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "Superstore"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5421289,
+                    22.1996272
+                ]
+            },
+            "properties": {
+                "osm_id": "4823280677",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5427159,
+                    22.199897
+                ]
+            },
+            "properties": {
+                "osm_id": "4823280692",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5460558,
+                    22.2015357
+                ]
+            },
+            "properties": {
+                "osm_id": "4823281229",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5464732,
+                    22.2009638
+                ]
+            },
+            "properties": {
+                "osm_id": "4823441718",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "Barbie Love"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5386161,
+                    22.1943845
+                ]
+            },
+            "properties": {
+                "osm_id": "4828861323",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5383208,
+                    22.1988159
+                ]
+            },
+            "properties": {
+                "osm_id": "4829120061",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5448364,
+                    22.1903561
+                ]
+            },
+            "properties": {
+                "osm_id": "4829288260",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "Mart"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5506969,
+                    22.2010176
+                ]
+            },
+            "properties": {
+                "osm_id": "4829676786",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "聯豐食品超級市場 Luen Fung Food"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54868980000002,
+                    22.2005785
+                ]
+            },
+            "properties": {
+                "osm_id": "4831451101",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "CCK"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5461105,
+                    22.196404
+                ]
+            },
+            "properties": {
+                "osm_id": "4831453228",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "Mart"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5516953,
+                    22.190879
+                ]
+            },
+            "properties": {
+                "osm_id": "4833498024",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "Royal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5518695,
+                    22.190428
+                ]
+            },
+            "properties": {
+                "osm_id": "4833498026",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55112580000001,
+                    22.1892475
+                ]
+            },
+            "properties": {
+                "osm_id": "4833567974",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "OK便利店 Circle K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.551556,
+                    22.1884296
+                ]
+            },
+            "properties": {
+                "osm_id": "4833567979",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "OK便利店 Circle K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5366351,
+                    22.2095996
+                ]
+            },
+            "properties": {
+                "osm_id": "4834904423",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "A Half Convenience Store"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5571001,
+                    22.1603509
+                ]
+            },
+            "properties": {
+                "osm_id": "4835191835",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "Fa Cheruo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5597639,
+                    22.1567223
+                ]
+            },
+            "properties": {
+                "osm_id": "4836981242",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "Cheok Wang"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5434451,
+                    22.2038416
+                ]
+            },
+            "properties": {
+                "osm_id": "5495284524",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5482238,
+                    22.2030709
+                ]
+            },
+            "properties": {
+                "osm_id": "5532447105",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5406244,
+                    22.1954689
+                ]
+            },
+            "properties": {
+                "osm_id": "5911059789",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5505172,
+                    22.1916373
+                ]
+            },
+            "properties": {
+                "osm_id": "6226615946",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "JV Mart"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55542970000002,
+                    22.2076072
+                ]
+            },
+            "properties": {
+                "osm_id": "6906276156",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5565133,
+                    22.2069641
+                ]
+            },
+            "properties": {
+                "osm_id": "6906276157",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5554967,
+                    22.207277
+                ]
+            },
+            "properties": {
+                "osm_id": "6906276158",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "OK便利店 Circle K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5561887,
+                    22.2108031
+                ]
+            },
+            "properties": {
+                "osm_id": "6906276159",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5571812,
+                    22.2096559
+                ]
+            },
+            "properties": {
+                "osm_id": "6906276160",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5431533,
+                    22.2060617
+                ]
+            },
+            "properties": {
+                "osm_id": "7658822248",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5437541,
+                    22.2082221
+                ]
+            },
+            "properties": {
+                "osm_id": "7658822252",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5432337,
+                    22.208828
+                ]
+            },
+            "properties": {
+                "osm_id": "7658827608",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5418926,
+                    22.206474
+                ]
+            },
+            "properties": {
+                "osm_id": "7658848229",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5420535,
+                    22.2052397
+                ]
+            },
+            "properties": {
+                "osm_id": "7658848230",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "OK便利店 Circle K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5432108,
+                    22.1920573
+                ]
+            },
+            "properties": {
+                "osm_id": "7658887710",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "OK便利店 Circle K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5501014,
+                    22.1925367
+                ]
+            },
+            "properties": {
+                "osm_id": "7658892838",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5404857,
+                    22.1900283
+                ]
+            },
+            "properties": {
+                "osm_id": "7658892842",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "OK便利店 Circle K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5556978,
+                    22.1618807
+                ]
+            },
+            "properties": {
+                "osm_id": "7658936625",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5534796,
+                    22.1573622
+                ]
+            },
+            "properties": {
+                "osm_id": "7658936628",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5506785,
+                    22.2030521
+                ]
+            },
+            "properties": {
+                "osm_id": "7674163566",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.57011790000001,
+                    22.1522042
+                ]
+            },
+            "properties": {
+                "osm_id": "8064364007",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "OK便利店 Circle K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5479089,
+                    22.2018131
+                ]
+            },
+            "properties": {
+                "osm_id": "8794947339",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54356010000001,
+                    22.1350747
+                ]
+            },
+            "properties": {
+                "osm_id": "10920886498",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "OK 便利店 Circle K Convenience Store"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5528949,
+                    22.1600118
+                ]
+            },
+            "properties": {
+                "osm_id": "11400862810",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "OK便利店 Circle K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5406863,
+                    22.195878
+                ]
+            },
+            "properties": {
+                "osm_id": "11544831257",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "大三巴總匯手信 Pastelaria São Paulo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5451097,
+                    22.1284315
+                ]
+            },
+            "properties": {
+                "osm_id": "11672019717",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5554371,
+                    22.212549
+                ]
+            },
+            "properties": {
+                "osm_id": "12110501000",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "OK便利店 Circle K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5417009,
+                    22.192766
+                ]
+            },
+            "properties": {
+                "osm_id": "12709431248",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "優品360"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5654585,
+                    22.1514075
+                ]
+            },
+            "properties": {
+                "osm_id": "12727157875",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "OK便利店 Circle K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5416487,
+                    22.1929013
+                ]
+            },
+            "properties": {
+                "osm_id": "13261536867",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "OK便利店 Circle K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.544282,
+                    22.2104952
+                ]
+            },
+            "properties": {
+                "osm_id": "13413212479",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54297660000002,
+                    22.2105981
+                ]
+            },
+            "properties": {
+                "osm_id": "13413212480",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "7-Eleven"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5501491,
+                    22.1890433
+                ]
+            },
+            "properties": {
+                "osm_id": "13413212481",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "OK便利店 Circle K"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5446872,
+                    22.2037096
+                ]
+            },
+            "properties": {
+                "osm_id": "13476493085",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "Bless Mart"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5533236,
+                    22.197067,
+                    113.5535002,
+                    22.1972067
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5533236,
+                            22.1971561
+                        ],
+                        [
+                            113.5533615,
+                            22.1972067
+                        ],
+                        [
+                            113.5535002,
+                            22.1971176
+                        ],
+                        [
+                            113.5534623,
+                            22.197067
+                        ],
+                        [
+                            113.5533236,
+                            22.1971561
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "297728949",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "Star"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5411796,
+                    22.210190500000003,
+                    113.5412651,
+                    22.2102609
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5411796,
+                            22.2102426
+                        ],
+                        [
+                            113.54124900000001,
+                            22.2102609
+                        ],
+                        [
+                            113.5412651,
+                            22.2102089
+                        ],
+                        [
+                            113.5411956,
+                            22.210190500000003
+                        ],
+                        [
+                            113.5411796,
+                            22.2102426
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "315139991",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "中國石化 SINOPEC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.55422050000001,
+                    22.1243793,
+                    113.55437200000001,
+                    22.1245012
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.55422050000001,
+                            22.1244876
+                        ],
+                        [
+                            113.5542306,
+                            22.124495
+                        ],
+                        [
+                            113.5542391,
+                            22.1245012
+                        ],
+                        [
+                            113.5542849,
+                            22.1244476
+                        ],
+                        [
+                            113.5543253,
+                            22.1244772
+                        ],
+                        [
+                            113.55437200000001,
+                            22.1244225
+                        ],
+                        [
+                            113.5543131,
+                            22.1243793
+                        ],
+                        [
+                            113.55422050000001,
+                            22.1244876
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "322228673",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5505132,
+                    22.1571589,
+                    113.5505746,
+                    22.1572965
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5505132,
+                            22.1571799
+                        ],
+                        [
+                            113.55051380000002,
+                            22.1572733
+                        ],
+                        [
+                            113.5505139,
+                            22.1572965
+                        ],
+                        [
+                            113.5505746,
+                            22.1572962
+                        ],
+                        [
+                            113.5505738,
+                            22.1571589
+                        ],
+                        [
+                            113.5505471,
+                            22.1571591
+                        ],
+                        [
+                            113.5505132,
+                            22.1571799
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "322228674",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "Shell"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5522189,
+                    22.2087817,
+                    113.55240090000001,
+                    22.2090093
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5522189,
+                            22.2088325
+                        ],
+                        [
+                            113.5522902,
+                            22.2090093
+                        ],
+                        [
+                            113.5523403,
+                            22.208992
+                        ],
+                        [
+                            113.55240090000001,
+                            22.2088684
+                        ],
+                        [
+                            113.5523659,
+                            22.2087817
+                        ],
+                        [
+                            113.5522189,
+                            22.2088325
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "330769841",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "Shell"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5382154,
+                    22.2042852,
+                    113.53833480000002,
+                    22.2043899
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5382154,
+                            22.204344
+                        ],
+                        [
+                            113.5382293,
+                            22.2043702
+                        ],
+                        [
+                            113.5383117,
+                            22.2043899
+                        ],
+                        [
+                            113.53833480000002,
+                            22.2043034
+                        ],
+                        [
+                            113.5382554,
+                            22.2042852
+                        ],
+                        [
+                            113.53822390000002,
+                            22.2043138
+                        ],
+                        [
+                            113.5382154,
+                            22.204344
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "349562802",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "Caltex"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5604677,
+                    22.2062437,
+                    113.560598,
+                    22.2064105
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5604677,
+                            22.2062691
+                        ],
+                        [
+                            113.5604933,
+                            22.206298
+                        ],
+                        [
+                            113.56056660000002,
+                            22.2063798
+                        ],
+                        [
+                            113.5605881,
+                            22.2064105
+                        ],
+                        [
+                            113.560598,
+                            22.2062757
+                        ],
+                        [
+                            113.5605752,
+                            22.2062437
+                        ],
+                        [
+                            113.5604677,
+                            22.2062691
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "524816936",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": "TotalEnergies"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5733342,
+                    22.1614049,
+                    113.57343360000002,
+                    22.161489
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5733342,
+                            22.161427
+                        ],
+                        [
+                            113.5733812,
+                            22.161489
+                        ],
+                        [
+                            113.5733999,
+                            22.1614601
+                        ],
+                        [
+                            113.5734218,
+                            22.1614264
+                        ],
+                        [
+                            113.57343360000002,
+                            22.1614049
+                        ],
+                        [
+                            113.5734189,
+                            22.161408100000003
+                        ],
+                        [
+                            113.5733342,
+                            22.161427
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "825911674",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.56401410000001,
+                    22.1516143,
+                    113.564167,
+                    22.1517072
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.56401410000001,
+                            22.1516702
+                        ],
+                        [
+                            113.5640181,
+                            22.1516801
+                        ],
+                        [
+                            113.5640329,
+                            22.15169
+                        ],
+                        [
+                            113.5640557,
+                            22.1516888
+                        ],
+                        [
+                            113.5640587,
+                            22.1517072
+                        ],
+                        [
+                            113.5641335,
+                            22.1517014
+                        ],
+                        [
+                            113.5641294,
+                            22.1516876
+                        ],
+                        [
+                            113.5641428,
+                            22.1516789
+                        ],
+                        [
+                            113.5641616,
+                            22.1516739
+                        ],
+                        [
+                            113.564167,
+                            22.1516602
+                        ],
+                        [
+                            113.5641629,
+                            22.1516491
+                        ],
+                        [
+                            113.5641428,
+                            22.1516416
+                        ],
+                        [
+                            113.5641241,
+                            22.1516366
+                        ],
+                        [
+                            113.5641227,
+                            22.151623
+                        ],
+                        [
+                            113.5641053,
+                            22.1516143
+                        ],
+                        [
+                            113.5640852,
+                            22.1516217
+                        ],
+                        [
+                            113.56407040000002,
+                            22.151618
+                        ],
+                        [
+                            113.56405430000001,
+                            22.1516279
+                        ],
+                        [
+                            113.56405030000002,
+                            22.1516453
+                        ],
+                        [
+                            113.5640369,
+                            22.1516515
+                        ],
+                        [
+                            113.5640194,
+                            22.151659
+                        ],
+                        [
+                            113.56401410000001,
+                            22.1516702
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1060647856",
+                "code": 2511,
+                "fclass": "convenience",
+                "name": ""
+            }
+        }
+    ]
+}

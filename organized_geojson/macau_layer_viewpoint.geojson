@@ -1,0 +1,553 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5612455,
+                    22.1553243
+                ]
+            },
+            "properties": {
+                "osm_id": "1753872995",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": "大潭山眺望台 Miradouro da Taipa Grande"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5564833,
+                    22.186364100000002
+                ]
+            },
+            "properties": {
+                "osm_id": "2917006400",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5551427,
+                    22.1873634
+                ]
+            },
+            "properties": {
+                "osm_id": "2927159507",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5730749,
+                    22.1127315
+                ]
+            },
+            "properties": {
+                "osm_id": "4242935666",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": "聽海軒 Pavilhão de Escuta do Mar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5354013,
+                    22.1865946
+                ]
+            },
+            "properties": {
+                "osm_id": "6139352562",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5640575,
+                    22.121125
+                ]
+            },
+            "properties": {
+                "osm_id": "6594535710",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": "伶仃石眺望台 Miradouro da Rocha da Solidão"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5630877,
+                    22.1207765
+                ]
+            },
+            "properties": {
+                "osm_id": "6942837986",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": "疊石塘山眺望台 Miradouro do Alto de Coloane"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5315982,
+                    22.1814821
+                ]
+            },
+            "properties": {
+                "osm_id": "7503544531",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": "半邊橙 Meia Laranja"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5627149,
+                    22.1123438
+                ]
+            },
+            "properties": {
+                "osm_id": "7596075839",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": "竹灣眺望台 Miradouro de Cheoc Van"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55123030000001,
+                    22.195345
+                ]
+            },
+            "properties": {
+                "osm_id": "7714213164",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": "海之聖母眺望台 Miradouro de Nossa Senhora do Mar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5769771,
+                    22.1286728
+                ]
+            },
+            "properties": {
+                "osm_id": "8231420139",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": "九澳高頂眺望台 Miradouro do Altinho de Ká Hó"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.561669,
+                    22.1528216
+                ]
+            },
+            "properties": {
+                "osm_id": "8657717750",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5621008,
+                    22.1522291
+                ]
+            },
+            "properties": {
+                "osm_id": "8657717751",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5611245,
+                    22.1533507
+                ]
+            },
+            "properties": {
+                "osm_id": "8657717753",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.572485,
+                    22.1242835
+                ]
+            },
+            "properties": {
+                "osm_id": "11166808325",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": "黑沙眺望台 Miradouro de Hac Sá"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5395489,
+                    22.2010746
+                ]
+            },
+            "properties": {
+                "osm_id": "11368283770",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5345732,
+                    22.187097
+                ]
+            },
+            "properties": {
+                "osm_id": "11369869569",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5748765,
+                    22.1263028
+                ]
+            },
+            "properties": {
+                "osm_id": "11948101443",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": "阿婆秧眺望台 Miradouro de A Po Ioeng"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5642571,
+                    22.1449359
+                ]
+            },
+            "properties": {
+                "osm_id": "12438168601",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5632437,
+                    22.1475194
+                ]
+            },
+            "properties": {
+                "osm_id": "12438224301",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5739874,
+                    22.1139406
+                ]
+            },
+            "properties": {
+                "osm_id": "12756546872",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": "猿人石 Pedra homem-macaco"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.567333,
+                    22.1240155
+                ]
+            },
+            "properties": {
+                "osm_id": "13519553401",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5639621,
+                    22.1238501
+                ]
+            },
+            "properties": {
+                "osm_id": "13520949601",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": "Viewpoint of Cotai city"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5641264,
+                    22.123644
+                ]
+            },
+            "properties": {
+                "osm_id": "13520949701",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": "Viewpoint of beach"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56210370000001,
+                    22.1230727
+                ]
+            },
+            "properties": {
+                "osm_id": "13520949801",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": "Viewpoint of city"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.536636,
+                    22.1796631,
+                    113.5369571,
+                    22.1799606
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.536636,
+                            22.1798312
+                        ],
+                        [
+                            113.5366512,
+                            22.1798783
+                        ],
+                        [
+                            113.5366637,
+                            22.1798967
+                        ],
+                        [
+                            113.5366822,
+                            22.1799182
+                        ],
+                        [
+                            113.5367255,
+                            22.1799467
+                        ],
+                        [
+                            113.5367764,
+                            22.1799606
+                        ],
+                        [
+                            113.5368295,
+                            22.1799584
+                        ],
+                        [
+                            113.5368789,
+                            22.1799404
+                        ],
+                        [
+                            113.5369193,
+                            22.1799085
+                        ],
+                        [
+                            113.53694640000002,
+                            22.1798662
+                        ],
+                        [
+                            113.5369571,
+                            22.1798181
+                        ],
+                        [
+                            113.5369504,
+                            22.1797693
+                        ],
+                        [
+                            113.536927,
+                            22.1797252
+                        ],
+                        [
+                            113.53688930000001,
+                            22.179690500000003
+                        ],
+                        [
+                            113.5368416,
+                            22.1796691
+                        ],
+                        [
+                            113.5367889,
+                            22.1796631
+                        ],
+                        [
+                            113.5367369,
+                            22.1796733
+                        ],
+                        [
+                            113.5366914,
+                            22.1796986
+                        ],
+                        [
+                            113.5366572,
+                            22.1797362
+                        ],
+                        [
+                            113.536638,
+                            22.1797821
+                        ],
+                        [
+                            113.536636,
+                            22.1798312
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "64933974",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": "澳門旅遊塔 Macau Tower"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5627921,
+                    22.1435441,
+                    113.5628717,
+                    22.1436176
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5627921,
+                            22.1435459
+                        ],
+                        [
+                            113.56279410000002,
+                            22.1436176
+                        ],
+                        [
+                            113.5628717,
+                            22.1436158
+                        ],
+                        [
+                            113.5628697,
+                            22.1435441
+                        ],
+                        [
+                            113.5627921,
+                            22.1435459
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1469980759",
+                "code": 2742,
+                "fclass": "viewpoint",
+                "name": ""
+            }
+        }
+    ]
+}

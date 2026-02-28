@@ -1,0 +1,1279 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5435399,
+                    22.1983512
+                ]
+            },
+            "properties": {
+                "osm_id": "2854344138",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5747611,
+                    22.1582119
+                ]
+            },
+            "properties": {
+                "osm_id": "2992379587",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5494454,
+                    22.1580858
+                ]
+            },
+            "properties": {
+                "osm_id": "3290014374",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "Subway"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55493020000002,
+                    22.1526483
+                ]
+            },
+            "properties": {
+                "osm_id": "3290014375",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5575916,
+                    22.159367
+                ]
+            },
+            "properties": {
+                "osm_id": "3290014376",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5564205,
+                    22.2106365
+                ]
+            },
+            "properties": {
+                "osm_id": "3508153119",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5505411,
+                    22.2080921
+                ]
+            },
+            "properties": {
+                "osm_id": "4094733275",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5469678,
+                    22.2122657
+                ]
+            },
+            "properties": {
+                "osm_id": "4094733276",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5523188,
+                    22.2105642
+                ]
+            },
+            "properties": {
+                "osm_id": "4199935059",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5501784,
+                    22.2142051
+                ]
+            },
+            "properties": {
+                "osm_id": "4199994092",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5494418,
+                    22.2141841
+                ]
+            },
+            "properties": {
+                "osm_id": "4202337403",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "大家樂 Café de Coral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5362222,
+                    22.1907868
+                ]
+            },
+            "properties": {
+                "osm_id": "4210507693",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5462533,
+                    22.2012602
+                ]
+            },
+            "properties": {
+                "osm_id": "4213663593",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "一哥炸雞翼"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54011540000002,
+                    22.1992621
+                ]
+            },
+            "properties": {
+                "osm_id": "4234103958",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.540619,
+                    22.2046146
+                ]
+            },
+            "properties": {
+                "osm_id": "4234110189",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.549332,
+                    22.1862398
+                ]
+            },
+            "properties": {
+                "osm_id": "4235469693",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5510277,
+                    22.1187296
+                ]
+            },
+            "properties": {
+                "osm_id": "4284350789",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "安德魯花園咖啡 Café de Lord Stow"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5416197,
+                    22.1944928
+                ]
+            },
+            "properties": {
+                "osm_id": "4539873447",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5434693,
+                    22.1941043
+                ]
+            },
+            "properties": {
+                "osm_id": "4539931455",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5450953,
+                    22.1949829
+                ]
+            },
+            "properties": {
+                "osm_id": "4572305189",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "十份好運"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5352616,
+                    22.190238
+                ]
+            },
+            "properties": {
+                "osm_id": "4573353892",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "蜀味厢私房麻辣燙"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5480588,
+                    22.2034784
+                ]
+            },
+            "properties": {
+                "osm_id": "4818508452",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5498668,
+                    22.2080451
+                ]
+            },
+            "properties": {
+                "osm_id": "4818913423",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5428715,
+                    22.2023658
+                ]
+            },
+            "properties": {
+                "osm_id": "4820742003",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5427029,
+                    22.2030691
+                ]
+            },
+            "properties": {
+                "osm_id": "4820742821",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "Coco Beef Offal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5432478,
+                    22.2046787
+                ]
+            },
+            "properties": {
+                "osm_id": "4820762897",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "Sushi Take-Out"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5460556,
+                    22.2002944
+                ]
+            },
+            "properties": {
+                "osm_id": "4823123088",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5383669,
+                    22.198818100000004
+                ]
+            },
+            "properties": {
+                "osm_id": "4829120062",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "倫記軟滑腸粉"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5433856,
+                    22.1922605
+                ]
+            },
+            "properties": {
+                "osm_id": "4831267561",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "Subway"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5525209,
+                    22.1888452
+                ]
+            },
+            "properties": {
+                "osm_id": "4833498033",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "Grill Burger"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55783640000001,
+                    22.1565557
+                ]
+            },
+            "properties": {
+                "osm_id": "4836928015",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5570101,
+                    22.1533024
+                ]
+            },
+            "properties": {
+                "osm_id": "4839348024",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5391752,
+                    22.1901196
+                ]
+            },
+            "properties": {
+                "osm_id": "5228683521",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56244610000002,
+                    22.1474301
+                ]
+            },
+            "properties": {
+                "osm_id": "5533662221",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "Lord Stow’s Bakery and Cafe"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5404198,
+                    22.1926142
+                ]
+            },
+            "properties": {
+                "osm_id": "6132786083",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "Jollibee"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.553,
+                    22.1886267
+                ]
+            },
+            "properties": {
+                "osm_id": "6226615940",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "Soo’s kitchen"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.553403,
+                    22.1902707
+                ]
+            },
+            "properties": {
+                "osm_id": "6226615942",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5534243,
+                    22.1887601
+                ]
+            },
+            "properties": {
+                "osm_id": "6226615944",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5518352,
+                    22.1882063
+                ]
+            },
+            "properties": {
+                "osm_id": "6226615947",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5546021,
+                    22.1575449
+                ]
+            },
+            "properties": {
+                "osm_id": "6646123476",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5574772,
+                    22.2069805
+                ]
+            },
+            "properties": {
+                "osm_id": "6852411671",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5512973,
+                    22.2078732
+                ]
+            },
+            "properties": {
+                "osm_id": "6852411672",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "肯德基 KFC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5476229,
+                    22.2025344
+                ]
+            },
+            "properties": {
+                "osm_id": "6852443141",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5592732,
+                    22.1974351
+                ]
+            },
+            "properties": {
+                "osm_id": "6852443142",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5554216,
+                    22.1904763
+                ]
+            },
+            "properties": {
+                "osm_id": "6852443143",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5573126,
+                    22.1860456
+                ]
+            },
+            "properties": {
+                "osm_id": "6852443145",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5425098,
+                    22.206632
+                ]
+            },
+            "properties": {
+                "osm_id": "6853029048",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5333399,
+                    22.1905884
+                ]
+            },
+            "properties": {
+                "osm_id": "6853045748",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5617847,
+                    22.1491111
+                ]
+            },
+            "properties": {
+                "osm_id": "6853047003",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5544059,
+                    22.1497596
+                ]
+            },
+            "properties": {
+                "osm_id": "6853047004",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5662828,
+                    22.1465126
+                ]
+            },
+            "properties": {
+                "osm_id": "6853047007",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5636849,
+                    22.1298649
+                ]
+            },
+            "properties": {
+                "osm_id": "6853047010",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5428868,
+                    22.1938381
+                ]
+            },
+            "properties": {
+                "osm_id": "6926792386",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "新榮記"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5376588,
+                    22.1943869
+                ]
+            },
+            "properties": {
+                "osm_id": "7010286587",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "譚家魚翅"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5569629,
+                    22.1535318
+                ]
+            },
+            "properties": {
+                "osm_id": "7137075986",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "Great Pork Chop Sandwich"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55365150000002,
+                    22.1606758
+                ]
+            },
+            "properties": {
+                "osm_id": "7455731878",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "宜家家居餐廳"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5453541,
+                    22.2062843
+                ]
+            },
+            "properties": {
+                "osm_id": "7658822251",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5484035,
+                    22.1918587
+                ]
+            },
+            "properties": {
+                "osm_id": "7658892840",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5424457,
+                    22.1941964
+                ]
+            },
+            "properties": {
+                "osm_id": "7658892848",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "肯德基 KFC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5702708,
+                    22.1522862
+                ]
+            },
+            "properties": {
+                "osm_id": "8064364008",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5577405,
+                    22.1593067
+                ]
+            },
+            "properties": {
+                "osm_id": "8720347476",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "大家樂 Café de Coral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.542415,
+                    22.1943482
+                ]
+            },
+            "properties": {
+                "osm_id": "8720439952",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "大家樂 Café de Coral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5732283,
+                    22.1398672
+                ]
+            },
+            "properties": {
+                "osm_id": "9276995296",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5420895,
+                    22.2065469
+                ]
+            },
+            "properties": {
+                "osm_id": "9644808924",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "Jollibee"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5606776,
+                    22.1414431
+                ]
+            },
+            "properties": {
+                "osm_id": "9817756143",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5663612,
+                    22.148757000000003
+                ]
+            },
+            "properties": {
+                "osm_id": "9817756144",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "麥當勞 McDonald's"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5602586,
+                    22.1481566
+                ]
+            },
+            "properties": {
+                "osm_id": "11401270737",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "Five Guys"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5649829,
+                    22.1470926
+                ]
+            },
+            "properties": {
+                "osm_id": "11401270741",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "Shake Shack"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.549908,
+                    22.2064144
+                ]
+            },
+            "properties": {
+                "osm_id": "11617832170",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "Subway"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5515589,
+                    22.207692
+                ]
+            },
+            "properties": {
+                "osm_id": "11617832173",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "Jollibee"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5543128,
+                    22.1495471
+                ]
+            },
+            "properties": {
+                "osm_id": "11617857969",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "翠華餐廳 Tsui Wah Restaurant"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5521541,
+                    22.1472734
+                ]
+            },
+            "properties": {
+                "osm_id": "11617858008",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "翠華餐廳 Tsui Wah Restaurant"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.543091,
+                    22.2061039
+                ]
+            },
+            "properties": {
+                "osm_id": "11641368242",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "大家樂 Café de Coral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5474643,
+                    22.2026632
+                ]
+            },
+            "properties": {
+                "osm_id": "11641368246",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "大家樂 Café de Coral"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5425764,
+                    22.1871097
+                ]
+            },
+            "properties": {
+                "osm_id": "11656947816",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "Five Guys"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5395901,
+                    22.1940701
+                ]
+            },
+            "properties": {
+                "osm_id": "12450972006",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "益生堂涼茶小食甜品"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5405906,
+                    22.1939771
+                ]
+            },
+            "properties": {
+                "osm_id": "12709431250",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "咖喱榮魚蛋牛雜"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "bbox": [
+                    113.5781218,
+                    22.129803600000002,
+                    113.5782421,
+                    22.1299145
+                ],
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            113.5781218,
+                            22.1298534
+                        ],
+                        [
+                            113.57819000000002,
+                            22.1299145
+                        ],
+                        [
+                            113.5782421,
+                            22.1298647
+                        ],
+                        [
+                            113.5781739,
+                            22.129803600000002
+                        ],
+                        [
+                            113.5781218,
+                            22.1298534
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "osm_id": "1245582992",
+                "code": 2302,
+                "fclass": "fast_food",
+                "name": "球場小食亭"
+            }
+        }
+    ]
+}

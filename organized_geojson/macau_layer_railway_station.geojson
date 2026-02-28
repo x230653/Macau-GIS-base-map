@@ -1,0 +1,245 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.554546,
+                    22.1508702
+                ]
+            },
+            "properties": {
+                "osm_id": "7051540683",
+                "code": 5601,
+                "fclass": "railway_station",
+                "name": "排角 Pai Kok"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5706473,
+                    22.1530793
+                ]
+            },
+            "properties": {
+                "osm_id": "7051569786",
+                "code": 5601,
+                "fclass": "railway_station",
+                "name": "科大 UCTM"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56912050000001,
+                    22.1482642
+                ]
+            },
+            "properties": {
+                "osm_id": "7051569789",
+                "code": 5601,
+                "fclass": "railway_station",
+                "name": "路氹東 Cotai Leste"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5686363,
+                    22.1424123
+                ]
+            },
+            "properties": {
+                "osm_id": "7051569792",
+                "code": 5601,
+                "fclass": "railway_station",
+                "name": "東亞運 Jogos da Ásia Oriental"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5598134,
+                    22.1395199
+                ]
+            },
+            "properties": {
+                "osm_id": "7051569795",
+                "code": 5601,
+                "fclass": "railway_station",
+                "name": "蓮花 Lótus"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5578552,
+                    22.145089
+                ]
+            },
+            "properties": {
+                "osm_id": "7051569798",
+                "code": 5601,
+                "fclass": "railway_station",
+                "name": "路氹西 Cotai Oeste"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5518827,
+                    22.154363
+                ]
+            },
+            "properties": {
+                "osm_id": "7051569801",
+                "code": 5601,
+                "fclass": "railway_station",
+                "name": "運動場 Estádio"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5472418,
+                    22.1570993
+                ]
+            },
+            "properties": {
+                "osm_id": "7051569804",
+                "code": 5601,
+                "fclass": "railway_station",
+                "name": "馬會 Jockey Clube"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5746484,
+                    22.1594033
+                ]
+            },
+            "properties": {
+                "osm_id": "7051569807",
+                "code": 5601,
+                "fclass": "railway_station",
+                "name": "機場 Aeroporto"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5738656,
+                    22.1630091
+                ]
+            },
+            "properties": {
+                "osm_id": "7051569810",
+                "code": 5601,
+                "fclass": "railway_station",
+                "name": "氹仔碼頭 Terminal Marítimo da Taipa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5412974,
+                    22.1578433
+                ]
+            },
+            "properties": {
+                "osm_id": "7051569813",
+                "code": 5601,
+                "fclass": "railway_station",
+                "name": "海洋 Oceano"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.515717,
+                    22.1755007
+                ]
+            },
+            "properties": {
+                "osm_id": "8401353595",
+                "code": 5601,
+                "fclass": "railway_station",
+                "name": "十字门"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5633229,
+                    22.138706300000003
+                ]
+            },
+            "properties": {
+                "osm_id": "10132281747",
+                "code": 5601,
+                "fclass": "railway_station",
+                "name": "協和醫院 Hospital Union"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5294126,
+                    22.1836681
+                ]
+            },
+            "properties": {
+                "osm_id": "11401270262",
+                "code": 5601,
+                "fclass": "railway_station",
+                "name": "媽閣 Barra"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56154230000001,
+                    22.1314211
+                ]
+            },
+            "properties": {
+                "osm_id": "12304462028",
+                "code": 5601,
+                "fclass": "railway_station",
+                "name": "石排灣 Seac Pai Van"
+            }
+        }
+    ]
+}

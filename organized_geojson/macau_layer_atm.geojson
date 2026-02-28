@@ -1,0 +1,421 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5356543,
+                    22.1935272
+                ]
+            },
+            "properties": {
+                "osm_id": "1793358447",
+                "code": 2602,
+                "fclass": "atm",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5741169,
+                    22.1575921
+                ]
+            },
+            "properties": {
+                "osm_id": "2992378899",
+                "code": 2602,
+                "fclass": "atm",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5746061,
+                    22.1582003
+                ]
+            },
+            "properties": {
+                "osm_id": "2992378984",
+                "code": 2602,
+                "fclass": "atm",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5388971,
+                    22.1988076
+                ]
+            },
+            "properties": {
+                "osm_id": "4665029992",
+                "code": 2602,
+                "fclass": "atm",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5430711,
+                    22.2015788
+                ]
+            },
+            "properties": {
+                "osm_id": "4820878887",
+                "code": 2602,
+                "fclass": "atm",
+                "name": "工銀澳門 ICBC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5427384,
+                    22.2039933
+                ]
+            },
+            "properties": {
+                "osm_id": "4821213661",
+                "code": 2602,
+                "fclass": "atm",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5431643,
+                    22.2001493
+                ]
+            },
+            "properties": {
+                "osm_id": "4823280698",
+                "code": 2602,
+                "fclass": "atm",
+                "name": "Luso International Banking"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5466357,
+                    22.2008948
+                ]
+            },
+            "properties": {
+                "osm_id": "4823291945",
+                "code": 2602,
+                "fclass": "atm",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54314860000001,
+                    22.1999597
+                ]
+            },
+            "properties": {
+                "osm_id": "4823349656",
+                "code": 2602,
+                "fclass": "atm",
+                "name": "中國銀行 Banco da China"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5374663,
+                    22.1987706
+                ]
+            },
+            "properties": {
+                "osm_id": "4829120056",
+                "code": 2602,
+                "fclass": "atm",
+                "name": "Luso International Banking"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5477063,
+                    22.202565
+                ]
+            },
+            "properties": {
+                "osm_id": "5230810231",
+                "code": 2602,
+                "fclass": "atm",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5441505,
+                    22.1611658
+                ]
+            },
+            "properties": {
+                "osm_id": "8794616966",
+                "code": 2602,
+                "fclass": "atm",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55692900000001,
+                    22.211555500000003
+                ]
+            },
+            "properties": {
+                "osm_id": "8795014605",
+                "code": 2602,
+                "fclass": "atm",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5535814,
+                    22.2055649
+                ]
+            },
+            "properties": {
+                "osm_id": "10054232115",
+                "code": 2602,
+                "fclass": "atm",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5594068,
+                    22.1482957
+                ]
+            },
+            "properties": {
+                "osm_id": "10063864602",
+                "code": 2602,
+                "fclass": "atm",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54324750000002,
+                    22.1320091
+                ]
+            },
+            "properties": {
+                "osm_id": "11418768723",
+                "code": 2602,
+                "fclass": "atm",
+                "name": "澳門商業銀行 Banco Comercial de Macau - 自動櫃員機 ATM (E11)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5444374,
+                    22.1241133
+                ]
+            },
+            "properties": {
+                "osm_id": "11418967686",
+                "code": 2602,
+                "fclass": "atm",
+                "name": "中國銀行澳門分行 Bank of China Macau Branch - 自動櫃員機 ATM (S8)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5459867,
+                    22.1291185
+                ]
+            },
+            "properties": {
+                "osm_id": "11419002045",
+                "code": 2602,
+                "fclass": "atm",
+                "name": "中國銀行澳門分行 Bank of China Macau Branch - 自動櫃員機 ATM (E3)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5346085,
+                    22.1909909
+                ]
+            },
+            "properties": {
+                "osm_id": "11644419398",
+                "code": 2602,
+                "fclass": "atm",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5340641,
+                    22.1913162
+                ]
+            },
+            "properties": {
+                "osm_id": "11644419400",
+                "code": 2602,
+                "fclass": "atm",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5442683,
+                    22.2105276
+                ]
+            },
+            "properties": {
+                "osm_id": "11672479989",
+                "code": 2602,
+                "fclass": "atm",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5429634,
+                    22.2106791
+                ]
+            },
+            "properties": {
+                "osm_id": "11672479990",
+                "code": 2602,
+                "fclass": "atm",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5491979,
+                    22.2027963
+                ]
+            },
+            "properties": {
+                "osm_id": "11775078469",
+                "code": 2602,
+                "fclass": "atm",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55209830000001,
+                    22.1937146
+                ]
+            },
+            "properties": {
+                "osm_id": "12420008659",
+                "code": 2602,
+                "fclass": "atm",
+                "name": "大豐銀行 Banco Tai Fung"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5458721,
+                    22.1335264
+                ]
+            },
+            "properties": {
+                "osm_id": "13315587389",
+                "code": 2602,
+                "fclass": "atm",
+                "name": "大西洋銀行 Banco Nacional Ultramarino - 自動櫃員機 ATM (N1)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5445548,
+                    22.1243195
+                ]
+            },
+            "properties": {
+                "osm_id": "13315638003",
+                "code": 2602,
+                "fclass": "atm",
+                "name": "大豐銀行 Tai Fung Bank - 自動櫃員機 ATM (S8)"
+            }
+        }
+    ]
+}

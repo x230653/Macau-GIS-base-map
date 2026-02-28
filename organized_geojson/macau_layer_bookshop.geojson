@@ -1,0 +1,149 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5750805,
+                    22.1578644
+                ]
+            },
+            "properties": {
+                "osm_id": "2992378935",
+                "code": 2515,
+                "fclass": "bookshop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.544639,
+                    22.2000674
+                ]
+            },
+            "properties": {
+                "osm_id": "3800176403",
+                "code": 2515,
+                "fclass": "bookshop",
+                "name": "井井三一繪本書屋"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5415338,
+                    22.1943648
+                ]
+            },
+            "properties": {
+                "osm_id": "4539873433",
+                "code": 2515,
+                "fclass": "bookshop",
+                "name": "葡文書局 Livraria portuguesa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5443708,
+                    22.1948798
+                ]
+            },
+            "properties": {
+                "osm_id": "7658892853",
+                "code": 2515,
+                "fclass": "bookshop",
+                "name": "宏達圖書中心 Livraria Wan Tat"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5461548,
+                    22.1972936
+                ]
+            },
+            "properties": {
+                "osm_id": "7667111188",
+                "code": 2515,
+                "fclass": "bookshop",
+                "name": "澳門文化廣場 Plaza Cultural Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54180400000001,
+                    22.1995596
+                ]
+            },
+            "properties": {
+                "osm_id": "7667139209",
+                "code": 2515,
+                "fclass": "bookshop",
+                "name": "边度有書 Pin-to Livros"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5441797,
+                    22.1958579
+                ]
+            },
+            "properties": {
+                "osm_id": "7667174854",
+                "code": 2515,
+                "fclass": "bookshop",
+                "name": "慢調書旅 Slow Tune Book Shop"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5450872,
+                    22.129757900000005
+                ]
+            },
+            "properties": {
+                "osm_id": "11671987788",
+                "code": 2515,
+                "fclass": "bookshop",
+                "name": "澳門文化廣場 Plaza Cultural Macau"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5521372,
+                    22.1937693
+                ]
+            },
+            "properties": {
+                "osm_id": "12420008660",
+                "code": 2515,
+                "fclass": "bookshop",
+                "name": "星光書店 (理大分店)"
+            }
+        }
+    ]
+}

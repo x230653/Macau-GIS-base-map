@@ -1,0 +1,37 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5348123,
+                    22.1911194
+                ]
+            },
+            "properties": {
+                "osm_id": "4114240914",
+                "code": 2523,
+                "fclass": "stationery",
+                "name": "均價店 Loja Preço Único Kuan Ka Tin"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5444073,
+                    22.1947939
+                ]
+            },
+            "properties": {
+                "osm_id": "8720392202",
+                "code": 2523,
+                "fclass": "stationery",
+                "name": "致富商業中心 Centro Comercial Chi Fu"
+            }
+        }
+    ]
+}

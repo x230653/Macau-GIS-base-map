@@ -1,0 +1,149 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5468519,
+                    22.2047886
+                ]
+            },
+            "properties": {
+                "osm_id": "4816663637",
+                "code": 2526,
+                "fclass": "toy_shop",
+                "name": "Kingdom of Kids"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53572,
+                    22.19117
+                ]
+            },
+            "properties": {
+                "osm_id": "5067039104",
+                "code": 2526,
+                "fclass": "toy_shop",
+                "name": "澳門魔術派對"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5469471,
+                    22.2010469
+                ]
+            },
+            "properties": {
+                "osm_id": "5515432657",
+                "code": 2526,
+                "fclass": "toy_shop",
+                "name": "San Long Toy Store"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.537715,
+                    22.1801133
+                ]
+            },
+            "properties": {
+                "osm_id": "6906265646",
+                "code": 2526,
+                "fclass": "toy_shop",
+                "name": "Toys R Us"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5537609,
+                    22.160801100000004
+                ]
+            },
+            "properties": {
+                "osm_id": "7632802507",
+                "code": 2526,
+                "fclass": "toy_shop",
+                "name": "玩具反斗城 Toys R Us"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5748893,
+                    22.1444718
+                ]
+            },
+            "properties": {
+                "osm_id": "9210214280",
+                "code": 2526,
+                "fclass": "toy_shop",
+                "name": "兒童世界 Kid's Cavern"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5409146,
+                    22.1945774
+                ]
+            },
+            "properties": {
+                "osm_id": "11617798362",
+                "code": 2526,
+                "fclass": "toy_shop",
+                "name": "泡泡玛特"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5737541,
+                    22.1396904
+                ]
+            },
+            "properties": {
+                "osm_id": "12729337415",
+                "code": 2526,
+                "fclass": "toy_shop",
+                "name": "泡泡玛特"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.560738,
+                    22.1416143
+                ]
+            },
+            "properties": {
+                "osm_id": "12729337416",
+                "code": 2526,
+                "fclass": "toy_shop",
+                "name": "泡泡玛特"
+            }
+        }
+    ]
+}

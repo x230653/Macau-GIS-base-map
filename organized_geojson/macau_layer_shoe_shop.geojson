@@ -1,0 +1,197 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5456203,
+                    22.2023878
+                ]
+            },
+            "properties": {
+                "osm_id": "4818913456",
+                "code": 2517,
+                "fclass": "shoe_shop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5477978,
+                    22.2023313
+                ]
+            },
+            "properties": {
+                "osm_id": "4820543681",
+                "code": 2517,
+                "fclass": "shoe_shop",
+                "name": "Skechers"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54834420000002,
+                    22.2018223
+                ]
+            },
+            "properties": {
+                "osm_id": "4820543692",
+                "code": 2517,
+                "fclass": "shoe_shop",
+                "name": "DC"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5454181,
+                    22.2044424
+                ]
+            },
+            "properties": {
+                "osm_id": "4820605712",
+                "code": 2517,
+                "fclass": "shoe_shop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54607730000001,
+                    22.2039243
+                ]
+            },
+            "properties": {
+                "osm_id": "4820605717",
+                "code": 2517,
+                "fclass": "shoe_shop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5428828,
+                    22.2023248
+                ]
+            },
+            "properties": {
+                "osm_id": "4820742002",
+                "code": 2517,
+                "fclass": "shoe_shop",
+                "name": "Veng Lei"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5426994,
+                    22.2031015
+                ]
+            },
+            "properties": {
+                "osm_id": "4820742822",
+                "code": 2517,
+                "fclass": "shoe_shop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5458014,
+                    22.201396600000002
+                ]
+            },
+            "properties": {
+                "osm_id": "4823281223",
+                "code": 2517,
+                "fclass": "shoe_shop",
+                "name": "Tokyo"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5453747,
+                    22.1965602
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053735",
+                "code": 2517,
+                "fclass": "shoe_shop",
+                "name": "Be-One"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5457586,
+                    22.1970131
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053740",
+                "code": 2517,
+                "fclass": "shoe_shop",
+                "name": "Vans"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5458934,
+                    22.1971751
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053746",
+                "code": 2517,
+                "fclass": "shoe_shop",
+                "name": "New Balance"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5459339,
+                    22.1972404
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053747",
+                "code": 2517,
+                "fclass": "shoe_shop",
+                "name": "Giorosian"
+            }
+        }
+    ]
+}

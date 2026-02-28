@@ -1,0 +1,69 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5473831,
+                    22.1986734
+                ]
+            },
+            "properties": {
+                "osm_id": "5260267323",
+                "code": 2906,
+                "fclass": "waste_basket",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5598663,
+                    22.1538541
+                ]
+            },
+            "properties": {
+                "osm_id": "13588571117",
+                "code": 2906,
+                "fclass": "waste_basket",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5584304,
+                    22.1548446
+                ]
+            },
+            "properties": {
+                "osm_id": "13588571120",
+                "code": 2906,
+                "fclass": "waste_basket",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5597967,
+                    22.1538126
+                ]
+            },
+            "properties": {
+                "osm_id": "13588571123",
+                "code": 2906,
+                "fclass": "waste_basket",
+                "name": ""
+            }
+        }
+    ]
+}

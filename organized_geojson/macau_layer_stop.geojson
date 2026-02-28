@@ -1,0 +1,1269 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5603853,
+                    22.1987596
+                ]
+            },
+            "properties": {
+                "osm_id": "594811259",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5659303,
+                    22.1533896
+                ]
+            },
+            "properties": {
+                "osm_id": "1888403246",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5566715,
+                    22.1974653
+                ]
+            },
+            "properties": {
+                "osm_id": "1942291941",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5445782,
+                    22.1891883
+                ]
+            },
+            "properties": {
+                "osm_id": "2027471440",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5625629,
+                    22.1600343
+                ]
+            },
+            "properties": {
+                "osm_id": "2071288197",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5349089,
+                    22.185321600000005
+                ]
+            },
+            "properties": {
+                "osm_id": "3016308364",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5561161,
+                    22.1900175
+                ]
+            },
+            "properties": {
+                "osm_id": "3016308890",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5551329,
+                    22.1932068
+                ]
+            },
+            "properties": {
+                "osm_id": "3016309148",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5557433,
+                    22.1963005
+                ]
+            },
+            "properties": {
+                "osm_id": "3016309220",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54234010000002,
+                    22.1583177
+                ]
+            },
+            "properties": {
+                "osm_id": "3100107777",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.53571710000001,
+                    22.2129954
+                ]
+            },
+            "properties": {
+                "osm_id": "3231330683",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5446397,
+                    22.2050407
+                ]
+            },
+            "properties": {
+                "osm_id": "4208824303",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5520011,
+                    22.1958241
+                ]
+            },
+            "properties": {
+                "osm_id": "5370347076",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55133760000001,
+                    22.1948211
+                ]
+            },
+            "properties": {
+                "osm_id": "5370347725",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5421237,
+                    22.2076578
+                ]
+            },
+            "properties": {
+                "osm_id": "6028718606",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5568677,
+                    22.1974803
+                ]
+            },
+            "properties": {
+                "osm_id": "6072150044",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55688200000002,
+                    22.1975316
+                ]
+            },
+            "properties": {
+                "osm_id": "6072150080",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5558138,
+                    22.1899004
+                ]
+            },
+            "properties": {
+                "osm_id": "6189901158",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5560306,
+                    22.1899206
+                ]
+            },
+            "properties": {
+                "osm_id": "6189937393",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5590344,
+                    22.1979012
+                ]
+            },
+            "properties": {
+                "osm_id": "6275748287",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5454623,
+                    22.2125636
+                ]
+            },
+            "properties": {
+                "osm_id": "6290485988",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5349012,
+                    22.1930864
+                ]
+            },
+            "properties": {
+                "osm_id": "6531379880",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5438532,
+                    22.2059429
+                ]
+            },
+            "properties": {
+                "osm_id": "6670662384",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5421664,
+                    22.1899069
+                ]
+            },
+            "properties": {
+                "osm_id": "6691158572",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5576524,
+                    22.1977412
+                ]
+            },
+            "properties": {
+                "osm_id": "6703424744",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5506,
+                    22.1943292
+                ]
+            },
+            "properties": {
+                "osm_id": "7729721629",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5300511,
+                    22.1814044
+                ]
+            },
+            "properties": {
+                "osm_id": "8114069388",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5396967,
+                    22.2128741
+                ]
+            },
+            "properties": {
+                "osm_id": "8231775465",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5294162,
+                    22.1825745
+                ]
+            },
+            "properties": {
+                "osm_id": "9449174839",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5485271,
+                    22.1572238
+                ]
+            },
+            "properties": {
+                "osm_id": "9519277109",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55013000000001,
+                    22.1913541
+                ]
+            },
+            "properties": {
+                "osm_id": "9530192172",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5529857,
+                    22.2036138
+                ]
+            },
+            "properties": {
+                "osm_id": "9558442338",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5529351,
+                    22.2035674
+                ]
+            },
+            "properties": {
+                "osm_id": "9558442339",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5541796,
+                    22.2031139
+                ]
+            },
+            "properties": {
+                "osm_id": "9558442352",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5354365,
+                    22.1939828
+                ]
+            },
+            "properties": {
+                "osm_id": "9571033228",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5487027,
+                    22.1957201
+                ]
+            },
+            "properties": {
+                "osm_id": "9590189163",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54860860000001,
+                    22.1956569
+                ]
+            },
+            "properties": {
+                "osm_id": "9590189164",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5312077,
+                    22.1842612
+                ]
+            },
+            "properties": {
+                "osm_id": "9603443338",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5533873,
+                    22.1949635
+                ]
+            },
+            "properties": {
+                "osm_id": "9608096419",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5519213,
+                    22.192097
+                ]
+            },
+            "properties": {
+                "osm_id": "9624032311",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54785190000001,
+                    22.1985395
+                ]
+            },
+            "properties": {
+                "osm_id": "9632599658",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5441163,
+                    22.1637089
+                ]
+            },
+            "properties": {
+                "osm_id": "9645908608",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54423120000001,
+                    22.1636893
+                ]
+            },
+            "properties": {
+                "osm_id": "9645908609",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5822755,
+                    22.163547
+                ]
+            },
+            "properties": {
+                "osm_id": "9713918560",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5694816,
+                    22.1189756
+                ]
+            },
+            "properties": {
+                "osm_id": "10061737352",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5693885,
+                    22.1191716
+                ]
+            },
+            "properties": {
+                "osm_id": "10061737353",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5295415,
+                    22.182592400000004
+                ]
+            },
+            "properties": {
+                "osm_id": "10102557141",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5567636,
+                    22.2033849
+                ]
+            },
+            "properties": {
+                "osm_id": "10124134487",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5585983,
+                    22.2103365
+                ]
+            },
+            "properties": {
+                "osm_id": "10140330944",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5575709,
+                    22.1977232
+                ]
+            },
+            "properties": {
+                "osm_id": "10271412172",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.556999,
+                    22.1976841
+                ]
+            },
+            "properties": {
+                "osm_id": "10275948727",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5584797,
+                    22.1977457
+                ]
+            },
+            "properties": {
+                "osm_id": "10279553617",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55748520000002,
+                    22.1895068
+                ]
+            },
+            "properties": {
+                "osm_id": "10284019332",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5753964,
+                    22.2029576
+                ]
+            },
+            "properties": {
+                "osm_id": "10975931868",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5578209,
+                    22.1146486
+                ]
+            },
+            "properties": {
+                "osm_id": "11081258158",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.572448,
+                    22.1592851
+                ]
+            },
+            "properties": {
+                "osm_id": "11081592237",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5435163,
+                    22.198282
+                ]
+            },
+            "properties": {
+                "osm_id": "11138948294",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5451059,
+                    22.2025146
+                ]
+            },
+            "properties": {
+                "osm_id": "11152925962",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5450657,
+                    22.2024914
+                ]
+            },
+            "properties": {
+                "osm_id": "11152925967",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5610839,
+                    22.1289789
+                ]
+            },
+            "properties": {
+                "osm_id": "11245018888",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5679832,
+                    22.1311142
+                ]
+            },
+            "properties": {
+                "osm_id": "11269215381",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5660032,
+                    22.136968
+                ]
+            },
+            "properties": {
+                "osm_id": "11451344707",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56349170000001,
+                    22.2035083
+                ]
+            },
+            "properties": {
+                "osm_id": "11644511880",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5509315,
+                    22.1519121
+                ]
+            },
+            "properties": {
+                "osm_id": "11832108433",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5368503,
+                    22.1902272
+                ]
+            },
+            "properties": {
+                "osm_id": "12038988379",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.57871240000001,
+                    22.2029714
+                ]
+            },
+            "properties": {
+                "osm_id": "12133306997",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5781895,
+                    22.2000707
+                ]
+            },
+            "properties": {
+                "osm_id": "12133307000",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.569742,
+                    22.2016504
+                ]
+            },
+            "properties": {
+                "osm_id": "12193784413",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5715739,
+                    22.166130100000004
+                ]
+            },
+            "properties": {
+                "osm_id": "12214526363",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5716785,
+                    22.1659508
+                ]
+            },
+            "properties": {
+                "osm_id": "12214526372",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5720506,
+                    22.2023135
+                ]
+            },
+            "properties": {
+                "osm_id": "12356954076",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5767052,
+                    22.1998369
+                ]
+            },
+            "properties": {
+                "osm_id": "12368985323",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5737171,
+                    22.1996046
+                ]
+            },
+            "properties": {
+                "osm_id": "12481852369",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5738047,
+                    22.199512900000002
+                ]
+            },
+            "properties": {
+                "osm_id": "12481852376",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5517761,
+                    22.1540611
+                ]
+            },
+            "properties": {
+                "osm_id": "12600702228",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5732127,
+                    22.1991464
+                ]
+            },
+            "properties": {
+                "osm_id": "13148730753",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5738035,
+                    22.1974278
+                ]
+            },
+            "properties": {
+                "osm_id": "13148742369",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5607151,
+                    22.2071451
+                ]
+            },
+            "properties": {
+                "osm_id": "13173522216",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56756290000001,
+                    22.1313309
+                ]
+            },
+            "properties": {
+                "osm_id": "13395250030",
+                "code": 5203,
+                "fclass": "stop",
+                "name": ""
+            }
+        }
+    ]
+}

@@ -1,0 +1,181 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5461899,
+                    22.1977696
+                ]
+            },
+            "properties": {
+                "osm_id": "4818945531",
+                "code": 2522,
+                "fclass": "sports_shop",
+                "name": "Son Iec"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5444408,
+                    22.1953001
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053404",
+                "code": 2522,
+                "fclass": "sports_shop",
+                "name": "Adidas Kids"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.54453420000002,
+                    22.1954115
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053409",
+                "code": 2522,
+                "fclass": "sports_shop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5445833,
+                    22.195482
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053414",
+                "code": 2522,
+                "fclass": "sports_shop",
+                "name": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5449606,
+                    22.195935
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053724",
+                "code": 2522,
+                "fclass": "sports_shop",
+                "name": "Adidas"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.545562,
+                    22.1967768
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053737",
+                "code": 2522,
+                "fclass": "sports_shop",
+                "name": "Be-1"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5457962,
+                    22.1970659
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053741",
+                "code": 2522,
+                "fclass": "sports_shop",
+                "name": "Nike Skateboarding"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5459654,
+                    22.1972765
+                ]
+            },
+            "properties": {
+                "osm_id": "4831053748",
+                "code": 2522,
+                "fclass": "sports_shop",
+                "name": "Nike Football"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.546078,
+                    22.197403
+                ]
+            },
+            "properties": {
+                "osm_id": "4831188181",
+                "code": 2522,
+                "fclass": "sports_shop",
+                "name": "K-Swiss"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.5478893,
+                    22.1916081
+                ]
+            },
+            "properties": {
+                "osm_id": "4833006782",
+                "code": 2522,
+                "fclass": "sports_shop",
+                "name": "Sport Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.55848100000001,
+                    22.1585445
+                ]
+            },
+            "properties": {
+                "osm_id": "4834815846",
+                "code": 2522,
+                "fclass": "sports_shop",
+                "name": "Mega Sports"
+            }
+        }
+    ]
+}
